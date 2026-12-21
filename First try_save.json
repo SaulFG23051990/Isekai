@@ -1,0 +1,33 @@
+{
+    "name": "Saul",
+    "class": "Mage",
+    "affinity": [
+        "Fire",
+        "Ice",
+        "Lightning",
+        "Earth",
+        "Wind",
+        "Water",
+        "Darkness",
+        "Light",
+        "Blood"
+    ],
+    "level": 1,
+    "exp": 96,
+    "hp": 44,
+    "max_hp": 80,
+    "mp": 65,
+    "max_mp": 150,
+    "strength": 10,
+    "intelligence": 25,
+    "defense": 8,
+    "speed": 12,
+    "gold": 149,
+    "equipped_weapon": null,
+    "equipped_armor": null,
+    "equipped_accessory": null,
+    "inventory": [],
+    "discovered_enemies": [
+        "Mud-Skipper Ditch Frog"
+    ]
+}

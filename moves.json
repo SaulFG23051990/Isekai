@@ -1,0 +1,1944 @@
+{
+  "classes": {
+    "Mage": {
+      "description": "A wielder of magical arts who specializes in elemental attacks, ranged combat, and battlefield control.",
+      "available_affinities": ["Fire", "Ice", "Lightning", "Earth", "Wind", "Water", "Darkness", "Light", "Blood"],
+      "stats": {
+        "health": 80,
+        "mana": 150,
+        "strength": 10,
+        "intelligence": 25,
+        "defense": 8,
+        "speed": 12
+      },
+      "moveset": {
+        "Fire": [
+          {
+            "name": "Fireball",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Launches a ball of fire at an enemy."
+          },
+          {
+            "name": "Firewall",
+            "type": "Fire Prison",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 5,
+            "description": "Creates a wall of scorching flames that traps enemies."
+          },
+          {
+            "name": "Flame Burst",
+            "type": "Area of Effect",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Creates an explosion of flames around the target."
+          },
+          {
+            "name": "Ember Shot",
+            "type": "Multi-Hit",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 3,
+            "description": "Fires multiple small fire projectiles at an enemy."
+          },
+          {
+            "name": "Blazing Spear",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Creates a concentrated spear of fire that pierces its target."
+          },
+          {
+            "name": "Flame Wave",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 4,
+            "description": "Sends a massive wave of fire across the battlefield."
+          },
+          {
+            "name": "Firestorm",
+            "type": "Area of Effect",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Summons a storm of fire that rains down upon multiple enemies."
+          },
+          {
+            "name": "Phoenix Flame",
+            "type": "Summoning Magic",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Summons a magical phoenix that dives toward an enemy in an explosion of flames."
+          },
+          {
+            "name": "Magma Eruption",
+            "type": "Earth and Fire Magic",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes molten rock and flames to erupt beneath enemies."
+          },
+          {
+            "name": "Hellfire Chains",
+            "type": "Binding Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Summons chains of hellfire that bind and scorch an enemy."
+          },
+          {
+            "name": "Solar Flare",
+            "type": "Light and Fire Magic",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Concentrates solar energy into a massive explosion of blinding flames."
+          },
+          {
+            "name": "Dragon's Breath",
+            "type": "Dragon Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Unleashes a powerful stream of dragon fire against multiple enemies."
+          },
+          {
+            "name": "Infernal Meteor",
+            "type": "Ultimate Magic",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Summons a massive flaming meteor that crashes into the battlefield."
+          },
+          {
+            "name": "Dragon King's Wrath",
+            "type": "Legendary Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Channels the power of an ancient dragon to unleash an overwhelming inferno."
+          },
+          {
+            "name": "Apocalypse: Eternal Inferno",
+            "type": "Forbidden Magic",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Unleashes an enormous magical inferno capable of engulfing the entire battlefield."
+          }
+        ],
+        "Ice": [
+          {
+            "name": "Ice Shard",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Launches a sharp shard of ice at an enemy."
+          },
+          {
+            "name": "Frost Touch",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Surrounds an enemy with frost, dealing minor damage and slowing them."
+          },
+          {
+            "name": "Frozen Bolt",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Fires a concentrated bolt of ice at an enemy."
+          },
+          {
+            "name": "Frost Nova",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases a burst of freezing energy around the caster."
+          },
+          {
+            "name": "Glacial Spear",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Summons a long spear of ice that pierces through enemies."
+          },
+          {
+            "name": "Blizzard",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Creates a powerful snowstorm that damages and slows all enemies."
+          },
+          {
+            "name": "Ice Prison",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Traps an enemy inside a thick shell of ice, temporarily preventing movement."
+          },
+          {
+            "name": "Frozen Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Launches a rapid series of ice projectiles at an enemy."
+          },
+          {
+            "name": "Glacier Eruption",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes massive ice formations to erupt from the ground beneath enemies."
+          },
+          {
+            "name": "Absolute Zero",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Unleashes an extreme wave of cold that damages enemies and greatly reduces their speed."
+          },
+          {
+            "name": "Crystal Avalanche",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons a massive avalanche of ice and snow that crashes down on enemies."
+          },
+          {
+            "name": "Frost Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Releases a powerful wave of freezing energy shaped like a dragon's breath."
+          },
+          {
+            "name": "Frozen Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Covers a large area in ice, damaging enemies caught within its range."
+          },
+          {
+            "name": "Frost King's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons a frozen domain that overwhelms enemies with powerful waves of ice magic."
+          },
+          {
+            "name": "Apocalypse: Eternal Winter",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Unleashes an endless winter that covers the battlefield in ice and deals devastating damage to all enemies."
+          }
+        ],
+        "Lightning": [
+        {
+            "name": "Spark",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Fires a quick jolt of electricity at an enemy."
+        },
+        {
+            "name": "Static Shock",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Surrounds an enemy with static charge, dealing minor damage and reducing their speed."
+        },
+        {
+            "name": "Lightning Bolt",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Strikes an enemy with a concentrated bolt of lightning."
+        },
+        {
+            "name": "Shockwave Pulse",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases a burst of electric energy around the caster."
+        },
+        {
+            "name": "Thunder Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Hurls a spear of condensed lightning that pierces through enemies."
+        },
+        {
+            "name": "Chain Lightning",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Unleashes an arc of electricity that jumps between all enemies."
+        },
+        {
+            "name": "Paralysis Cage",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Traps an enemy inside a cage of crackling electricity, temporarily preventing movement."
+        },
+        {
+            "name": "Arc Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Fires a rapid volley of lightning bolts at an enemy."
+        },
+        {
+            "name": "Thunderstrike Eruption",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Calls down pillars of lightning that erupt across the ground beneath enemies."
+        },
+        {
+            "name": "Overload Field",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Floods the area with high-voltage energy that damages enemies and greatly reduces their defense."
+        },
+        {
+            "name": "Tempest Surge",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons a violent electrical storm that crashes down on enemies."
+        },
+        {
+            "name": "Thunder Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Releases a devastating beam of lightning shaped like a dragon's breath."
+        },
+        {
+            "name": "Storm Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Blankets a large area in relentless lightning strikes, damaging all enemies within range."
+        },
+        {
+            "name": "Thunder God's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons a divine storm domain that overwhelms enemies with continuous lightning strikes."
+        },
+        {
+            "name": "Apocalypse: Judgment of Heaven",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Calls down a cataclysmic pillar of heavenly lightning that obliterates the battlefield."
+        }
+        ],
+        "Earth": [
+        {
+            "name": "Stone Shot",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Launches a sharp rock projectile at an enemy."
+        },
+        {
+            "name": "Mud Snare",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Turns the ground beneath an enemy into thick mud, dealing minor damage and slowing them."
+        },
+        {
+            "name": "Boulder Toss",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Hurls a heavy boulder directly at an enemy."
+        },
+        {
+            "name": "Tremor Pulse",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Sends a shockwave through the ground around the caster."
+        },
+        {
+            "name": "Obsidian Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Summons a jagged spear of volcanic glass that pierces through enemies."
+        },
+        {
+            "name": "Earthquake",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Violently shakes the ground, damaging and knocking all enemies off balance."
+        },
+        {
+            "name": "Earthen Tomb",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Encases an enemy in solid stone, temporarily preventing movement."
+        },
+        {
+            "name": "Meteorite Hail",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Rains down a rapid volley of jagged stones onto an enemy."
+        },
+        {
+            "name": "Tectonic Rupture",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes massive stone spires to erupt from the ground beneath enemies."
+        },
+        {
+            "name": "Gravity Well",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Increases gravitational pull in the area, crushing enemies and greatly reducing their speed."
+        },
+        {
+            "name": "Mountain Collapse",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons massive slabs of bedrock that crash down onto enemies."
+        },
+        {
+            "name": "Earth Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Unleashes a devastating wave of compressed earth and stone shaped like a dragon's breath."
+        },
+        {
+            "name": "Continental Shift",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Shatters the terrain across a wide area, dealing massive damage to all enemies within range."
+        },
+        {
+            "name": "Titan King's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons an ancient domain of towering monoliths that crush enemies with relentless seismic force."
+        },
+        {
+            "name": "Apocalypse: World Breaker",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Splits the earth apart in a cataclysmic upheaval that devastates the entire battlefield."
+        }
+        ],
+        "Wind": [
+        {
+            "name": "Air Blade",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Fires a sharp crescent of compressed air at an enemy."
+        },
+        {
+            "name": "Updraft",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Conjures swirling gusts around an enemy, dealing minor damage and reducing their speed."
+        },
+        {
+            "name": "Gale Shot",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Launches a concentrated blast of high-speed wind at an enemy."
+        },
+        {
+            "name": "Whirlwind Burst",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases a violent ring of wind around the caster."
+        },
+        {
+            "name": "Tempest Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Hurls a spiraling spear of wind that pierces through enemies."
+        },
+        {
+            "name": "Tornado",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Summons a raging vortex that tears through all enemies."
+        },
+        {
+            "name": "Cyclone Prison",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Traps an enemy inside a howling vortex of wind, temporarily preventing movement."
+        },
+        {
+            "name": "Sonic Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Unleashes a rapid flurry of razor-sharp wind slashes at an enemy."
+        },
+        {
+            "name": "Gale Eruption",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes towering pillars of wind to erupt from the ground beneath enemies."
+        },
+        {
+            "name": "Vacuum Pressure",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Strips air from the area, suffocating enemies and greatly reducing their speed."
+        },
+        {
+            "name": "Hurricane Surge",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons a massive storm front that batters enemies with relentless gales."
+        },
+        {
+            "name": "Wind Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Releases a devastating torrent of roaring wind shaped like a dragon's breath."
+        },
+        {
+            "name": "Sky Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Rips across a wide area with slicing winds, damaging all enemies within range."
+        },
+        {
+            "name": "Storm King's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons a tempestuous domain that shreds enemies with relentless razor winds."
+        },
+        {
+            "name": "Apocalypse: Endless Tempest",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Unleashes a world-shattering hurricane that tears the entire battlefield apart."
+        }
+        ],
+        "Water": [
+        {
+            "name": "Water Jet",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Fires a high-pressure stream of water at an enemy."
+        },
+        {
+            "name": "Soaking Mist",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Envelops an enemy in heavy mist, dealing minor damage and slowing them."
+        },
+        {
+            "name": "Aqua Bolt",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Launches a dense sphere of pressurized water at an enemy."
+        },
+        {
+            "name": "Tidal Burst",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases a crashing wave of water around the caster."
+        },
+        {
+            "name": "Hydro Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Hurls a spinning spear of pressurized water that pierces through enemies."
+        },
+        {
+            "name": "Whirlpool",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Conjures a raging maelstrom that drags in and damages all enemies."
+        },
+        {
+            "name": "Water Prison",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Traps an enemy inside a heavy sphere of water, temporarily preventing movement."
+        },
+        {
+            "name": "Torrent Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Fires a rapid volley of water blades at an enemy."
+        },
+        {
+            "name": "Geyser Eruption",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes scalding geysers to erupt from the ground beneath enemies."
+        },
+        {
+            "name": "Crushing Depth",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Surrounds enemies with deep-sea pressure, damaging them and greatly reducing their speed."
+        },
+        {
+            "name": "Tsunami Surge",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons a towering tidal wave that crashes down onto enemies."
+        },
+        {
+            "name": "Water Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Unleashes a roaring torrent of water shaped like a dragon's breath."
+        },
+        {
+            "name": "Abyssal Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Floods a wide area with crushing ocean currents, damaging all enemies within range."
+        },
+        {
+            "name": "Sea God's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons an oceanic domain that overwhelms enemies with relentless tidal forces."
+        },
+        {
+            "name": "Apocalypse: Great Deluge",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Unleashes a biblical flood that submerges the entire battlefield in devastating torrents."
+        }
+        ],
+        "Darkness": [
+        {
+            "name": "Shadow Bolt",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Fires a concentrated orb of dark energy at an enemy."
+        },
+        {
+            "name": "Gloom Veil",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Envelops an enemy in heavy shadows, dealing minor damage and slowing them."
+        },
+        {
+            "name": "Dark Pulse",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Unleashes a piercing wave of malice directly at an enemy."
+        },
+        {
+            "name": "Nightfall Burst",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases an expanding ring of dark energy around the caster."
+        },
+        {
+            "name": "Abyssal Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Hurls a jagged spear of solidified shadow that pierces through enemies."
+        },
+        {
+            "name": "Black Hole Vortex",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Summons a miniature void that pulls in and crushes all enemies."
+        },
+        {
+            "name": "Shadow Bind",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Traps an enemy inside chains of living darkness, temporarily preventing movement."
+        },
+        {
+            "name": "Phantom Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Launches a rapid volley of shadowy projectiles at an enemy."
+        },
+        {
+            "name": "Void Eruption",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Causes geysers of dark energy to erupt from the ground beneath enemies."
+        },
+        {
+            "name": "Abyssal Curse",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Afflicts enemies with creeping darkness that damages them and greatly reduces their stats."
+        },
+        {
+            "name": "Eclipse Surge",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Blots out the sky and drops a crushing wave of dark energy onto enemies."
+        },
+        {
+            "name": "Shadow Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Unleashes a devastating torrent of abyssal energy shaped like a dragon's breath."
+        },
+        {
+            "name": "Void Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Consumes a wide area in pure darkness, dealing massive damage to all enemies within range."
+        },
+        {
+            "name": "Demon King's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons an abyssal domain that overwhelms enemies with relentless waves of dark magic."
+        },
+        {
+            "name": "Apocalypse: Eternal Eclipse",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Plunges the entire battlefield into absolute darkness, obliterating all enemies caught within."
+        }
+        ],
+        "Light": [
+        {
+            "name": "Light Ray",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 10,
+            "cooldown": 2,
+            "description": "Fires a focused beam of holy light at an enemy."
+        },
+        {
+            "name": "Blinding Flash",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 5,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "description": "Emits a sudden burst of brilliance, dealing minor damage and slowing the enemy."
+        },
+        {
+            "name": "Radiant Bolt",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 20,
+            "cooldown": 3,
+            "description": "Launches a piercing lance of golden energy at an enemy."
+        },
+        {
+            "name": "Solar Burst",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases an expanding ring of purifying light around the caster."
+        },
+        {
+            "name": "Spear of Dawn",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 65,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Hurls a javelin of condensed sunlight that pierces through enemies."
+        },
+        {
+            "name": "Sacred Nova",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 5,
+            "description": "Detonates a sphere of divine radiance that scorches all enemies."
+        },
+        {
+            "name": "Chains of Judgment",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "description": "Binds an enemy in glowing shackles of light, temporarily preventing movement."
+        },
+        {
+            "name": "Starlight Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 110,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Rains down a rapid volley of gleaming light darts onto an enemy."
+        },
+        {
+            "name": "Pillar of Heaven",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Calls down scorching beams of sunlight that erupt beneath enemies."
+        },
+        {
+            "name": "Purifying Aura",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "description": "Bathes the area in overwhelming radiance that sears enemies and greatly reduces their defense."
+        },
+        {
+            "name": "Celestial Convergence",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Focuses blinding beams from the sky that crash down onto enemies."
+        },
+        {
+            "name": "Light Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Unleashes a devastating torrent of sacred energy shaped like a dragon's breath."
+        },
+        {
+            "name": "Astral Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 280,
+            "mana_cost": 170,
+            "cooldown": 9,
+            "description": "Floods a wide area with incandescent light, dealing massive damage to all enemies within range."
+        },
+        {
+            "name": "Sun God's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 350,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Summons a celestial domain that overwhelms enemies with relentless waves of divine light."
+        },
+        {
+            "name": "Apocalypse: Divine Judgment",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 450,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Calls down an apocalyptic pillar of heavenly radiance that purifies the entire battlefield."
+        }
+        ],
+        "Blood": [
+        {
+            "name": "Crimson Dart",
+            "type": "Magic",
+            "level_req": 1,
+            "damage": 35,
+            "mana_cost": 5,
+            "hp_cost": 5,
+            "cooldown": 2,
+            "description": "Crystallizes a drop of your own blood into a razor-sharp dart and fires it at an enemy."
+        },
+        {
+            "name": "Siphon Touch",
+            "type": "Lifesteal Magic",
+            "level_req": 1,
+            "damage": 15,
+            "mana_cost": 10,
+            "hp_cost": 0,
+            "lifesteal": 15,
+            "cooldown": 3,
+            "description": "Drains life force from an enemy, dealing minor damage and restoring your health."
+        },
+        {
+            "name": "Sanguine Bolt",
+            "type": "Magic",
+            "level_req": 3,
+            "damage": 50,
+            "mana_cost": 10,
+            "hp_cost": 10,
+            "cooldown": 3,
+            "description": "Launches a high-velocity bolt of pressurized blood at an enemy."
+        },
+        {
+            "name": "Hemorrhage Pulse",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 55,
+            "mana_cost": 15,
+            "hp_cost": 12,
+            "cooldown": 4,
+            "description": "Releases a violent wave of boiling blood around the caster."
+        },
+        {
+            "name": "Crimson Lance",
+            "type": "Piercing Magic",
+            "level_req": 8,
+            "damage": 80,
+            "mana_cost": 20,
+            "hp_cost": 15,
+            "cooldown": 4,
+            "description": "Forges a hardened spear of blood that pierces straight through enemies."
+        },
+        {
+            "name": "Blood Rain",
+            "type": "Area of Effect",
+            "level_req": 10,
+            "damage": 90,
+            "mana_cost": 25,
+            "hp_cost": 20,
+            "cooldown": 5,
+            "description": "Summons a storm of corrosive crimson droplets that batters all enemies."
+        },
+        {
+            "name": "Vein Bind",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 105,
+            "mana_cost": 35,
+            "hp_cost": 20,
+            "cooldown": 5,
+            "description": "Erupts tendrils of coagulated blood that snare an enemy, temporarily preventing movement."
+        },
+        {
+            "name": "Scarlet Barrage",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 130,
+            "mana_cost": 40,
+            "hp_cost": 25,
+            "cooldown": 5,
+            "description": "Unleashes a rapid flurry of crimson blades at an enemy."
+        },
+        {
+            "name": "Crimson Geyser",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 155,
+            "mana_cost": 50,
+            "hp_cost": 30,
+            "cooldown": 6,
+            "description": "Causes towering pillars of boiling blood to erupt beneath enemies."
+        },
+        {
+            "name": "Blood Boil",
+            "type": "Debuff Magic",
+            "level_req": 24,
+            "damage": 165,
+            "mana_cost": 60,
+            "hp_cost": 35,
+            "cooldown": 6,
+            "description": "Superheats the blood within enemies, dealing heavy damage and greatly reducing their speed."
+        },
+        {
+            "name": "Tidal Wave of Gore",
+            "type": "Area of Effect",
+            "level_req": 28,
+            "damage": 210,
+            "mana_cost": 75,
+            "hp_cost": 45,
+            "cooldown": 7,
+            "description": "Summons a crushing torrent of blood that crashes down onto enemies."
+        },
+        {
+            "name": "Blood Dragon's Roar",
+            "type": "Magic",
+            "level_req": 32,
+            "damage": 235,
+            "mana_cost": 85,
+            "hp_cost": 50,
+            "cooldown": 7,
+            "description": "Releases a devastating torrent of crimson energy shaped like a dragon's breath."
+        },
+        {
+            "name": "Sanguine Cataclysm",
+            "type": "Area of Effect",
+            "level_req": 38,
+            "damage": 325,
+            "mana_cost": 110,
+            "hp_cost": 65,
+            "cooldown": 9,
+            "description": "Floods a wide area in raging crimson torrents, dealing massive damage to all enemies within range."
+        },
+        {
+            "name": "Vampire Lord's Dominion",
+            "type": "Ultimate Magic",
+            "level_req": 45,
+            "damage": 400,
+            "mana_cost": 135,
+            "hp_cost": 80,
+            "lifesteal": 100,
+            "cooldown": 10,
+            "description": "Summons a blood-soaked domain that overwhelms enemies and drains their vitality back into you."
+        },
+        {
+            "name": "Apocalypse: Ocean of Blood",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 520,
+            "mana_cost": 160,
+            "hp_cost": 100,
+            "cooldown": 12,
+            "description": "Sacrifices a massive portion of your vitality to drown the entire battlefield in a cataclysmic sea of blood."
+        }
+        ]
+      },
+      "passives": [
+        {
+          "name": "Mana Affinity",
+          "effect": "Increases maximum mana by 20%."
+        },
+        {
+          "name": "Elemental Resonance",
+          "effect": "Moves matching your chosen affinity deal 25% bonus damage."
+        }
+      ]
+    },
+    "Hero": {
+      "description": "A legendary warrior blessed with extraordinary physical abilities, specializing in close combat and powerful techniques.",
+      "stats": {
+        "health": 150,
+        "mana": 75,
+        "strength": 25,
+        "intelligence": 12,
+        "defense": 20,
+        "speed": 18
+      },
+      "moveset": [
+        {
+            "name": "Power Strike",
+            "type": "Physical",
+            "level_req": 1,
+            "damage": 35,
+            "mana_cost": 0,
+            "cooldown": 1,
+            "description": "Delivers a heavy, reliable weapon strike."
+        },
+        {
+            "name": "Shield Bash",
+            "type": "Crowd Control",
+            "level_req": 1,
+            "damage": 15,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "effect": "Stuns the enemy for 1 turn.",
+            "description": "Slams your guard into the enemy to throw them off balance."
+        },
+        {
+            "name": "Rising Slash",
+            "type": "Physical",
+            "level_req": 3,
+            "damage": 45,
+            "mana_cost": 15,
+            "cooldown": 2,
+            "effect": "Launches the enemy into the air.",
+            "description": "An upward cleave that breaks enemy guard."
+        },
+        {
+            "name": "Whirlwind Cleave",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 50,
+            "mana_cost": 20,
+            "cooldown": 4,
+            "description": "Spins with your weapon extended to slash all surrounding enemies."
+        },
+        {
+            "name": "Guardian's Resolve",
+            "type": "Defense",
+            "level_req": 8,
+            "damage": 0,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "effect": "Reduces incoming damage by 50% for 2 turns.",
+            "description": "Plants your feet in an unbreakable defensive stance."
+        },
+        {
+            "name": "Blazing Edge",
+            "type": "Magic",
+            "element": "Fire",
+            "level_req": 10,
+            "damage": 80,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Ignites your blade in roaring flames to scorch the target."
+        },
+        {
+            "name": "Sonic Blade",
+            "type": "Piercing Physical",
+            "level_req": 13,
+            "damage": 95,
+            "mana_cost": 45,
+            "cooldown": 5,
+            "description": "Swings your sword so fast it fires a compressed shockwave that pierces armor."
+        },
+        {
+            "name": "Blade Storm",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 115,
+            "mana_cost": 60,
+            "cooldown": 5,
+            "description": "Unleashes a relentless flurry of rapid sword slashes on an enemy."
+        },
+        {
+            "name": "Earthshatter Slam",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 135,
+            "mana_cost": 75,
+            "cooldown": 6,
+            "description": "Leaps into the air and crashes down, splitting the ground beneath enemies."
+        },
+        {
+            "name": "Intimidating Roar",
+            "type": "Debuff",
+            "level_req": 24,
+            "damage": 145,
+            "mana_cost": 85,
+            "cooldown": 6,
+            "effect": "Reduces enemy attack and defense for 3 turns.",
+            "description": "Releases a surge of heroic fighting spirit that overwhelms foes."
+        },
+        {
+            "name": "Radiant Cross",
+            "type": "Magic",
+            "element": "Light",
+            "level_req": 28,
+            "damage": 185,
+            "mana_cost": 110,
+            "cooldown": 7,
+            "description": "Carves a blazing cross of sacred light through the air at an enemy."
+        },
+        {
+            "name": "Dragon Slayer Slash",
+            "type": "Physical",
+            "level_req": 32,
+            "damage": 210,
+            "mana_cost": 125,
+            "cooldown": 7,
+            "description": "A legendary technique forged to cleave through thick dragon scales."
+        },
+        {
+            "name": "Heroic Awakening",
+            "type": "Transformation",
+            "level_req": 38,
+            "damage": 0,
+            "heal": 100,
+            "mana_cost": 150,
+            "cooldown": 10,
+            "effect": "Restores 100 HP and boosts all stats by 50% for 3 turns.",
+            "description": "Unleashes your latent otherworldly blessing in a burst of golden aura."
+        },
+        {
+            "name": "Heavenly Judgment",
+            "type": "Ultimate Physical",
+            "element": "Light",
+            "level_req": 45,
+            "damage": 360,
+            "mana_cost": 195,
+            "cooldown": 10,
+            "description": "Channels divine energy into your blade for a sky-splitting finishing strike."
+        },
+        {
+            "name": "Apocalypse: Excalibur",
+            "type": "Ultimate Area of Effect",
+            "element": "Light",
+            "level_req": 50,
+            "damage": 460,
+            "mana_cost": 230,
+            "cooldown": 12,
+            "description": "Manifests a colossal pillar of golden light from your sword that obliterates the entire battlefield."
+        }
+        ],
+      "passives": [
+        {
+          "name": "Hero's Blessing",
+          "effect": "Increases maximum health by 20%."
+        },
+        {
+          "name": "Battle Instinct",
+          "effect": "Increases critical hit chance by 10%."
+        }
+      ]
+    },
+    "Assassin": {
+      "description": "A swift shadow-walker who relies on extreme speed, poison, and critical strikes to eliminate targets before they react.",
+      "stats": {
+        "health": 95,
+        "mana": 90,
+        "strength": 22,
+        "intelligence": 14,
+        "defense": 10,
+        "speed": 30
+      },
+      "moveset": [
+        {
+            "name": "Shadow Strike",
+            "type": "Physical",
+            "level_req": 1,
+            "damage": 35,
+            "mana_cost": 0,
+            "cooldown": 1,
+            "description": "Delivers a swift, precise dagger thrust aimed at vital points."
+        },
+        {
+            "name": "Caltrop Scatter",
+            "type": "Utility",
+            "level_req": 1,
+            "damage": 10,
+            "mana_cost": 10,
+            "cooldown": 3,
+            "effect": "Slows the enemy for 2 turns.",
+            "description": "Tosses spiked iron caltrops across the ground to hinder enemy movement."
+        },
+        {
+            "name": "Venom Blade",
+            "type": "Status",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 15,
+            "cooldown": 3,
+            "effect": "Poisons the enemy for 15 damage per turn for 3 turns.",
+            "description": "Coats your daggers in lethal monster toxin before slashing."
+        },
+        {
+            "name": "Fan of Knives",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 50,
+            "mana_cost": 20,
+            "cooldown": 4,
+            "description": "Hurls a wide spread of throwing knives at all surrounding enemies."
+        },
+        {
+            "name": "Smoke Bomb",
+            "type": "Defense",
+            "level_req": 8,
+            "damage": 0,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "effect": "Guarantees dodging the next enemy attack.",
+            "description": "Detonates a blinding smoke bomb to vanish from the enemy's sight."
+        },
+        {
+            "name": "Heartseeker",
+            "type": "Piercing Physical",
+            "level_req": 10,
+            "damage": 80,
+            "mana_cost": 35,
+            "cooldown": 4,
+            "description": "Lunges forward with pinpoint accuracy to pierce straight through enemy armor."
+        },
+        {
+            "name": "Shadow Bind",
+            "type": "Crowd Control",
+            "level_req": 13,
+            "damage": 90,
+            "mana_cost": 45,
+            "cooldown": 5,
+            "effect": "Stuns the enemy for 1 turn.",
+            "description": "Pins the enemy's shadow with enchanted needles, locking them in place."
+        },
+        {
+            "name": "Thousand Cuts",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 120,
+            "mana_cost": 60,
+            "cooldown": 5,
+            "description": "Moves at blinding speed to unleash a relentless flurry of dagger slashes."
+        },
+        {
+            "name": "Toxic Cloud",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 135,
+            "mana_cost": 75,
+            "cooldown": 6,
+            "effect": "Poisons all enemies for 25 damage per turn for 3 turns.",
+            "description": "Shatters a vial of concentrated miasma that engulfs the battlefield."
+        },
+        {
+            "name": "Mark for Death",
+            "type": "Debuff",
+            "level_req": 24,
+            "damage": 145,
+            "mana_cost": 85,
+            "cooldown": 6,
+            "effect": "Greatly reduces enemy defense for 3 turns.",
+            "description": "Identifies the target's fatal weak spots, leaving them completely exposed."
+        },
+        {
+            "name": "Mirage Clone",
+            "type": "Multi-Hit",
+            "level_req": 28,
+            "damage": 190,
+            "mana_cost": 110,
+            "cooldown": 7,
+            "description": "Creates multiple shadow decoys that strike the enemy from every angle simultaneously."
+        },
+        {
+            "name": "Viper Fang Strike",
+            "type": "Physical",
+            "level_req": 32,
+            "damage": 215,
+            "mana_cost": 125,
+            "cooldown": 7,
+            "description": "A venomous, lightning-fast twin-blade thrust designed to slay giant beasts."
+        },
+        {
+            "name": "Shadow Step: Overdrive",
+            "type": "Transformation",
+            "level_req": 38,
+            "damage": 0,
+            "mana_cost": 145,
+            "cooldown": 10,
+            "effect": "Increases speed and critical hit damage by 60% for 3 turns.",
+            "description": "Merges your body with the shadows, pushing your reflexes beyond human limits."
+        },
+        {
+            "name": "Phantom Execution",
+            "type": "Ultimate Physical",
+            "level_req": 45,
+            "damage": 370,
+            "mana_cost": 190,
+            "cooldown": 10,
+            "description": "Blinks instantaneously behind the target for an unavoidable lethal assassination strike."
+        },
+        {
+            "name": "Apocalypse: Dance of the Reaper",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 470,
+            "mana_cost": 225,
+            "cooldown": 12,
+            "description": "Vanishes into a storm of black blades that reaps every enemy on the battlefield in a single instant."
+        }
+        ],
+      "passives": [
+        {
+          "name": "Lethal Precision",
+          "effect": "Increases critical hit damage by 50%."
+        },
+        {
+          "name": "First Strike",
+          "effect": "Always acts first at the start of combat."
+        }
+      ]
+    },
+    "Cleric": {
+      "description": "A holy servant blessed with divine healing, protective barriers, and purifying light magic.",
+      "stats": {
+        "health": 110,
+        "mana": 140,
+        "strength": 10,
+        "intelligence": 22,
+        "defense": 15,
+        "speed": 14
+      },
+      "moveset": [
+        {
+            "name": "Smite",
+            "type": "Magic",
+            "element": "Light",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 8,
+            "cooldown": 1,
+            "description": "Strikes an enemy with a focused beam of sacred light."
+        },
+        {
+            "name": "Divine Heal",
+            "type": "Heal",
+            "level_req": 1,
+            "damage": 0,
+            "heal": 45,
+            "mana_cost": 15,
+            "cooldown": 2,
+            "description": "Channels holy energy to restore a moderate amount of health."
+        },
+        {
+            "name": "Holy Lance",
+            "type": "Piercing Magic",
+            "element": "Light",
+            "level_req": 3,
+            "damage": 40,
+            "mana_cost": 18,
+            "cooldown": 3,
+            "description": "Hurls a javelin of pure radiance that pierces dark defenses."
+        },
+        {
+            "name": "Radiant Pulse",
+            "type": "Area of Effect",
+            "element": "Light",
+            "level_req": 5,
+            "damage": 45,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Releases a wave of purifying light around the caster."
+        },
+        {
+            "name": "Sanctuary",
+            "type": "Defense",
+            "level_req": 8,
+            "damage": 0,
+            "mana_cost": 35,
+            "cooldown": 5,
+            "effect": "Blocks all status effects and reduces incoming damage by 50% for 2 turns.",
+            "description": "Creates a hallowed circle of divine protection."
+        },
+        {
+            "name": "Purifying Flame",
+            "type": "Magic",
+            "element": "Light",
+            "level_req": 10,
+            "damage": 75,
+            "mana_cost": 40,
+            "cooldown": 4,
+            "description": "Engulfs an enemy in sacred golden fire that burns away corruption."
+        },
+        {
+            "name": "Binding Halo",
+            "type": "Crowd Control",
+            "element": "Light",
+            "level_req": 13,
+            "damage": 85,
+            "mana_cost": 55,
+            "cooldown": 5,
+            "effect": "Stuns the enemy for 1 turn.",
+            "description": "Drops a ring of divine light around an enemy, locking them in place."
+        },
+        {
+            "name": "Miracle Renewal",
+            "type": "Heal",
+            "level_req": 16,
+            "damage": 0,
+            "heal": 140,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Invokes a major blessing that restores a large portion of health."
+        },
+        {
+            "name": "Judgment Pillar",
+            "type": "Area of Effect",
+            "element": "Light",
+            "level_req": 20,
+            "damage": 130,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Calls down scorching columns of heavenly light onto enemies."
+        },
+        {
+            "name": "Exorcism Chant",
+            "type": "Debuff Magic",
+            "element": "Light",
+            "level_req": 24,
+            "damage": 140,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "effect": "Greatly reduces enemy attack and defense for 3 turns.",
+            "description": "Recites a sacred prayer that weakens wicked and monstrous foes."
+        },
+        {
+            "name": "Seraphic Choir",
+            "type": "Multi-Hit",
+            "element": "Light",
+            "level_req": 28,
+            "damage": 180,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons angelic feathers of light that rain down on enemies."
+        },
+        {
+            "name": "Celestial Dragon's Roar",
+            "type": "Magic",
+            "element": "Light",
+            "level_req": 32,
+            "damage": 200,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Releases a roaring torrent of divine energy shaped like a dragon's breath."
+        },
+        {
+            "name": "Goddess's Salvation",
+            "type": "Ultimate Heal",
+            "level_req": 38,
+            "damage": 0,
+            "heal": 300,
+            "mana_cost": 160,
+            "cooldown": 9,
+            "effect": "Restores 300 HP and grants immunity to damage for 1 turn.",
+            "description": "Bathes the caster in miraculous golden light that mends grievous wounds."
+        },
+        {
+            "name": "Wrath of the Goddess",
+            "type": "Ultimate Magic",
+            "element": "Light",
+            "level_req": 45,
+            "damage": 350,
+            "heal": 120,
+            "mana_cost": 210,
+            "cooldown": 10,
+            "description": "Calls down a massive pillar of holy judgment that blasts foes and heals the caster."
+        },
+        {
+            "name": "Apocalypse: Divine Genesis",
+            "type": "Ultimate Area of Effect",
+            "element": "Light",
+            "level_req": 50,
+            "damage": 450,
+            "heal": 200,
+            "mana_cost": 250,
+            "cooldown": 12,
+            "description": "Unleashes the full radiance of creation, purifying the entire battlefield and restoring the caster."
+        }
+        ],
+      "passives": [
+        {
+          "name": "Goddess's Grace",
+          "effect": "Regenerates 5 mana at the start of every turn."
+        },
+        {
+          "name": "Undead Bane",
+          "effect": "Deals 50% extra damage to undead and demonic monsters."
+        }
+      ]
+    },
+    "Tamer": {
+      "description": "An adventurer who forms soul contracts with monsters, commanding loyal beasts to fight alongside them.",
+      "stats": {
+        "health": 115,
+        "mana": 110,
+        "strength": 15,
+        "intelligence": 18,
+        "defense": 14,
+        "speed": 17
+      },
+      "moveset": [
+        {
+            "name": "Whip Crack",
+            "type": "Physical",
+            "level_req": 1,
+            "damage": 30,
+            "mana_cost": 0,
+            "cooldown": 1,
+            "description": "Delivers a sharp whip strike that signals your monster partner to pressure the enemy."
+        },
+        {
+            "name": "Soothing Whistle",
+            "type": "Heal",
+            "level_req": 1,
+            "damage": 0,
+            "heal": 35,
+            "mana_cost": 12,
+            "cooldown": 3,
+            "description": "Plays a calming melody that restores vitality to you and your contracted beasts."
+        },
+        {
+            "name": "Summon: Fenrir Fang",
+            "type": "Summon",
+            "level_req": 3,
+            "damage": 45,
+            "mana_cost": 18,
+            "cooldown": 3,
+            "description": "Commands a contracted shadow wolf to lunge at the enemy with crushing jaws."
+        },
+        {
+            "name": "Gale Talons",
+            "type": "Area of Effect",
+            "level_req": 5,
+            "damage": 50,
+            "mana_cost": 25,
+            "cooldown": 4,
+            "description": "Calls a giant roc to swoop down and rake all enemies with wind-charged talons."
+        },
+        {
+            "name": "Iron Shell Guard",
+            "type": "Defense",
+            "level_req": 8,
+            "damage": 0,
+            "mana_cost": 30,
+            "cooldown": 4,
+            "effect": "Reduces incoming damage by 50% for 2 turns.",
+            "description": "Summons an armored earth tortoise to shield you from incoming attacks."
+        },
+        {
+            "name": "Venomous Web",
+            "type": "Crowd Control",
+            "level_req": 10,
+            "damage": 70,
+            "mana_cost": 40,
+            "cooldown": 4,
+            "effect": "Traps the enemy for 1 turn and reduces their speed.",
+            "description": "Commands a giant arachnid to ensnare the enemy in sticky, toxic silk."
+        },
+        {
+            "name": "Basilisk Gaze",
+            "type": "Debuff",
+            "level_req": 13,
+            "damage": 85,
+            "mana_cost": 50,
+            "cooldown": 5,
+            "effect": "Petrifies the enemy, reducing their defense and speed for 2 turns.",
+            "description": "Summons a basilisk to lock eyes with the enemy, partially turning their body to stone."
+        },
+        {
+            "name": "Pack Frenzy",
+            "type": "Multi-Hit",
+            "level_req": 16,
+            "damage": 115,
+            "mana_cost": 65,
+            "cooldown": 5,
+            "description": "Signals a pack of dire wolves to swarm and tear into the enemy repeatedly."
+        },
+        {
+            "name": "Behemoth Stomp",
+            "type": "Area of Effect",
+            "level_req": 20,
+            "damage": 135,
+            "mana_cost": 80,
+            "cooldown": 6,
+            "description": "Summons a colossal land behemoth that crushes the ground beneath all enemies."
+        },
+        {
+            "name": "Intimidating Howl",
+            "type": "Debuff",
+            "level_req": 24,
+            "damage": 145,
+            "mana_cost": 95,
+            "cooldown": 6,
+            "effect": "Greatly reduces enemy attack and defense for 3 turns.",
+            "description": "Your contracted beasts unleash a deafening chorus of roars that breaks enemy morale."
+        },
+        {
+            "name": "Chimera Tri-Blast",
+            "type": "Multi-Hit",
+            "level_req": 28,
+            "damage": 185,
+            "mana_cost": 120,
+            "cooldown": 7,
+            "description": "Summons a three-headed chimera that blasts enemies with fire, lightning, and poison."
+        },
+        {
+            "name": "Wyvern King's Roar",
+            "type": "Summon",
+            "level_req": 32,
+            "damage": 205,
+            "mana_cost": 135,
+            "cooldown": 7,
+            "description": "Calls down an apex sky wyvern to scorch the target with a devastating breath attack."
+        },
+        {
+            "name": "Beast Soul Synchronization",
+            "type": "Transformation",
+            "level_req": 38,
+            "damage": 0,
+            "heal": 120,
+            "mana_cost": 155,
+            "cooldown": 9,
+            "effect": "Restores 120 HP and boosts strength, speed, and defense by 50% for 3 turns.",
+            "description": "Fuses your aura with your strongest contracted beast, granting you monstrous physical power."
+        },
+        {
+            "name": "Stampede of the Wild",
+            "type": "Ultimate Summon",
+            "level_req": 45,
+            "damage": 360,
+            "mana_cost": 205,
+            "cooldown": 10,
+            "description": "Opens a massive summoning gate, unleashing dozens of mythical beasts to trample the foe."
+        },
+        {
+            "name": "Apocalypse: March of the Demon Beasts",
+            "type": "Ultimate Area of Effect",
+            "level_req": 50,
+            "damage": 460,
+            "mana_cost": 245,
+            "cooldown": 12,
+            "description": "Summons an unstoppable legion of disaster-class monsters that overwhelms the entire battlefield."
+        }
+        ]
+    }
+  }
+}

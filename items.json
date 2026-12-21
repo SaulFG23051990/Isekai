@@ -1,0 +1,2682 @@
+
+{
+  "weapons": {
+    "Rusty Iron Sword": {
+      "type": "Sword",
+      "class_req": "Hero",
+      "level_req": 1,
+      "damage_bonus": 10,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A notched, weathered blade suitable for beginner adventurers."
+    },
+    "Apprentice Oak Staff": {
+      "type": "Staff",
+      "class_req": "Mage",
+      "level_req": 1,
+      "damage_bonus": 12,
+      "price": 35,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A simple wooden staff tipped with a low-grade mana crystal."
+    },
+    "Chipped Twin Daggers": {
+      "type": "Daggers",
+      "class_req": "Assassin",
+      "level_req": 1,
+      "damage_bonus": 11,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Lightweight iron daggers built for quick, silent strikes."
+    },
+    "Wooden Prayer Mace": {
+      "type": "Mace",
+      "class_req": "Cleric",
+      "level_req": 1,
+      "damage_bonus": 10,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A blessed oak mace carried by novice temple acolytes."
+    },
+    "Braided Leather Whip": {
+      "type": "Whip",
+      "class_req": "Tamer",
+      "level_req": 1,
+      "damage_bonus": 10,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A sturdy beast-taming whip crafted from hardened monster hide."
+    },
+    "Steel Knight Broadsword": {
+      "type": "Sword",
+      "class_req": "Hero",
+      "level_req": 8,
+      "damage_bonus": 35,
+      "price": 180,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A well-balanced steel blade forged for royal vanguard soldiers."
+    },
+    "Sapphire Mana Wand": {
+      "type": "Wand",
+      "class_req": "Mage",
+      "level_req": 8,
+      "damage_bonus": 40,
+      "price": 200,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Channels elemental mana smoothly, amplifying spell potency."
+    },
+    "Viper Fang Stilettos": {
+      "type": "Daggers",
+      "class_req": "Assassin",
+      "level_req": 8,
+      "damage_bonus": 38,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Grooved dark-steel blades designed to hold lethal monster toxins."
+    },
+    "Silver Sanctuary Scepter": {
+      "type": "Scepter",
+      "class_req": "Cleric",
+      "level_req": 8,
+      "damage_bonus": 35,
+      "price": 185,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A gleaming silver rod inscribed with prayers of purification."
+    },
+    "Dire Wolf Sinew Lash": {
+      "type": "Whip",
+      "class_req": "Tamer",
+      "level_req": 8,
+      "damage_bonus": 36,
+      "price": 180,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Crackles with wind mana, intimidating wild beasts into submission."
+    },
+    "Mithril Paladin Greatsword": {
+      "type": "Greatsword",
+      "class_req": "Hero",
+      "level_req": 20,
+      "damage_bonus": 95,
+      "price": 850,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Feather-light yet harder than steel, gleaming with sacred silver light."
+    },
+    "Archmage's Elder Staff": {
+      "type": "Staff",
+      "class_req": "Mage",
+      "level_req": 20,
+      "damage_bonus": 105,
+      "price": 900,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Crowned with a dragon-tear gem that radiates immense arcane power."
+    },
+    "Shadowstep Phantom Blades": {
+      "type": "Daggers",
+      "class_req": "Assassin",
+      "level_req": 20,
+      "damage_bonus": 100,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Forged from shadow-iron that leaves almost no glint in the dark."
+    },
+    "Seraphic Halo Staff": {
+      "type": "Staff",
+      "class_req": "Cleric",
+      "level_req": 20,
+      "damage_bonus": 95,
+      "price": 860,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Radiates warm golden sunlight capable of banishing undead horrors."
+    },
+    "Wyvern Scale Beastwhip": {
+      "type": "Whip",
+      "class_req": "Tamer",
+      "level_req": 20,
+      "damage_bonus": 98,
+      "price": 870,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Woven from red wyvern tendons that emit an apex predator aura."
+    },
+    "Excalibur: Sacred Blade of Dawn": {
+      "type": "Legendary Sword",
+      "class_req": "Hero",
+      "level_req": 40,
+      "damage_bonus": 250,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A mythical holy sword bestowed only upon the saviors of the realm."
+    },
+    "Staff of the World Tree": {
+      "type": "Legendary Staff",
+      "class_req": "Mage",
+      "level_req": 40,
+      "damage_bonus": 270,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Carved from a living branch of Yggdrasil, brimming with boundless elemental mana."
+    },
+    "Reaper's Eclipse Daggers": {
+      "type": "Legendary Daggers",
+      "class_req": "Assassin",
+      "level_req": 40,
+      "damage_bonus": 260,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Twin blades forged from the fangs of an abyssal shadow monarch."
+    },
+    "Goddess's Astral Scepter": {
+      "type": "Legendary Scepter",
+      "class_req": "Cleric",
+      "level_req": 40,
+      "damage_bonus": 250,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A divine relic overflowing with pure celestial light and miracles."
+    },
+    "Sovereign's Fenrir Lash": {
+      "type": "Legendary Whip",
+      "class_req": "Tamer",
+      "level_req": 40,
+      "damage_bonus": 255,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Crafted from the silver mane of a mythical Fenrir, commanding absolute obedience from all beasts."
+    }
+  },
+      "armor": {
+    "Padded Leather Tunic": {
+      "type": "Light Armor",
+      "class_req": "Hero",
+      "level_req": 1,
+      "defense_bonus": 6,
+      "health_bonus": 20,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Sturdy boiled leather reinforced with iron studs."
+    },
+    "Apprentice Linen Robe": {
+      "type": "Robe",
+      "class_req": "Mage",
+      "level_req": 1,
+      "defense_bonus": 4,
+      "health_bonus": 15,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A lightweight robe woven with minor mana-conducting threads."
+    },
+    "Silent Cloth Jerkin": {
+      "type": "Light Armor",
+      "class_req": "Assassin",
+      "level_req": 1,
+      "defense_bonus": 5,
+      "health_bonus": 15,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Darkened cloth vest designed for maximum agility and stealth."
+    },
+    "Novice Acolyte Vestments": {
+      "type": "Vestments",
+      "class_req": "Cleric",
+      "level_req": 1,
+      "defense_bonus": 6,
+      "health_bonus": 20,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Clean white temple garments blessed with basic protection."
+    },
+    "Scout's Hide Vest": {
+      "type": "Light Armor",
+      "class_req": "Tamer",
+      "level_req": 1,
+      "defense_bonus": 6,
+      "health_bonus": 20,
+      "price": 30,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Thick wolf-pelt vest offering warmth and protection in the wild."
+    },
+    "Steel Knight Breastplate": {
+      "type": "Heavy Armor",
+      "class_req": "Hero",
+      "level_req": 8,
+      "defense_bonus": 22,
+      "health_bonus": 70,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Forged steel plate armor built to deflect heavy monster claws."
+    },
+    "Sapphire Silk Cloak": {
+      "type": "Robe",
+      "class_req": "Mage",
+      "level_req": 8,
+      "defense_bonus": 15,
+      "health_bonus": 50,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Enchanted blue silk that forms a subtle barrier against magic."
+    },
+    "Shadow-Weave Leather Armor": {
+      "type": "Light Armor",
+      "class_req": "Assassin",
+      "level_req": 8,
+      "defense_bonus": 18,
+      "health_bonus": 60,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Supple dark leather treated to muffle footsteps completely."
+    },
+    "Silver Sanctified Robes": {
+      "type": "Vestments",
+      "class_req": "Cleric",
+      "level_req": 8,
+      "defense_bonus": 20,
+      "health_bonus": 65,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Threaded with pure silver to ward off dark curses and undead."
+    },
+    "Dire Wolf Pelt Brigandine": {
+      "type": "Medium Armor",
+      "class_req": "Tamer",
+      "level_req": 8,
+      "defense_bonus": 20,
+      "health_bonus": 65,
+      "price": 190,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Reinforced monster-hide armor that earns respect from wild beasts."
+    },
+    "Mithril Paladin Plate": {
+      "type": "Heavy Armor",
+      "class_req": "Hero",
+      "level_req": 20,
+      "defense_bonus": 60,
+      "health_bonus": 200,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Gleaming silver mythril armor that is feather-light yet nearly impenetrable."
+    },
+    "Archmage's Astral Mantle": {
+      "type": "Robe",
+      "class_req": "Mage",
+      "level_req": 20,
+      "defense_bonus": 45,
+      "health_bonus": 150,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Woven with starlight runes that automatically disperse incoming spells."
+    },
+    "Nightstalker Phantom Suit": {
+      "type": "Light Armor",
+      "class_req": "Assassin",
+      "level_req": 20,
+      "defense_bonus": 50,
+      "health_bonus": 170,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Crafted from abyssal spider silk, blending seamlessly into darkness."
+    },
+    "Seraphim High Priest Regalia": {
+      "type": "Vestments",
+      "class_req": "Cleric",
+      "level_req": 20,
+      "defense_bonus": 55,
+      "health_bonus": 185,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Radiates a gentle golden aura that shields the wearer from harm."
+    },
+    "Wyvern Scale Beastplate": {
+      "type": "Medium Armor",
+      "class_req": "Tamer",
+      "level_req": 20,
+      "defense_bonus": 55,
+      "health_bonus": 185,
+      "price": 880,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Forged from overlapping crimson wyvern scales resistant to fire and claws."
+    },
+    "Aegis of the Dawn Hero": {
+      "type": "Legendary Plate",
+      "class_req": "Hero",
+      "level_req": 40,
+      "defense_bonus": 150,
+      "health_bonus": 500,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Divine golden armor blessed by the Goddess to withstand Demon Lord calamities."
+    },
+    "Robe of the World Tree": {
+      "type": "Legendary Robe",
+      "class_req": "Mage",
+      "level_req": 40,
+      "defense_bonus": 120,
+      "health_bonus": 400,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Infused with primordial nature magic, wrapping the caster in an eternal mana barrier."
+    },
+    "Abyssal Monarch Shroud": {
+      "type": "Legendary Light Armor",
+      "class_req": "Assassin",
+      "level_req": 40,
+      "defense_bonus": 130,
+      "health_bonus": 440,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Spun from pure shadow essence, allowing the wearer to phase through lethal blows."
+    },
+    "Goddess's Celestial Vestments": {
+      "type": "Legendary Vestments",
+      "class_req": "Cleric",
+      "level_req": 40,
+      "defense_bonus": 140,
+      "health_bonus": 480,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Sacred heavenly garments that radiate miraculous healing light."
+    },
+    "Fenrir Sovereign Pelt": {
+      "type": "Legendary Medium Armor",
+      "class_req": "Tamer",
+      "level_req": 40,
+      "defense_bonus": 140,
+      "health_bonus": 480,
+      "price": 5000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Cloak fashioned from the silver fur of an ancient Fenrir deity."
+    }
+  },
+      "accessories": {
+    "Copper Vitality Ring": {
+      "type": "Ring",
+      "class_req": "Any",
+      "level_req": 1,
+      "health_bonus": 25,
+      "mana_bonus": 0,
+      "speed_bonus": 0,
+      "price": 40,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A simple copper band engraved with a minor rune of vigor."
+    },
+    "Apprentice Mana Pendant": {
+      "type": "Necklace",
+      "class_req": "Any",
+      "level_req": 1,
+      "health_bonus": 0,
+      "mana_bonus": 25,
+      "speed_bonus": 0,
+      "price": 40,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A small blue crystal pendant that expands your magic capacity."
+    },
+    "Windstrider Boots": {
+      "type": "Boots",
+      "class_req": "Any",
+      "level_req": 4,
+      "health_bonus": 0,
+      "mana_bonus": 0,
+      "speed_bonus": 8,
+      "price": 110,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Lightweight leather boots blessed with a gentle breeze."
+    },
+    "Silver Heart Amulet": {
+      "type": "Necklace",
+      "class_req": "Any",
+      "level_req": 10,
+      "health_bonus": 90,
+      "mana_bonus": 30,
+      "speed_bonus": 0,
+      "price": 320,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A gleaming silver locket that steadily fortifies body and spirit."
+    },
+    "Arcane Catalyst Ring": {
+      "type": "Ring",
+      "class_req": "Any",
+      "level_req": 10,
+      "health_bonus": 20,
+      "mana_bonus": 90,
+      "speed_bonus": 0,
+      "price": 320,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A sapphire ring that allows the wearer to store vast reserves of mana."
+    },
+    "Shadowstep Anklet": {
+      "type": "Anklet",
+      "class_req": "Any",
+      "level_req": 15,
+      "health_bonus": 30,
+      "mana_bonus": 30,
+      "speed_bonus": 20,
+      "price": 550,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Forged from dark-silver, making the wearer's movements blur."
+    },
+    "Dragon Scale Talisman": {
+      "type": "Talisman",
+      "class_req": "Any",
+      "level_req": 25,
+      "health_bonus": 220,
+      "mana_bonus": 120,
+      "speed_bonus": 12,
+      "price": 1600,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "Carved from a shed wyvern scale, radiating ancient draconic vigor."
+    },
+    "Goddess's Tear Halo": {
+      "type": "Legendary Relic",
+      "class_req": "Any",
+      "level_req": 40,
+      "health_bonus": 450,
+      "mana_bonus": 350,
+      "speed_bonus": 30,
+      "price": 6000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A divine celestial ring that grants overwhelming blessing to its bearer."
+    }
+  },
+      "materials": {
+    "Slime Gel": {
+      "type": "Monster Drop",
+      "rarity": "Common",
+      "dropped_by": "Slime",
+      "sell_price": 4,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Translucent, bouncy jelly used in basic alchemical potions."
+    },
+    "Goblin Ear": {
+      "type": "Guild Trophy",
+      "rarity": "Common",
+      "dropped_by": "Goblin",
+      "sell_price": 8,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Proof of subjugation that can be traded for gold at the Adventurer's Guild."
+    },
+    "Spider Silk Thread": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Giant Spider",
+      "sell_price": 12,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Lightweight, remarkably durable webbing prized by tailors."
+    },
+    "Dire Wolf Pelt": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Dire Wolf",
+      "sell_price": 18,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Thick, silver-gray fur used to craft sturdy leather armor."
+    },
+    "Stolen Silver Coin Pouch": {
+      "type": "Valuable",
+      "rarity": "Uncommon",
+      "dropped_by": "Bandit Rogue",
+      "sell_price": 30,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy pouch of assorted coins lifted from unfortunate merchants."
+    },
+    "Orc Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Orc Warrior",
+      "sell_price": 28,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive, ivory-like tusk tough enough to reinforce heavy shields."
+    },
+    "Earth Rune Core": {
+      "type": "Magic Core",
+      "rarity": "Rare",
+      "dropped_by": "Stone Golem",
+      "sell_price": 50,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A glowing geometric stone humming with dense earth mana."
+    },
+    "Cursed Bone Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Skeleton Knight",
+      "sell_price": 55,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Ancient blackened bone saturated with necrotic energy."
+    },
+    "Forbidden Grimoire Page": {
+      "type": "Magic Scroll",
+      "rarity": "Rare",
+      "dropped_by": "Dark Mage",
+      "sell_price": 80,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A torn parchment covered in shadowy runes sought after by scholars."
+    },
+    "Red Wyvern Scale": {
+      "type": "Crafting Material",
+      "rarity": "Elite",
+      "dropped_by": "Wyvern",
+      "sell_price": 140,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heat-resistant crimson scale prized by master blacksmiths."
+    },
+    "Crimson Blood Crystal": {
+      "type": "Magic Core",
+      "rarity": "Elite",
+      "dropped_by": "Vampire Noble",
+      "sell_price": 190,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A ruby-like crystal pulsing with concentrated nocturnal mana."
+    },
+    "Eternal Permafrost Shard": {
+      "type": "Magic Core",
+      "rarity": "Elite",
+      "dropped_by": "Frost Giant",
+      "sell_price": 260,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A chunk of glacial ice that never melts, radiating biting cold."
+    },
+    "Demonic General Crest": {
+      "type": "Boss Trophy",
+      "rarity": "Boss",
+      "dropped_by": "Demon General",
+      "sell_price": 450,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened metal insignia proving you defeated a commander of the demon army."
+    },
+    "Elder Dragon Heart": {
+      "type": "Legendary Material",
+      "rarity": "Legendary",
+      "dropped_by": "Elder Dragon",
+      "sell_price": 1100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blazing draconic core overflowing with primordial elemental power."
+    },
+    "Demon Lord's Crown Shard": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Demon Lord",
+      "sell_price": 2500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fragment of the Demon Lord's obsidian crown, radiating sovereign abyssal authority."
+    },
+    "Chimera Chaos Core": {
+      "type": "Boss Core",
+      "rarity": "Boss",
+      "dropped_by": "Abyssal Chimera",
+      "sell_price": 750,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A swirling, four-colored core pulsing with chaotic elemental mana."
+    },
+    "Leviathan Abyssal Scale": {
+      "type": "Crafting Material",
+      "rarity": "Boss",
+      "dropped_by": "Abyssal Leviathan",
+      "sell_price": 950,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gleaming sapphire scale from the deep-sea serpent."
+    },
+    "Blighted World-Tree Bark": {
+      "type": "Crafting Material",
+      "rarity": "Boss",
+      "dropped_by": "Blighted World Treant",
+      "sell_price": 1350,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Ancient petrified wood saturated with dark forest magic."
+    },
+    "Behemoth Obsidian Heart": {
+      "type": "Boss Core",
+      "rarity": "Legendary",
+      "dropped_by": "Obsidian Behemoth",
+      "sell_price": 1500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blazing volcanic core that radiates intense geothermal heat."
+    },
+    "Seraphic Feather": {
+      "type": "Mythic Relic",
+      "rarity": "Legendary",
+      "dropped_by": "Celestial Seraph",
+      "sell_price": 1800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A luminous golden feather humming with pure heavenly grace."
+    },
+    "Astral Star Fragment": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Astral Void Weaver",
+      "sell_price": 2100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline shard of the night sky warped by cosmic magic."
+    },
+    "Lich Monarch Phylactery": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Abyssal Lich Monarch",
+      "sell_price": 2400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened royal soul-vessel brimming with frost and necrotic mana."
+    },
+    "Cursed Asura Katana Shard": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Asura Blood-Blade Sovereign",
+      "sell_price": 2600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp fragment of a demon sword-saint's blood-drinking blade."
+    },
+    "Chrono Mythril Gear": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Chrono Clockwork Overlord",
+      "sell_price": 2800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating golden cog that ticks backward and forward through time."
+    },
+    "Lizardman Warrior": {
+        "type": "Crafting Material",
+        "rarity": "Uncommon",
+        "dropped_by": "Lizardman Warrior",
+        "sell_price": 32,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A hardened reptilian scale used to reinforce armor and shields."
+    },
+    "Harpy Scout": {
+        "type": "Crafting Material",
+        "rarity": "Uncommon",
+        "dropped_by": "Harpy Scout",
+        "sell_price": 35,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A lightweight flight feather that can be used to craft bows and travel equipment."
+    },
+    "Sand Basilisk": {
+        "type": "Magic Core",
+        "rarity": "Elite",
+        "dropped_by": "Sand Basilisk",
+        "sell_price": 170,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A golden eye containing concentrated petrification magic."
+    },
+    "Inferno Hellhound": {
+        "type": "Magic Core",
+        "rarity": "Elite",
+        "dropped_by": "Inferno Hellhound",
+        "sell_price": 220,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A smoldering ember that retains the hellhound's intense infernal energy."
+    },
+    "Thunder Griffin": {
+        "type": "Crafting Material",
+        "rarity": "Elite",
+        "dropped_by": "Thunder Griffin",
+        "sell_price": 240,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "An electrically charged feather capable of enhancing weapons and armor."
+    },
+    "Dullahan Headless Knight": {
+        "type": "Boss Trophy",
+        "rarity": "Boss",
+        "dropped_by": "Dullahan Headless Knight",
+        "sell_price": 550,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A cursed iron helmet bearing the mark of an ancient headless warrior."
+    },
+    "Abyssal Kraken": {
+        "type": "Boss Material",
+        "rarity": "Boss",
+        "dropped_by": "Abyssal Kraken",
+        "sell_price": 1050,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A container of concentrated abyssal ink capable of enhancing dark magic."
+    },
+    "Tempest Sky-Leviathan": {
+        "type": "Legendary Material",
+        "rarity": "Legendary",
+        "dropped_by": "Tempest Sky-Leviathan",
+        "sell_price": 1900,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A rare atmospheric membrane that stores tremendous storm energy."
+    },
+    "Crimson Vampire Progenitor": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Crimson Vampire Progenitor",
+        "sell_price": 2900,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "An ancient crimson gemstone containing the power of the first vampire bloodline."
+    },
+    "Ragnarok Frost-Fenrir": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Ragnarok Frost-Fenrir",
+        "sell_price": 3100,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A frozen fragment of Fenrir's primal heart, radiating endless winter."
+    },
+    "Infernal Pyre Phoenix": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Infernal Pyre Phoenix",
+        "sell_price": 3300,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A glowing phoenix ash crystal containing the power of rebirth and eternal flame."
+    },
+    "Primordial Chaos God": {
+        "type": "Divine Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Primordial Chaos God",
+        "sell_price": 5000,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A fragment of the original chaos essence from which reality was formed."
+    },
+    "Mycelium Oracle": {
+        "type": "Magic Core",
+        "rarity": "Boss",
+        "dropped_by": "Mycelium Oracle",
+        "sell_price": 850,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A luminous fungal heart containing the memories of an ancient underground network."
+    },
+    "Mirror Wraith": {
+        "type": "Magic Core",
+        "rarity": "Boss",
+        "dropped_by": "Mirror Wraith",
+        "sell_price": 900,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A reflective fragment that stores distorted copies of magical energy."
+    },
+    "Glasswing Moth Matriarch": {
+        "type": "Crafting Material",
+        "rarity": "Boss",
+        "dropped_by": "Glasswing Moth Matriarch",
+        "sell_price": 780,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A shimmering wing fragment used to craft equipment with exceptional magical resistance."
+    },
+    "Cursed Marionette King": {
+        "type": "Magic Core",
+        "rarity": "Boss",
+        "dropped_by": "Cursed Marionette King",
+        "sell_price": 950,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "An enchanted puppet heart containing the magic that controls its cursed strings."
+    },
+    "Runebound Archivist": {
+        "type": "Magic Scroll",
+        "rarity": "Boss",
+        "dropped_by": "Runebound Archivist",
+        "sell_price": 1000,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "An ancient rune-covered manuscript containing fragments of forgotten spells."
+    },
+    "Prismatic Djinn": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Prismatic Djinn",
+        "sell_price": 3200,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A multicolored magical essence containing several intertwined elemental forces."
+    },
+    "Hollow Crown Stag": {
+        "type": "Legendary Material",
+        "rarity": "Legendary",
+        "dropped_by": "Hollow Crown Stag",
+        "sell_price": 1750,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "An ancient antler fragment filled with the lingering magic of a forgotten forest."
+    },
+    "Obsidian Crystal Monarch": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Obsidian Crystal Monarch",
+        "sell_price": 3500,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A perfectly formed black crystal containing the monarch's immense defensive power."
+    },
+    "Tempest Archon": {
+        "type": "Mythic Relic",
+        "rarity": "Mythic",
+        "dropped_by": "Tempest Archon",
+        "sell_price": 3700,
+        "obtainable_from": { "shop": false, "drop": true },
+        "description": "A condensed storm essence that contains the power to command lightning and wind."
+    },
+    "Harpy Tail Feather": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Harpy Scout",
+      "sell_price": 12,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A lightweight, razor-edged plume humming with wind mana."
+    },
+    "Lizardman Bronze Scale": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Lizardman Warrior",
+      "sell_price": 35,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tough, greenish-bronze scale prized for crafting marsh armor."
+    },
+    "Basilisk Petrifying Eye": {
+      "type": "Alchemical Ingredient",
+      "rarity": "Rare",
+      "dropped_by": "Sand Basilisk",
+      "sell_price": 65,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A preserved golden serpent eye that still glints with stone-turning magic."
+    },
+    "Hellhound Cinder Fang": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Inferno Hellhound",
+      "sell_price": 110,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened canine tooth that radiates constant, scorching heat."
+    },
+    "Thunder Griffin Crest": {
+      "type": "Crafting Material",
+      "rarity": "Elite",
+      "dropped_by": "Thunder Griffin",
+      "sell_price": 220,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A golden storm-feather that crackles with static electricity."
+    },
+    "Dullahan Spectral Skull": {
+      "type": "Boss Trophy",
+      "rarity": "Elite",
+      "dropped_by": "Dullahan Headless Knight",
+      "sell_price": 550,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An eerie, glowing skull saturated with underworld soul-fire."
+    },
+    "Kraken Abyssal Tentacle": {
+      "type": "Crafting Material",
+      "rarity": "Boss",
+      "dropped_by": "Abyssal Kraken",
+      "sell_price": 1100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive, mana-dense tentacle segment from the ocean depths."
+    },
+    "Phoenix Ash Feather": {
+      "type": "Mythic Relic",
+      "rarity": "Legendary",
+      "dropped_by": "Infernal Pyre Phoenix",
+      "sell_price": 1750,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An eternal, warm crimson feather that smolders with rebirth flames."
+    },
+    "Fenrir's Frozen Fang": {
+      "type": "Mythic Relic",
+      "rarity": "Legendary",
+      "dropped_by": "Ragnarok Frost-Fenrir",
+      "sell_price": 2000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged fang of eternal permafrost that chills the air around it."
+    },
+    "Progenitor Blood Chalice": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Crimson Vampire Progenitor",
+      "sell_price": 2250,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate crimson goblet overflowing with ancient nocturnal mana."
+    },
+    "Sky-Leviathan Storm Core": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Tempest Sky-Leviathan",
+      "sell_price": 2900,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blinding sphere of condensed stratosphere lightning and wind."
+    },
+    "Chaos God's Genesis Orb": {
+      "type": "Mythic Relic",
+      "rarity": "Mythic",
+      "dropped_by": "Primordial Chaos God",
+      "sell_price": 4500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A swirling galaxy trapped inside a crystal orb, humming with creation energy."
+    },
+    "Minotaur Labrys Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Minotaur Labyrinth-Guard",
+      "sell_price": 160,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy shard of scarred bronze cleaved from a labyrinth guardian's battle-axe."
+    },
+    "Frostbite Wyvern Talon": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Frostbite Wyvern",
+      "sell_price": 95,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved, frost-rimed claw that radiates a faint chill even in warm air."
+    },
+    "Ashen Knight's Ember-Plate": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Ashen Hollow Knight",
+      "sell_price": 310,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soot-blackened shard of plate armor veined with glowing, smoldering embers."
+    },
+    "Bioluminescent Mire Tendril": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Abyssal Mire Stalker",
+      "sell_price": 40,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A rubbery, barbed amphibian appendage that pulses with eerie swamp light."
+    },
+    "Storm-Charged Griffin Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Storm-Crested Griffin",
+      "sell_price": 215,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A cobalt flight feather that crackles with arcs of trapped static electricity."
+    },
+    "Smoldering Cinder-Core": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Heart Golem",
+      "sell_price": 390,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense chunk of fused obsidian housing a miniature, roaring heart of solar magma."
+    },
+    "Hadal Leviathan Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Abyssal Trench Leviathan",
+      "sell_price": 580,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An impossibly dense, barnacle-crusted scale forged under crushing oceanic pressure."
+    },
+    "Blight-Sap Heartwood": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Blight-Root Treant",
+      "sell_price": 190,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gnarled splinter of petrified ironwood oozing luminescent, toxic resin."
+    },
+    "Fractured Chrono-Sand": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Chrono-Shatter Lich",
+      "sell_price": 485,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "Glittering grains of enchanted glass dust that drift upward in defiance of gravity."
+    },
+    "Sun-Tempered Valkyrie Plume": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Solar-Forged Valkyrie",
+      "sell_price": 650,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blinding golden wing-feather warm to the touch like captured midday sunlight."
+    },
+    "Verdigris Incisor": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Copper-Fang Cave Rat",
+      "sell_price": 22,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An oversized, oxidized copper tooth tough enough to score iron."
+    },
+    "Void-Ring Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Void-Crowned Astral Behemoth",
+      "sell_price": 790,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless shard of starlit obsidian plucked from a floating celestial halo."
+    },
+    "Vibrating Bronze Mandible": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Dune-Strider Sand Wyrmling",
+      "sell_price": 125,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A serrated desert-wyrm jaw segment that hums softly when struck."
+    },
+    "Spectral Grave-Tallow": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Tallow-Wick Grave Candle",
+      "sell_price": 18,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A lump of pale, cold wax veined with a faint, luminescent blue glow."
+    },
+    "Serrated Shadow-Scythe": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Gloom-Veil Mantis",
+      "sell_price": 255,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved, obsidian-hardened insect forelimb that stays razor-sharp and drinks in ambient light."
+    },
+    "River-Stone Carapace Shard": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Shell Crab",
+      "sell_price": 32,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A thick chunk of mossy crab shell fused naturally with smooth river pebbles."
+    },
+    "Smoldering Chimera Mane": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Pyre-Crown Chimera",
+      "sell_price": 445,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tuft of coarse, ember-veined fur that radiates steady forge-like warmth."
+    },
+    "Permafrost Boar Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Frost-Tusk Tundra Boar",
+      "sell_price": 105,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy curved ivory tusk coated in a layer of ice that never melts."
+    },
+    "Aether-Charged Wyvern Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Aether-Winged Tempest Wyvern",
+      "sell_price": 715,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent, crystalline dragon scale that hums with trapped high-altitude lightning."
+    },
+    "Bioluminescent Toad Lure": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Bog-Lantern Toad",
+      "sell_price": 28,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spongy, glowing amber bulb that sheds a warm light through thick marsh fog."
+    },
+    "Arcane Mainspring Gear": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Clockwork Brass Sentinel",
+      "sell_price": 235,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricately etched brass cog that continues to spin slowly on its own."
+    },
+    "Ember-Veined Wolf Pelt": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Cinder-Pelt Dire Wolf",
+      "sell_price": 115,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A thick, ash-gray pelt marked with faint glowing lines of residual volcanic heat."
+    },
+    "Prismatic Basilisk Spine": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Crystal-Spine Basilisk",
+      "sell_price": 410,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged spike of deep violet amethyst that refracts light into eerie, shifting patterns."
+    },
+    "Serrated Briar-Leg": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Thorn-Back Briar Hopper",
+      "sell_price": 36,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spring-loaded, bark-skinned insect limb lined with needle-sharp wooden thorns."
+    },
+    "Barnacle-Crusted Ghost Chain": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Dread-Tide Corsair Wraith",
+      "sell_price": 280,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy iron link dripping with freezing, luminescent seawater that never dries."
+    },
+    "Volcanic Slag-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Magma-Scale Salamander",
+      "sell_price": 135,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A bright-orange amphibian scale spotted with glossy, heat-tempered obsidian."
+    },
+    "Glowing Charcoal Shell": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Cinder-Dust Mite",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tiny, soot-covered beetle carapace that glows faintly like a dying hearth coal."
+    },
+    "Void-Welded Black-Iron Plate": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Dread-Forged Abyssal Sovereign",
+      "sell_price": 860,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged shard of dark warlord armor bound together by tendrils of living shadow."
+    },
+    "Glossy Emerald Wing-Case": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Sip Leaf Beetle",
+      "sell_price": 9,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A smooth, leaf-green beetle shell that beads up water droplets like polished jade."
+    },
+    "Astral Moonstone Heart-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Core World-Eater Wyrm",
+      "sell_price": 4950,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flawless scale of celestial moonstone pulsing with the blinding plasma of a newborn star."
+    },
+    "Speckled Crimson Cap": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Spore-Cap Myconid Scout",
+      "sell_price": 62,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A rubbery, white-spotted mushroom cap that releases faint puffs of shimmering spores when squeezed."
+    },
+    "Astrolabe Star-Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Primordial",
+      "dropped_by": "Eternity-Bound Chronos Archon",
+      "sell_price": 19800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shard of solidified time and liquid starlight etched with shifting celestial numerals."
+    },
+    "Iridescent Skimmer Wing": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Skimmer Water Strider",
+      "sell_price": 16,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gossamer, water-repellent insect wing that shimmers with rainbow hues in sunlight."
+    },
+    "Shattered Seraph Halo-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Void-Torn Nether Seraph",
+      "sell_price": 9400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged crescent of fractured celestial glass weeping droplets of violet starlight."
+    },
+    "Copper-Wound Magneto Coil": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Tarnished-Cog Pocket Gremlin",
+      "sell_price": 80,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tightly wound spool of tarnished copper wire that crackles with stray static sparks."
+    },
+    "Ouroboros Genesis Scale": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Ouroboros-Crowned Genesis Dragon",
+      "sell_price": 44500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless, reality-warping scale woven from living nebula fire and rings of creation light."
+    },
+    "Polished River-Quartz Pebble": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Field Mouse",
+      "sell_price": 11,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A smooth, unusually shiny creek pebble treasured by meadow rodents."
+    },
+    "Fractured Oblivion Basalt": {
+      "type": "Crafting Material",
+      "rarity": "Primordial",
+      "dropped_by": "Calamity-Forerunner Oblivion Titan",
+      "sell_price": 27500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of void-charred stone veined with the blinding plasma of a dying star."
+    },
+    "Hollow Oak Acorn-Helm": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Acorn-Helm Squirrel",
+      "sell_price": 12,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A remarkably sturdy oak acorn cap polished smooth by a feisty woodland rodent."
+    },
+    "Firmament Nirvana Plume": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Nirvana-Veil Astral Leviathan",
+      "sell_price": 78000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless, crystalline serpent fin woven from crystallized firmament and silent eternity."
+    },
+    "Olive-Spotted Creek Webbing": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Mud-Skipper Ditch Frog",
+      "sell_price": 10,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A damp, elastic patch of mottled amphibian webbing prized by alchemists for water-repellent salves."
+    },
+    "Hawking Singularity Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Singularity-Heart Void Monarch",
+      "sell_price": 145000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blinding sliver of compressed space-time radiating cold, violet gravitational light."
+    },
+    "Seed-Spangled Meadow Gel": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dandelion-Puff Meadow Slime",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A bouncy glob of sweet-smelling pale-green slime suspended with floating white dandelion seeds."
+    },
+    "Cosmic Loom Star-Spool": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Reality Weaver",
+      "sell_price": 255000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricate spindle wound with shimmering threads of unmanifested starlight and folded fate."
+    },
+    "Amber Star-Tendril Snout": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Cinder-Snout Burrow Mole",
+      "sell_price": 29,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A sensitive, glowing mole nose-star that twitches softly near hidden mineral veins."
+    },
+    "Empyrean Rebirth Ember-Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Crown Astral Phoenix",
+      "sell_price": 11800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant celestial feather blazing with white-gold solar plasma that never cools."
+    },
+    "Rune-Carved Trail Capstone": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Cairn-Moss Stone Hermit",
+      "sell_price": 142,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weathered, lichen-spotted summit stone etched with faint traveler-ward runes."
+    },
+    "Eclipsed Eternity Ring-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Void-Eclipse Leviathan",
+      "sell_price": 435000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved fragment of solidified void-glass radiating silent, light-bending cosmic gravity."
+    },
+    "Dew-Beaded Silver Silk": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Thread Pond Spider",
+      "sell_price": 20,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spool of gleaming, water-resistant marsh spider silk dotted with unbursting dew droplets."
+    },
+    "Omega World-Architect Halo-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega World-Architect",
+      "sell_price": 710000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless fragment of creation glass etched with orbiting galaxies and unmanifested timelines."
+    },
+    "Algae-Crusted Reed Shell": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Hopper Reed Snail",
+      "sell_price": 13,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiral creek-snail shell coated in velvety green river moss."
+    },
+    "Ashen Arbiter Verdict-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Veil Hellfire Arbiter",
+      "sell_price": 15200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged sliver of blackened obsidian greatsword radiating steady, white-hot crucible heat."
+    },
+    "Knotted Iron-Briar Vine": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Briar-Thorn Hedge Stalker",
+      "sell_price": 295,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flexible, wood-hardened creeper lined with razor-sharp thorns and sticky amber resin."
+    },
+    "Eternity-Monarch Firmament Core": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Astral Eternity-Monarch",
+      "sell_price": 1150000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blinding sphere of crystallized creation light housing a miniature, silent cosmos."
+    },
+    "Upside-Down Bluebell Cap": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Bell Clover Sprite",
+      "sell_price": 15,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A sturdy woodland blossom dusted with sparkling fairy-pollen that chimes softly in a breeze."
+    },
+    "Infinity-Seraph Celestial Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Infinity-Seraph",
+      "sell_price": 2150000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant flight feather woven from living starlight and folded space-time."
+    },
+    "Soot-Smudged Hearth Coal": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Cinder-Puff Hearth Sprite",
+      "sell_price": 13,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A warm, lightweight lump of fireplace charcoal that sparks cheerfully when tapped."
+    },
+    "Primordial Leviathan Crown-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Leviathan",
+      "sell_price": 4400000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An impossibly dense, prismatic serpent scale humming with the resonance of unnumbered worlds."
+    },
+    "Frilly Creek-Newt Gill": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Waddle Mud Newt",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A bright, feathery amphibian gill prized by potion-makers for water-breathing brews."
+    },
+    "Cosmos-Sovereign Star-Astrolabe": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Cosmos-Sovereign",
+      "sell_price": 8600000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spinning ring of creation glass etched with shifting celestial coordinates."
+    },
+    "Silver-Striped Badger Claw": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Pouch Brook Badger",
+      "sell_price": 22,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A broad, curved digging claw tough enough to pry apart packed riverbank gravel."
+    },
+    "Origin-Titan Creation Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Origin-Titan",
+      "sell_price": 16800000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of star-forged titan plate blazing with pure dawn plasma."
+    },
+    "Lichen-Dappled Tortoise Scute": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Cap Moss Tortoise",
+      "sell_price": 15,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A thick, mossy shell plate covered in velvety woodland lichen."
+    },
+    "Astral-Apex Eternity Crest": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Astral-Apex",
+      "sell_price": 35000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant, geometric crown fragment pulsing with the light of a newborn cosmos."
+    },
+    "Alpha-Genesis Sovereign Halo": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Alpha-Genesis Sovereign",
+      "sell_price": 32000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A seamless ring of solidified dawn light that warps space around its edges."
+    },
+    "Ribbed Emerald Cricket-Wing": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Meadow Cricket",
+      "sell_price": 12,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent, leaf-green insect wing that hums softly when brushed."
+    },
+    "World-Breaker Void-Prism": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial World-Breaker",
+      "sell_price": 56000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged crystal of collapsed galaxy-glass radiating cold, reality-bending gravity."
+    },
+    "Yellow-Spotted Newt Tail": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Splash Creek Salamander",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A slick, paddle-shaped amphibian tail dotted with bright golden spots."
+    },
+    "Eternity-Weaver Cosmic Thread": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Eternity-Weaver",
+      "sell_price": 99000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An unbreakable filament of woven starlight that binds separate timelines together."
+    },
+    "Blue-Tipped Crawdad Pincer": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Tail Creek Crawdad",
+      "sell_price": 20,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A serrated, rust-red crustacean claw tipped with bright cobalt blue."
+    },
+    "Astral-Omniarch Reality Halo": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Astral-Omniarch",
+      "sell_price": 215000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spinning ring of solidified creation glass containing swirling miniature galaxies."
+    },
+    "Smoky Charcoal Finch-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Cinder-Tuft Ember Finch",
+      "sell_price": 13,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tuft of russet-and-charcoal highland feathers that stays warm to the touch."
+    },
+    "Void-Eater Collapsed Galaxy-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Eater",
+      "sell_price": 495000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy crystal of compressed void-glass radiating cold, space-warping gravity."
+    },
+    "Golden-Throat Meadow Sac": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Meadow Frog",
+      "sell_price": 11,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An elastic, bright-gold amphibian vocal sac used by apothecaries in wind-tonics."
+    },
+    "Infinite-Horizon Serpent Scale": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Infinite-Horizon Leviathan",
+      "sell_price": 1150000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless, prismatic scale woven from living creation light and silent eternity."
+    },
+    "Fern-Spined Moss Quill": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Snout Moss Hedgehog",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A stiff, leaf-green spine tipped with sticky pine resin and morning dew."
+    },
+    "Star-Devourer Eclipse Core": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Star-Devourer",
+      "sell_price": 2700000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blazing sphere of crystallized dawn plasma trapped inside a ring of dark matter."
+    },
+    "Polished Belly-Stone": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Creek-Pebble River Otter",
+      "sell_price": 19,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A remarkably flat, smooth river stone worn glossy from years of cracking stream shells."
+    },
+    "Void-Sculptor Firmament Prism": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Sculptor",
+      "sell_price": 6350000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A geometric shard of outer-cosmos crystal humming with the resonance of unmanifested worlds."
+    },
+    "Stubby Cinnamon Vole-Pelt": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Field Vole",
+      "sell_price": 11,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soft, russet scrap of meadow-rodent fur often used to line winter gloves."
+    },
+    "Rift-Sovereign Reality Crown": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Rift-Sovereign",
+      "sell_price": 16000000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricate diadem of folded space-time and liquid starlight that bends light around itself."
+    },
+    "Seven-Spotted Crimson Shell": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Sip Clover Ladybug",
+      "sell_price": 11,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A glossy, bright-red beetle wing-cover marked with seven coal-black spots."
+    },
+    "Void-Conduit Genesis Lattice": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Conduit",
+      "sell_price": 41500000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shimmering web of creation filaments linking overlapping cosmic dimensions."
+    },
+    "Oversized Sandy Hare-Foot": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Field Hare",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A plush, springy meadow-hare paw prized by travelers as a lucky trail charm."
+    },
+    "Void-Monolith Eternity Slab": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Monolith",
+      "sell_price": 115000000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless monolith fragment carved from solidified starlight and ancient dark matter."
+    },
+    "Fluffy Golden Chick-Down": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Hopper Meadow Chick",
+      "sell_price": 9,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A handful of remarkably soft, sun-yellow pasture feathers."
+    },
+    "Void-Sovereign Apogee Crest": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Sovereign",
+      "sell_price": 320000000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blazing geometric crest radiating pure creation light from beyond the edge of time."
+    },
+    "Mirror-Bright Minnow Scale": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Hopper Brook Minnow",
+      "sell_price": 10,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tiny, reflective silver fish scale that glints like polished tin in sunlight."
+    },
+    "Cosmic-Sculptor Origin Loom-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Omega Primordial Void-Sculptor",
+      "sell_price": 745000000000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline spindle fragment wound with threads of newborn galaxies and folded fate."
+    },
+    "Ribbon-Finned Polliwog Tail": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Tail Creek Tadpole",
+      "sell_price": 9,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent, olive-dappled stream tadpole tail used in basic agility draughts."
+    },
+    "Rusted Iron-Ore Carapace": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Iron-Claw Mire Stalker",
+      "sell_price": 310,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy crustacean shell plate fused with pitted bog-iron barnacles."
+    },
+    "Smoke-Veined Drake Wing-Membrane": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Wing Ember Drake",
+      "sell_price": 580,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tough, leathery wing scrap veined with glowing charcoal embers that never fully cool."
+    },
+    "Permafrost Leviathan Fin-Plate": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Veil Glacial Leviathan",
+      "sell_price": 1980,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent, sapphire-blue dragon scale radiating biting sub-zero chill."
+    },
+    "Tarnished Brass Shepherd-Bell": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Copper-Bell Meadow Ram",
+      "sell_price": 125,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dented pasture bell with a clear, echoing chime prized by sound-mages and smiths."
+    },
+    "Magnetized Storm-Iron Feather": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Storm-Forerunner Valkyrie Warden",
+      "sell_price": 1180,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A metallic silver wing-plume humming with static charge and mountain ozone."
+    },
+    "Amber-Tipped Chimney Plume": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Cinder-Soot Chimney Sparrow",
+      "sell_price": 18,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soot-dusted songbird feather tipped with a warm, glowing orange spark."
+    },
+    "Gilded Chronos Astrolabe-Ring": {
+      "type": "Crafting Material",
+      "rarity": "Primordial",
+      "dropped_by": "Aether-Forged Chronos Behemoth",
+      "sell_price": 4100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy brass-and-starlight ring etched with shifting celestial numerals."
+    },
+    "Thistle-Tangled Ivory Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Uncommon",
+      "dropped_by": "Bristle-Back Thistle Boar",
+      "sell_price": 90,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved, dirt-streaked boar tusk wrapped in sticky pine resin and bramble burrs."
+    },
+    "Creation-Glass Seraph Halo": {
+      "type": "Crafting Material",
+      "rarity": "Transcendent",
+      "dropped_by": "Aether-Crown Astral World-Seraph",
+      "sell_price": 7800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A seamless ring of crystallized starlight humming with harmonic cosmic resonance."
+    },
+    "Webbed Orange Creek-Foot": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Puddle-Hopper Reed Duckling",
+      "sell_price": 11,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A water-repellent duckling foot used by alchemists in swift-swimming tonics."
+    },
+    "Notched Sepulcher Greatsword-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Gloom-Forged Soul-Reaver Knight",
+      "sell_price": 730,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged fragment of blackened dread-iron weeping cold violet grave-mist."
+    },
+    "Bulging Cheek-Pouch Acorn": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Acorn-Pouch Meadow Chipmunk",
+      "sell_price": 14,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A glossy, unusually dense wild hazelnut polished inside a chipmunk's cheek."
+    },
+    "Sapphire Storm-Plume Crest": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Aether-Crown Storm-Spire Griffin",
+      "sell_price": 1550,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant royal-blue griffin feather that crackles with arcs of static lightning."
+    },
+    "Rusted Wrought-Iron Lantern-Cage": {
+      "type": "Crafting Material",
+      "rarity": "Rare",
+      "dropped_by": "Tarnished-Lantern Bog Wisp",
+      "sell_price": 235,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soot-blackened trail lantern housing that still glows faintly with pale-green marsh light."
+    },
+    "Incandescent Core-Obsidian Plate": {
+      "type": "Crafting Material",
+      "rarity": "Primordial",
+      "dropped_by": "Abyssal-Forerunner Magma Leviathan",
+      "sell_price": 4950,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of volcanic dragon armor veined with white-hot core magma."
+    },
+    "Shimmering Velvet Moth-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Dew-Flit Orchard Moth",
+      "sell_price": 13,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pinch of iridescent golden wing-dust that glints softly in moonlight."
+    },
+    "Crystalline Borealis Antler-Tine": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Frost-Crest Tundra Stag",
+      "sell_price": 1310,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp point of solid glacial ice shimmering with emerald and violet northern lights."
+    },
+    "Algae-Spotted Copper Carapace": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Copper-Shell Brook Crab",
+      "sell_price": 25,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A sturdy, rust-colored creek-crab shell flecked with green river moss."
+    },
+    "Triad Leyline Mane-Tuft": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Veil Astral Chimera",
+      "sell_price": 2550,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A braided lock of blazing golden lion-mane humming with solar fire and starlight."
+    },
+    "Scaly River-Beaver Paddle": {
+      "type": "Crafting Material",
+      "rarity": "Common",
+      "dropped_by": "Pebble-Tail Creek Beaver",
+      "sell_price": 33,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A broad, leathery riverbank beaver tail prized by craftsmen for waterproof bindings."
+    },
+        "Hadopelagic Pressure Plate": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Abyssal Trench Leviathan",
+      "sell_price": 1150,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense, obsidian-hard scale forged under crushing ocean depths that faintly pulses with cyan bio-electricity."
+    },
+    "Temporal Mainspring Gear": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Chronos-Forged Clockwork Behemoth",
+      "sell_price": 980,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricate adamantine-and-brass cog that continues to tick backward in defiance of normal time."
+    },
+    "Luminous Spore-Crown Veil": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Blight-Crown Mycelial Sovereign",
+      "sell_price": 1080,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gossamer ribbon of bioluminescent fungal silk radiating potent subterranean spores and ancient life force."
+    },
+    "Molten Quartz Wyrm-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Glass Wyrm Sovereign",
+      "sell_price": 1350,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged fragment of volcanic glass veined with ever-glowing threads of liquid gold and caldera magma."
+    },
+    "Fulminite Tempest Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Gale-Spire Storm Roc",
+      "sell_price": 1520,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy bronze-plumed flight feather that crackles with trapped stratospheric static and howling crosswinds."
+    },
+    "Petrified Cypress Antler-Tine": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Mire-Crown Bog Basilisk",
+      "sell_price": 1740,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gnarled branch of iron-hard bog wood slick with glowing emerald venom and petrifying mineral sap."
+    },
+    "Bioluminescent Kraken Beak-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Abyssal Trench Kraken",
+      "sell_price": 2050,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp piece of deep-sea obsidian chitin capable of slicing cleanly through enchanted steel."
+    },
+    "Boreal Aurora Antler-Crystal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rime-Heart Glacial Behemoth",
+      "sell_price": 2380,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shard of eternal permafrost refracting ribbons of emerald and violet northern lights within its core."
+    },
+    "Astral-Glass Astrolabe Ring": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Chrono-Shatter Clockwork Leviathan",
+      "sell_price": 2750,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded brass gyroscope etched with celestial coordinates that warps gravity when spun."
+    },
+    "Soulfire Ossuary Lantern": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Necro-Spire Bone Seraph",
+      "sell_price": 3150,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A bleached dragon-bone censer housing a cold emerald flame that whispers ancient cathedral hymns."
+    },
+    "Seven-Spectrum Geode Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Prism-Core Crystal Hydra",
+      "sell_price": 3600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flawless subterranean crystal cluster that splits even the faintest glimmer into seven blinding laser beams."
+    },
+    "Dark-Matter Tide Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Void-Tide Abyssal Leviathan",
+      "sell_price": 4100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy, pitch-black sphere swirling with crushed starlight that bends light around its surface."
+    },
+    "Runic Star-Iron Ingot": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aegis-Forge Adamantine Colossus",
+      "sell_price": 4650,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense bar of meteoric adamantine inlaid with glowing brass circuits still warm from a celestial furnace."
+    },
+    "Fractured Eclipse Halo": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Eclipse-Crown Shadow Sovereign",
+      "sell_price": 5280,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crescent of solidified twilight void rimmed with a blinding silver corona of trapped starfire."
+    },
+    "Primordial Ley-Sap Amber": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Verdant-Spire Elder Treant",
+      "sell_price": 5980,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A luminous golden gemstone of hardened world-tree resin preserving a blooming star-blossom inside."
+    },
+    "Ionized Cumulonimbus Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Storm Sky Leviathan",
+      "sell_price": 6800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A caged sphere of crackling ball-lightning suspended inside a storm-forged bronze lattice."
+    },
+    "Incandescent Caldera Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Magma-Core Obsidian Phoenix",
+      "sell_price": 7750,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A volcanic glass feather tipped with molten gold that radiates the undying heat of a supervolcano."
+    },
+    "Weeping Oni Mask Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Hollow Asura",
+      "sell_price": 8800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shard of cracked crimson porcelain etched with shrine seals that leaks wisps of black astral flame."
+    },
+    "Seraphic Spirit-Blade Hilt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Winged Celestial Paladin",
+      "sell_price": 9950,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate silver-and-gold crossguard that projects a humming blade of pure celestial radiance when gripped."
+    },
+    "Frozen-Time Scythe Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Chrono-Reaver Shinigami Executioner",
+      "sell_price": 11300,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged sliver of midnight soul-steel wrapped in violet spiritual pressure that slows dust motes around it."
+    },
+    "Truth-Seeking Astral Orb": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Breaker Astral Titan",
+      "sell_price": 12850,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating sphere of black-and-gold celestial matter humming with gravity-warping martial energy."
+    },
+    "Crimson Philosopher-Array Seal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Astral-Alchemy Gate Sovereign",
+      "sell_price": 14600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded transmutation ring housing a radiant crimson core that sparks with blue alchemical lightning."
+    },
+    "Emerald Giga-Spiral Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tengen-Toppa Spiral Drill-Colossus",
+      "sell_price": 16600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A miniature, endlessly spinning double-helix engine blazing with emerald willpower and cosmic starlight."
+    },
+    "Revving Devil-Cord Sprocket": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Crimson-Chainsaw Blood Fiend",
+      "sell_price": 19200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blood-stained, blackened steel gear that vibrates violently with the roar of a devil's engine."
+    },
+    "Shadow-Monarch Sovereign Dagger-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Abyss-Gaze Shadow Monarch",
+      "sell_price": 22400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged sliver of midnight-forged obsidian steel leaking wisps of violet shadow-flame."
+    },
+    "Liberation Sun-Drum Cloud-Ribbon": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Sun-Drum Liberation Avatar",
+      "sell_price": 26100,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless, buoyant wisp of celestial white steam that hums with a joyful, rhythmic heartbeat."
+    },
+    "Scarlet-Moon Progenitor Chalice": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Crimson-Moon Vampire Progenitor",
+      "sell_price": 30400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate obsidian-and-ruby goblet brimming with crystallized scarlet moonlight that never spills."
+    },
+    "Founding-Paths Hardening Crystal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Titan-Steam Colossal Founding-Golem",
+      "sell_price": 35400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A chunk of translucent azure titan-crystal that radiates blistering steam and golden astral sparks."
+    },
+    "Vermilion Sun-Nichirin Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Breathing Sun-Swordsman",
+      "sell_price": 41200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flame-shaped black-and-crimson katana handguard warm to the touch with eternal sunrise fire."
+    },
+    "Over-Heaven Star-Platinum Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Stand Starlight Duelist",
+      "sell_price": 48000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded star-shaped emblem pulsing with violet spirit-energy that briefly warps dust motes around it."
+    },
+    "Baryon Foxfire Chakra-Tail": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Thunder-Crowned Beast-Sage Jinchuriki",
+      "sell_price": 55800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystallized wisp of crimson-gold beast chakra burning with silent nuclear-sun radiance."
+    },
+    "Eleventh-Dimension Vector Prism": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Star Platinum-Hair Esper",
+      "sell_price": 65000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating platinum octahedron that deflects light and gravity at impossible mathematical angles."
+    },
+    "Six-Eyes Infinity Talisman": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Eye Infinity Sorcerer",
+      "sell_price": 75600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A midnight-blue blindfold ribbon woven with shimmering silver threads that bend space when held."
+    },
+    "Scarlet-Valkyrie Spirit-Hilt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet Valkyrie",
+      "sell_price": 88000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate crimson-and-white crossguard humming with the harmonic chime of seven astral blades."
+    },
+    "True-Dragon Octagram Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Core Astral Demon-Slime",
+      "sell_price": 102500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fluid, silver-blue orb encased in an eight-pointed golden star crackling with black storm-lightning."
+    },
+    "Unbound-Limiter Crimson Glove-Clasp": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Serious-Series Hero",
+      "sell_price": 119000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A surprisingly ordinary-looking crimson buckle radiating an immeasurable, sky-splitting kinetic aura."
+    },
+    "Grinning-Moon Demon-Scythe Gear": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Soul-Resonance Meister",
+      "sell_price": 138500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A black-and-crimson mechanical cog that chimes like a grand piano in sync with its wielder's soul."
+    },
+    "Crimson-Wheel Tsukuyomi Lens": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Eye Crimson-Lotus Phantom",
+      "sell_price": 161000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A ruby-glass monocle etched with three spinning comma-sigils that leaks wisps of inextinguishable black fire."
+    },
+    "Seven-Flame Dragon-King Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Dragon Starlight Fairy-Slayer",
+      "sell_price": 187500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An iridescent dragon scale shimmering with seven distinct colors of roaring ethernano flame."
+    },
+    "Babylon-Treasury Key-Blade": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Lance Golden King-of-Heroes",
+      "sell_price": 218000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jeweled golden key-sword that opens tiny shimmering ripples into an endless royal vault."
+    },
+    "Five-Leaf Anti-Magic Clover-Page": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Winged Anti-Magic Demon-Knight",
+      "sell_price": 254000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A charred, pitch-black parchment inscribed with glowing crimson devil-script that nullifies ambient magic."
+    },
+    "Post-Rose Royal Carapace-Crown": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Crown Ant-King Chimera",
+      "sell_price": 295000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shard of jade-and-obsidian insectoid chitin radiating a serene, blindingly pure golden aura."
+    },
+    "Almighty Twelve-Pupil Cross-Sigil": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Eye Abyssal Quincy-Emperor",
+      "sell_price": 345000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A five-pointed cobalt spirit-cross enveloped in multi-eyed shadow that flickers between possible futures."
+    },
+    "Dragon-Slayer Raw-Iron Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Forge Black-Swordsman Berserker",
+      "sell_price": 395000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy, notch-edged sliver of cursed black iron tempered in astral malice and endless battle."
+    },
+    "Skill-Hunter Crimson Grimoire-Page": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Chain Phantom Spider-Boss",
+      "sell_price": 455000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded parchment torn from a conjured book, inscribed with stolen Nen-runes and sun-and-moon seals."
+    },
+    "Vermilion Geass-Sigil Monocle": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Gaze Red-King Sovereign",
+      "sell_price": 525000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A ruby-tinted imperial lens etched with a glowing bird-shaped sigil that radiates absolute royal authority."
+    },
+    "Murakumogiri Seismic Glaive-Ring": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Sky-Splitting Captain",
+      "sell_price": 605000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy golden ring forged from a supreme-grade halberd that vibrates with space-cracking tremor energy."
+    },
+    "Subjugation-Orb Hogyoku Fragment": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Hogyoku Traitor-Captain",
+      "sell_price": 695000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline azure-violet core pulsing with transcendent spirit-pressure that warps nearby reflections."
+    },
+    "Rhitta High-Noon Sun-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Crown Golden-Armor Demon-Tyrant",
+      "sell_price": 800000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate golden sun-emblem that radiates the blinding, scorching heat of zenith noon."
+    },
+    "Silver-Eyed Crimson Rose-Thorn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Crimson-Rose Shinigami",
+      "sell_price": 920000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp obsidian thorn dripping with ruby soul-dew and surrounded by drifting silver petals."
+    },
+    "Liberation Gear-Five Straw-Ribbon": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Gear Pirate-King Rubber-Emperor",
+      "sell_price": 1060000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crimson-and-gold woven band wrapped in buoyant white celestial steam that pulses like a war-drum."
+    },
+    "Six-Paths Yin-Yang Truth-Orb": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Rinnegan Six-Paths God",
+      "sell_price": 1220000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating black sphere of condensed five-nature chakra that nullifies ambient magic on contact."
+    },
+    "Eighth-Gate Crimson Vapor-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Eight-Gate Crimson-Beast",
+      "sell_price": 1410000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystallized ember of blood-red spirit steam that hums with space-bending taijutsu energy."
+    },
+    "Daiguren Star-Hilt Frost-Petal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Soul-Captain",
+      "sell_price": 1630000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A four-pointed sapphire ice crystal that never melts and chills the air to absolute zero."
+    },
+    "Legendary Emerald Ki-Tail-Tuft": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Martial-Emperor",
+      "sell_price": 1880000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A strand of crimson-gold fur crackling with boundless green plasma and primal Saiyan lightning."
+    },
+    "Emperor-Time Scarlet Chain-Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Vermilion-Chain Phantom",
+      "sell_price": 2170000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gleaming golden link forged from pure specialist aura that glows ruby-red when held."
+    },
+    "Lostvayne Five-Hole Hilt-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Demon-King Meliodas-Phantom",
+      "sell_price": 2500000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An emerald-inlaid fragment of a sacred demon-sword wreathed in inextinguishable violet-black hellfire."
+    },
+    "Question-Mark Rainbow Esper-Crystal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Mob-Explosion Psychic-God",
+      "sell_price": 2880000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A prism of solidified psychic static flickering with iridescent lightning and overwhelming emotional resonance."
+    },
+    "Over-Heaven Emerald-Heart Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Astral-Vampire",
+      "sell_price": 3320000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded, heart-shaped emblem studded with emerald gems that briefly freezes dust motes in midair."
+    },
+    "Flowing-Water Azure Dojo-Ribbon": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Silver-Fang Martial-Grandmaster",
+      "sell_price": 3820000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A silk martial sash woven with twin intertwining currents of azure water-stream and crimson whirlwind ki."
+    },
+    "Pale-Moon Bankai Nodachi-Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Astral-Reaper Shinigami",
+      "sell_price": 28500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pitch-black sword guard etched with hollow-bone runes that radiates cold violet spiritual pressure."
+    },
+    "Seraphic Twelve-Wing Feather-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Winged Astral-Knight Paladin",
+      "sell_price": 31200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless silver-and-gold pinion forged from solid starlight that chimes softly when swung."
+    },
+    "Hadopelagic Coral-Crown Trident-Prong": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Tide Abyssal Sea-Emperor",
+      "sell_price": 34000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded sea-tine encrusted with bioluminescent pearls that pulses with crushing deep-ocean pressure."
+    },
+    "Fire-Fist Crimson-Beaded Necklace": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Flame Straw-Hat Fire-Fist",
+      "sell_price": 24500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy strand of lacquered crimson beads that radiates the unyielding warmth of a roaring solar flame."
+    },
+    "King-of-Hell Cursed Enma-Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Three-Sword Pirate-Swordsman",
+      "sell_price": 27200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A trefoil golden katana guard wreathed in wisps of emerald ghost-fire and crackling black conqueror lightning."
+    },
+    "Eminence-in-Shadow Slime-Steel Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Crimson-Cloak Shadow-Eminence",
+      "sell_price": 29800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shifting droplet of pitch-black astral slime that hums with hyper-condensed violet atomic magic."
+    },
+    "Purgatory Flame-Hashira Nichirin-Hilt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Sun-Breath Hashira-Flame",
+      "sell_price": 31800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flame-shaped white-and-crimson sword guard that burns warmly with the spirit of an ablaze warrior heart."
+    },
+    "Cardinal-Crimson Boosted-Gear Jewel": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Gaze Astral-Dragon Emperor",
+      "sell_price": 34500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant emerald gemstone set in crimson dragon-scale plate that pulses with exponential power."
+    },
+    "One-For-All Stockpile Ember-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist One-For-All Symbol-Hero",
+      "sell_price": 37800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A swirling orb of golden-emerald bio-lightning housing the inherited sparks of seven heroic torchbearers."
+    },
+    "Kamui-Spiral Crimson-Mask Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Scarlet-Spiral Shinobi-Phantom",
+      "sell_price": 41200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fragment of hardened orange-and-white mask etched with a single eyehole that warps nearby space."
+    },
+    "Adolla-Burst Solar-Flame Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Sun-Spirit Fire-Brigade Captain",
+      "sell_price": 44800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A neon-blue and crimson brigade emblem radiating the blinding creation-heat of a primordial sun."
+    },
+    "Red-Secret Living Puppet-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Crimson-Thread String-Tyrant",
+      "sell_price": 48600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A cylindrical crimson core threaded with glowing azure chakra-strings that twitch on their own."
+    },
+    "Dual-Mangekyo White-Fang Talisman": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Eight-Gate White-Fang Shinobi",
+      "sell_price": 52800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A scarred forehead-plate fragment crackling with purple Shiden lightning and spatial static."
+    },
+    "Limit-Breaker Blutz-Wave Tail-Tuft": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-Ape Saiyan",
+      "sell_price": 57400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A strand of crimson-furred Saiyan pelt humming with ruby lightning and primal golden ki."
+    },
+    "Hakka-no-Togame White-Haze Ribbon": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Soul-Reaper",
+      "sell_price": 62400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless silk ribbon woven from absolute-zero lunar mist that freezes moisture on contact."
+    },
+    "Heavenly-Yaksha Birdcage String-Spool": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Crimson-Thread String-Tyrant",
+      "sell_price": 67800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A coil of razor-thin, cloud-tethered white astral thread capable of slicing cleanly through enchanted steel."
+    },
+    "Moonbow-Six-Eyes Flesh-Katana Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Moon-Swordsman",
+      "sell_price": 73600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved sliver of violet-black demon steel veined with crimson runes that emits tiny crescent slashes."
+    },
+    "Kanmuru-Overdrive Storm-Dynamo Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Scarlet-Lightning Striker",
+      "sell_price": 80000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A humming sphere of cobalt-and-crimson bio-electricity that crackles at neural reflex speed."
+    },
+    "Gae-Bolg Barbed Crimson Spear-Tip": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Lance Crimson-Spiral Lancer-Knight",
+      "sell_price": 87000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged, blood-red cursed lance-point etched with glowing Norse runes that hums with inverted causality."
+    },
+    "Howitzer-Cluster Nitro-Gauntlet Pin": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Sun-Spirit Explosion-Prodigy",
+      "sell_price": 94600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy steel safety ring warm with volatile nitro-sparks and concussive blast energy."
+    },
+    "Phosphor-Equilibrium Cold-Flame Prism": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flame Half-Cold Prodigy",
+      "sell_price": 103000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dual-hued crystal housing sapphire permafrost on one side and luminescent cyan-white cold-fire on the other."
+    },
+    "Dimension-Slash Black-Bull Katana-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Dark-Cloak Black-Bull Captain",
+      "sell_price": 112000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pitch-black blade fragment wreathed in midnight shadow-magic that leaves tiny spatial rifts in the air."
+    },
+    "Hakai-Destroyer Amethyst Collar-Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon God-of-Destruction",
+      "sell_price": 122000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded celestial ornament pulsing with violet destruction energy that disintegrates stray dust motes."
+    },
+    "Bounce-Man Tribal Armament-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Rubber-Soul Pirate-Captain",
+      "sell_price": 133000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A vulcanized obsidian-and-crimson gauntlet plate venting wisps of white steam and Conqueror lightning."
+    },
+    "Lake-Toya Silver-Soul Hilt-Charm": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Silver-Soul Samurai-Demon",
+      "sell_price": 145000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A splinter of engraved celestial wood blazing with defiant silver-white Shiroyasha ghost-fire."
+    },
+    "Leidenschaftlich Emerald-Brooch Prism": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Violet-Evergarden Auto-Valkyrie",
+      "sell_price": 158000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A teardrop emerald jewel framed in articulated silver filigree that glows warmly with heartfelt starlight."
+    },
+    "Scarlet-Overlord Third-Eye Diadem": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Scarlet-Overlord",
+      "sell_price": 172000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged obsidian-and-crimson brow crest housing a pulsing ruby gem of abyssal underworld starlight."
+    },
+    "Mahapadma Sub-Zero Officer-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Ice-General",
+      "sell_price": 188000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline snow-white imperial insignia that chills the surrounding air to absolute zero."
+    },
+    "Asuramaru Cursed-Gear Demon-Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Crimson-Eye Demon-Progenitor",
+      "sell_price": 205000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A horned black-and-scarlet sword guard pulsing with ancient progenitor blood-magic and seraphic light."
+    },
+    "Ashen-Glacier Crucible Chain-Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flame Spirit-Swordsman",
+      "sell_price": 224000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spirit-forged link radiating roaring solar fire on one half and unmelting glacier frost on the other."
+    },
+    "Fuwa-Fuwa Golden-Lion Steering-Wheel": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-Lion Emperor",
+      "sell_price": 244000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded helm-fragment that floats weightlessly in midair, surrounded by swirling golden vacuum-winds."
+    },
+    "Apocalypse-Dragon Anti-Magic Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Scarlet-Calamity Dragon-Slayer",
+      "sell_price": 266000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An obsidian dragon scale veined with glowing cerulean tribal markings that devours ambient elemental magic."
+    },
+    "Hakuteiken White-Emperor Ice-Feather": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Soul-Archon",
+      "sell_price": 290000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-edged pinion of pure white lunar frost that scatters shimmering sakura-ice petals."
+    },
+    "Perfected-Instinct Silver-Aura Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Crimson-Brawler",
+      "sell_price": 316000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A star-speckled white-blue emblem humming with calm, autonomous divine martial energy."
+    },
+    "Infinity-Castle Biwa-Blood Crystal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Blood-Sword Demon",
+      "sell_price": 345000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pulsing ruby-black prism veined with golden kanji runes that radiates suffocating progenitor bloodlust."
+    },
+    "Hero-of-Hell Intestine-Scarf Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Crimson-Chainsaw Devil-Hero",
+      "sell_price": 376000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened devil-steel chainsaw tooth that vibrates with the roar of a primordial engine."
+    },
+    "Amaru-Two-Hundred-Million-Volt Tomoe": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Scarlet-Lightning God",
+      "sell_price": 410000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded celestial thunder-drum comma crackling with crimson-gold divine plasma and thunderclaps."
+    },
+    "Hematite-Sanguine Greatsword-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Blood-Sword Demon",
+      "sell_price": 448000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged sliver of crystallized demon blood that drinks ambient heat and hums with carnage."
+    },
+    "Selene-Prism Eclipse Halberd-Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Moon-Reaper",
+      "sell_price": 490000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crescent tip of gilded lunar silver that bends local gravity and glows with pale eclipse light."
+    },
+    "Madness-Wavelength Soul-Scythe Cog": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Soul-Eater Meister",
+      "sell_price": 535000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A black-and-crimson mechanical gear that resonates with a piercing, harmonic soul-frequency."
+    },
+    "Over-Heaven Star-Platinum Visor-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Astral-Brawler",
+      "sell_price": 585000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded hand-and-star emblem pulsing with violet spirit-energy that briefly halts nearby dust motes."
+    },
+    "Rakuyo-Princess Amethyst Parasol-Rib": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Silver-Soul Yato-Princess",
+      "sell_price": 640000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An indestructible strut of violet astral steel warm with untamed Yato-clan warrior spirit."
+    },
+    "Seven-Star Ascendant Crown-Orb": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Platinum Scarlet-Overlord Ascendant",
+      "sell_price": 700000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating emerald-crimson star sphere that orbits its holder and radiates sovereign dragon-king pressure."
+    },
+    "Anti-Spiral Quantum-Static Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Abyssal Anti-Spiral Sovereign",
+      "sell_price": 765000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pitch-black geometric prism etched with jagged white static-lines that warps probability around it."
+    }
+
+  },
+    "consumables": {
+    "Minor Health Potion": {
+      "type": "Potion",
+      "heal_hp": 50,
+      "heal_mp": 0,
+      "price": 20,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A sweet red herb tonic that restores 50 HP."
+    },
+    "Greater Health Potion": {
+      "type": "Potion",
+      "heal_hp": 180,
+      "heal_mp": 0,
+      "price": 65,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A potent crimson elixir that restores 180 HP."
+    },
+    "Minor Mana Potion": {
+      "type": "Potion",
+      "heal_hp": 0,
+      "heal_mp": 50,
+      "price": 25,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A sparkling blue potion that restores 50 MP."
+    },
+    "Greater Mana Potion": {
+      "type": "Potion",
+      "heal_hp": 0,
+      "heal_mp": 180,
+      "price": 75,
+      "obtainable_from": { "shop": true, "drop": true },
+      "description": "A concentrated mana draught that restores 180 MP."
+    }
+  }
+}
