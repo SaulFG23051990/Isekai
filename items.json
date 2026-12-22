@@ -2642,7 +2642,175 @@
       "sell_price": 765000,
       "obtainable_from": { "shop": false, "drop": true },
       "description": "A pitch-black geometric prism etched with jagged white static-lines that warps probability around it."
-    }
+    },
+    "Sanguine-Edge Ruby Greatsword-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Blood-Sword Knight",
+      "sell_price": 740000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged sliver of ruby-veined demon steel that drinks ambient heat and hums with abyssal blood-fire."
+    },
+    "Shadow-Monarch Dual-Heart Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Scarlet-Moon Shadow-Monarch",
+      "sell_price": 830000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pulsing obsidian crystal beating with a second rhythmic pulse of boundless violet shadow-mana."
+    },
+    "Ultra-Ego Royal-Saiyan Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-King Saiyan",
+      "sell_price": 930000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded white-and-cobalt armor emblem crackling with royal-blue god-ki and amethyst Destroyer sparks."
+    },
+    "Eternal-Glacier Crystal Saber-Hilt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower White-Queen",
+      "sell_price": 1045000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A snowflake-shaped guard of unmelting sapphire permafrost that chills the surrounding air to absolute zero."
+    },
+    "Perfect-Susanoo Tengu War-Fan": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Gaze Crimson-Wheel Shadow-Sovereign",
+      "sell_price": 1175000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A miniature gourd-shaped charm etched with crimson wheel-sigils that reflects ambient magic."
+    },
+    "Blood-Moon Progenitor Crown-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Blood-Moon Emperor",
+      "sell_price": 1320000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A horned ruby-and-obsidian diadem fragment radiating suffocating imperial vampire-lord pressure."
+    },
+    "Matured-Daiguren Star-Hilt Petal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Soul-Captain",
+      "sell_price": 1320000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A four-pointed ice crystal from a matured frost-dragon bankai that scatters shimmering snow-blossoms."
+    },
+    "Pale-Moon Bankai Nodachi-Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Astral-Reaper Shinigami",
+      "sell_price": 1480000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pitch-black sword guard etched with hollow-bone runes that radiates cold violet spiritual pressure."
+    },
+    "Fuwa-Fuwa Golden-Lion Helm-Spoke": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-Lion Emperor",
+      "sell_price": 1660000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded steering-wheel spoke that hovers weightlessly in midair, surrounded by golden vacuum-winds."
+    },
+    "Time-Rift Arcane-Dragon Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Scarlet-Calamity Dragon-Slayer",
+      "sell_price": 1860000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An obsidian dragon scale veined with glowing cerulean tribal circuitry that devours ambient spells."
+    },
+    "Autonomous-Instinct Silver-Gi Sash": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Crimson-Brawler",
+      "sell_price": 2080000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gold-trimmed crimson sash shimmering with star-speckled white-blue divine martial aura."
+    },
+    "Phoenix-Haori Sun-Crest Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Eye Flame-Knight",
+      "sell_price": 15800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A sun-shaped golden katana guard that burns warmly with unyielding white-gold phoenix fire."
+    },
+    "Azure-Tempest Thunder-Drum Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Azure-Dragon Storm-Monk",
+      "sell_price": 17500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A cobalt-and-gold celestial ring crackling with high-voltage storm static and rolling thunder."
+    },
+    "Void-Ronin Shattered Silver-Mask": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Obsidian-Void Phantom-Ronin",
+      "sell_price": 19400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A half-mask of midnight steel etched with violet rift-lines that bends nearby light."
+    },
+    "Yggdrasil-Starwood Bow-Splinter": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Bow Emerald-Wind Forest-Sovereign",
+      "sell_price": 21600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A living sliver of luminous emerald timber that sprouts glowing moss and morning starlight."
+    },
+    "Hadal-Pearl Bioluminescent Trident-Tine": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Tide Abyssal Siren-Empress",
+      "sell_price": 23800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A coral-and-gold trident prong encrusted with deep-sea pearls pulsing with crushing ocean pressure."
+    },
+    "Star-Forge Runic Mithril-Ingot": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Hammer Golden-Forge Dwarf-King",
+      "sell_price": 26200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy bar of magma-tempered celestial metal carved with glowing golden dwarven runes."
+    },
+    "Sky-Archipelago Levitation-Stone": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-Lion Emperor",
+      "sell_price": 29000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A golden-veined sky-island pebble that floats inches above any surface in swirling wind currents."
+    },
+    "Eclipse-Kodachi Midnight-Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Moon Night-Assassin",
+      "sell_price": 32200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crescent guard of void-forged steel that swallows stray light and radiates silent nocturnal dread."
+    },
+    "Thousand-Hand Golden Prayer-Bead": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Golden-Sun Monk",
+      "sell_price": 35500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A polished orb of solar-gold sandalwood that chimes softly and radiates warm dawn starlight."
+    },
+    "Constellation-Grimoire Astrolabe-Ring": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Abyssal Star-Weaver Monarch",
+      "sell_price": 39000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An interlocking ring of golden star-script orbiting a tiny, gravity-warping violet singularity."
+    },
 
   },
     "consumables": {
