@@ -2939,6 +2939,86 @@
       "obtainable_from": { "shop": false, "drop": true },
       "description": "A checkered crimson-and-gold blade etched with jingling bell-glyphs that tilts nearby gravity."
     },
+    "Caldera-Crown Molten Heartstone": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Crown Magma Behemoth",
+      "sell_price": 29500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of cracked obsidian encasing a pulsing core of eternal white-hot magma."
+    },
+    "Permafrost Aurora Spine-Crystal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Spire Glacial Wyrm",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-edged shard of unmelting sapphire glacier ice that refracts pale northern lights."
+    },
+    "Fulmination Copper-Cloud Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tempest-Forge Thunder Griffin",
+      "sell_price": 29000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy bronze-plated primary feather that hums with trapped hurricane static."
+    },
+    "Blight-Heart Petrified Venom-Gland": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Blight-Root World-Eater Hydra",
+      "sell_price": 30000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gnarled ironwood sac weeping luminescent emerald toxin that hisses against steel."
+    },
+    "Astral-Orrery Mainspring Gyroscope": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Clockwork-Aeon Brass Colossus",
+      "sell_price": 30000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricate assembly of interlocking celestial brass rings that spins perpetually without wind."
+    },
+    "Black-Corona Eclipse Halo-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Umbral-Shroud Eclipse Seraph",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved fragment of blackened silver rimmed with cold, burning twilight starfire."
+    },
+    "World-Root Glowing Amber Sap-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Verdant-Thorn Elder Treant",
+      "sell_price": 29500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fossilized droplet of primeval golden resin pulsing with emerald forest light."
+    },
+    "Incandescent Dawn-Rebirth Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Pyre-Heart Phoenix Sovereign",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless tail feather woven from molten gold that radiates the warmth of a rising sun."
+    },
+    "Weeping-Spire Violet Soulfire Font": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Dread-Spire Abyssal Gargoyle",
+      "sell_price": 30000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A carved obsidian keystone hollowly cradling a flame of cold violet spirit-fire."
+    },
+    "Kaleidoscope Star-Silk Spinneret": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Crystal-Prism Astral Arachnid",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A faceted quartz organ trailing spools of unbreakable, starlight-woven silk thread."
+    },
     "Sunken-Constellation Brass Sextant-Lens": {
       "type": "Crafting Material",
       "rarity": "Mythic",
@@ -2946,7 +3026,80 @@
       "sell_price": 32500,
       "obtainable_from": { "shop": false, "drop": true },
       "description": "A barnacle-crusted astronomical lens filled with swirling black brine and alien sea-green starlight."
+    },
+    "Fulgurite Sun-Scarab Crown Jewel": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Sand-Wraith Dune-Sovereign",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ancient emerald scarab encased in lightning-fused golden desert glass."
+    },
+    "Scarlet-Eclipse Branded Alpha-Fang": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Crimson-Vein Blood-Moon Lycanthrope",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive, obsidian-hard canine etched with glowing crimson lunar runes."
+    },
+    "Crucible-Forged Slag-Iron Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Forge Hellfire Minotaur",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy, brass-banded horn whose cracked iron tip still glows with furnace embers."
+    },
+    "Iridescent Nightmare-Eyespot Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Gloom-Weaver Nightmare Moth",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A velvety obsidian wing-scale marked with a hypnotic crescent that shimmers with violet dream-dust."
+    },
+    "Frost-Quenched Runic Valkyrie-Spearhead": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rime-Forged Valkyrie Automaton",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A pale sapphire spear tip set in engraved mithril that coats the surrounding air in frost."
+    },
+    "Singularity Nebula-Ink Mantle-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Vortex-Maw Void-Kraken",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense, iridescent organ swirling with star-speckled void ink and faint gravitational pull."
+    },
+    "Gilded Kintsugi Sun-Mirror Prism": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aurelia-Spire Sun-Forged Colossus",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A polished golden reflector mended with veins of solidified dawnlight."
+    },
+    "Ninth-Gate Blue-Soulfire Collar-Spike": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Brimstone-Crown Abyssal Cerberus",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A charred iron spike wreathed in roaring azure underworld flames that never consume the metal."
+    },
+    "Genesis Star-Loom Nebula Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Celestial-Loom Star-Phoenix Dragon",
+      "sell_price": 34000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ethereal dragon feather woven from shimmering constellation silk and pure creation starlight."
     }
+
 
   },
     "consumables": {
