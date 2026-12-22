@@ -182,7 +182,7 @@
       "description": "Crafted from the silver mane of a mythical Fenrir, commanding absolute obedience from all beasts."
     }
   },
-      "armor": {
+  "armor": {
     "Padded Leather Tunic": {
       "type": "Light Armor",
       "class_req": "Hero",
@@ -384,7 +384,7 @@
       "description": "Cloak fashioned from the silver fur of an ancient Fenrir deity."
     }
   },
-      "accessories": {
+  "accessories": {
     "Copper Vitality Ring": {
       "type": "Ring",
       "class_req": "Any",
@@ -474,7 +474,7 @@
       "description": "A divine celestial ring that grants overwhelming blessing to its bearer."
     }
   },
-      "materials": {
+  "materials": {
     "Slime Gel": {
       "type": "Monster Drop",
       "rarity": "Common",
@@ -3098,11 +3098,170 @@
       "sell_price": 34000,
       "obtainable_from": { "shop": false, "drop": true },
       "description": "An ethereal dragon feather woven from shimmering constellation silk and pure creation starlight."
+    },
+    "Hadal-Vortex Barbed Harpoon-Tentacle": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Tide Abyssal Kraken-Lord",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A calcified, spear-tipped tentacle segment encrusted with bioluminescent deep-sea barnacles."
+    },
+    "Pale-Pyre Serrated Ossuary-Scythe": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Ashen-Veil Bone-Reaper Mantis",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-edged forelimb blade carved from bleached dragon-bone and veined with cold blue necro-fire."
+    },
+    "Jade-Storm Branched Lightning-Antler": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Storm-Crowned Thunder-Stag Kirin",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline jade tine that crackles continuously with trapped violet thunderhead static."
+    },
+    "Vitrified Solar-Gaze Fulgurite Scale": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Pyre-Glass Basilisk Sovereign",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent plate of volcanic glass veined with glowing magma and refracting golden light."
+    },
+    "Rose-Window Gilded Reliquary-Censer": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cursed-Reliquary Bone-Choir Archon",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tarnished silver incense burner inlaid with saint-bone filigree and cracked stained-glass shards."
+    },
+    "Astral-Baleen Stardust Rift-Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Forlorn Nebula Leviathan-Wraith",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A luminous sphere of compressed nebula dust that hums with the distant echo of deep-space whale song."
+    },
+    "Tectonic Amethyst-Cavern Geode-Plate": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Iron-Vein Geode-Behemoth Turtle",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of raw iron ore split open to reveal razor-sharp violet quartz crystals."
+    },
+    "Nine-Tail Sacred Jade Shrine-Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Whisper-Veil Kitsune Oracle",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating orb of pale jade wrapped in charred prayer-talismans and dancing cyan foxfire."
+    },
+    "Zero-Hour Silver Time-Sand Astrolabe": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rift-Forged Chrono-Golem Warden",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fractured copper ring housing suspended grains of silver sand that drift upward against gravity."
+    },
+    "Molten-Amber Ember-Vine Antler-Bough": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Bramble Ash-Stag Sovereign",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gnarled branch of charred ironwood woven with smoldering vines and weeping liquid golden resin."
+    },
+    "Bioluminescent Kelp-Silk Coral-Crown": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Gloom-Tide Abyssal Siren-Empress",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A delicate diadem of calcified sea-ivory draped in glowing cyan deep-ocean silk."
+    },
+    "Shatter-Glass Venomous Wyvern-Stinger": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Wing Dread Wyvern Sovereign",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A barbed obsidian tail-spike dripping luminescent emerald venom that etches stone."
+    },
+    "Twelve-Constellation Gilded Oracle-Mask": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Forge Astral Griffin-Sphinx",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A serene celestial bronze visage etched with orbiting astrological glyphs and a third eye of white-gold light."
+    },
+    "Planetary-Mantle Incandescent Sail-Fin": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Vein Magma-Core Salamander",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged crest of cracked volcanic basalt veined with uncooling white-hot magma."
+    },
+    "Twilight-Chrysalis Amethyst Soul-Lantern": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Gloom-Spire Void-Moth Matriarch",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A crystalline violet cage containing swirling lunar powder and a cold wisp of astral spirit-light."
+    },
+    "Absolute-Zero Boreal Permafrost-Heart": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Crown Boreal Wendigo-King",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged core of blue glacier ice that radiates lethal polar chill and never thaws."
+    },
+    "Over-Pressure Celestial Bronze Dynamo-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Brass-Arcana Steam-Dreadnought Chimera",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A riveted brass pressure-vessel humming with trapped blue aether and superheated steam."
+    },
+    "Fifth-Sun Carved Jade Brow-Disk": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Verdant-Crown Jade-Scale Quetzalcoatl",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ancient emerald sun-medallion rimmed with iridescent feathers that refracts midday radiance."
+    },
+    "Bio-Arcane Bioluminescent Cap-Spore": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Blight-Spore Abyssal Myconid-Colossus",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A petrified fungal nodule weeping glowing violet hyphae and corrosive subterranean amber."
+    },
+    "Nebula-Stinger Crystallized Aether-Quill": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Crown Astral Manticore-Lord",
+      "sell_price": 34000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp tail spine forged from solidified violet starfire and dripping cosmic venom."
     }
 
-
   },
-    "consumables": {
+  "consumables": {
     "Minor Health Potion": {
       "type": "Potion",
       "heal_hp": 50,
