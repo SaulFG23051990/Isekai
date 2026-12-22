@@ -2699,14 +2699,6 @@
       "obtainable_from": { "shop": false, "drop": true },
       "description": "A four-pointed ice crystal from a matured frost-dragon bankai that scatters shimmering snow-blossoms."
     },
-    "Pale-Moon Bankai Nodachi-Tsuba": {
-      "type": "Crafting Material",
-      "rarity": "Mythic",
-      "dropped_by": "Calamity-Scythe Astral-Reaper Shinigami",
-      "sell_price": 1480000,
-      "obtainable_from": { "shop": false, "drop": true },
-      "description": "A pitch-black sword guard etched with hollow-bone runes that radiates cold violet spiritual pressure."
-    },
     "Fuwa-Fuwa Golden-Lion Helm-Spoke": {
       "type": "Crafting Material",
       "rarity": "Mythic",
@@ -2811,6 +2803,150 @@
       "obtainable_from": { "shop": false, "drop": true },
       "description": "An interlocking ring of golden star-script orbiting a tiny, gravity-warping violet singularity."
     },
+    "Consecrated Silver Stake-Cartridge": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Crimson-Flame Vampire-Hunter",
+      "sell_price": 4200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A rune-etched silver rifle shell warm with purifying dawn fire and nocturnal hunter's resolve."
+    },
+    "Jotun-Warlord Thunder-Maul Rune": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Hammer Sky-Splitter Giant-Berserker",
+      "sell_price": 4800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of storm-forged iron carved with glowing giant-clan runes that hum with rolling thunder."
+    },
+    "Philosopher-Vial Emerald Panacea": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Emerald-Venom Plague-Alchemist",
+      "sell_price": 5500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A reinforced crystal ampoule swirling with luminescent jade toxins and gold-green alchemical light."
+    },
+    "Sol-Invictus Winged Halberd-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Lance Golden-Sun Valkyrie-Archon",
+      "sell_price": 6250,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gilded celestial emblem radiating pure sunrise starlight and serene seraphic authority."
+    },
+    "Permafrost-Nodachi Crystal Hilt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Glacier-Samurai",
+      "sell_price": 7050,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A hexagonal guard of unmelting sapphire glacier ice that freezes stray moisture on contact."
+    },
+    "Midnight-Coven Sanguine Chalice-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Scythe Midnight-Coven Blood-Witch",
+      "sell_price": 7900,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A ruby-inlaid obsidian fragment etched with nocturnal hex-circles that glows beneath moonlight."
+    },
+    "Autonomous-Instinct Crimson Gi-Tassel": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Fist Star-Dragon Crimson-Brawler",
+      "sell_price": 8800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gold-threaded crimson sash fragment shimmering with star-speckled white-blue divine martial aura."
+    },
+    "Kusarigama-Chain Shadow-Iron Weight": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Scarlet-Moon Shadow-Shinobi",
+      "sell_price": 9800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense, void-forged iron ball tethered to dark links that swallows light and radiates silent dread."
+    },
+    "Hakuteiken White-Emperor Glaive-Feather": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Frost-Flower Soul-Archon",
+      "sell_price": 11000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weightless pinion of pure white lunar frost that scatters shimmering sakura-ice petals."
+    },
+    "Obscuring-Clouds White-Katana Tsuba": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Blade Violet-Mist Soul-Swordsman",
+      "sell_price": 15600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A snow-white rectangular sword guard wreathed in swirling, disorienting wisps of silver lunar mist."
+    },
+    "Thirteenth-Hour Brass Pendulum-Cog": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Bell Astral-Clockwork Chronarch",
+      "sell_price": 16900,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An intricate golden escapement gear etched with Roman numerals that ticks backward in slow motion."
+    },
+    "Mycelium-Lantern Foxfire Spore-Cap": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Chime Fungal-Spore Mycelium-Titan",
+      "sell_price": 18500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A luminescent indigo shelf-fungus cap that drifts gently and releases sparkling cyan-violet spores."
+    },
+    "Kintsugi-Gold Masterpiece Palette-Shard": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Chime Painted-Canvas Mirage-Maestro",
+      "sell_price": 20250,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A porcelain fragment mended with glowing seams of liquid gold leaf and vibrant oil pigments."
+    },
+    "Phantom-Opera Crystal Baton-Tip": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Chord Velvet-Opera Phantom-Conductor",
+      "sell_price": 22250,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A faceted prism of ivory and quartz that hums with a haunting, resonant minor-key chord."
+    },
+    "Lapis-Scarab Pharaoh Sun-Disc": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Gaze Gilded-Scarab Pharaoh-Lich",
+      "sell_price": 24500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A burial-gold scarab amulet inlaid with lapis lazuli that radiates scorching noon desert sunlight."
+    },
+    "Hypervelocity Tungsten Rail-Slug": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Pulse Neon-Cybernetic Railgun-Sniper",
+      "sell_price": 27000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A scored tungsten-carbide dart humming with residual cyan magnetic charge and orbital telemetry."
+    },
+    "Harlequin-Masquerade Gilded Shear-Blade": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Chime Porcelain-Jester Puppet-Sovereign",
+      "sell_price": 29750,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A checkered crimson-and-gold blade etched with jingling bell-glyphs that tilts nearby gravity."
+    },
+    "Sunken-Constellation Brass Sextant-Lens": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Calamity-Eye Eldritch-Star-Sunken Leviathan-Herald",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A barnacle-crusted astronomical lens filled with swirling black brine and alien sea-green starlight."
+    }
 
   },
     "consumables": {

@@ -57153,8 +57153,3639 @@
       "sell_price": 39000,
       "obtainable_from": { "shop": false, "drop": true },
       "description": "An interlocking ring of golden star-script orbiting a tiny, gravity-warping violet singularity."
+    },
+  "Calamity-Blade Crimson-Flame Vampire-Hunter": {
+    "description": "A towering, silver-haired astral night-stalker draped in a crimson-lined obsidian trench coat and wide-brimmed hunter's hat, wielding a silver-forged stake-rifle and a chain-whip wreathed in purifying dawn fire.",
+    "tier": "Mythic",
+    "level": 120,
+    "stats": {
+      "health": 9800,
+      "mana": 3100,
+      "strength": 445,
+      "defense": 395,
+      "speed": 410
+    },
+    "moveset": [
+      {
+        "name": "Silver-Chain Rose-Whip Slash",
+        "type": "Physical",
+        "element": "Light",
+        "level_req": 1,
+        "damage": 545,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Snaps a blessed silver chain-whip in a wide arc, trailing sparks of purifying dawn fire."
+      },
+      {
+        "name": "Consecrated-Cloak Ward",
+        "type": "Defense",
+        "element": "Light",
+        "level_req": 6,
+        "damage": 0,
+        "mana_cost": 195,
+        "cooldown": 3,
+        "effect": "Ignites glowing silver sigils across its obsidian trench coat to repel dark magic, reducing incoming damage by 60% for 2 turns.",
+        "description": "Sweeps its brimmed hat low behind a shimmering barrier of golden cross-glyphs."
+      },
+      {
+        "name": "Nocturnal-Inquisitor Dread",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 12,
+        "damage": 415,
+        "mana_cost": 260,
+        "cooldown": 3,
+        "effect": "Flares its crimson eyes beneath its hat brim with relentless predator focus, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects suffocating hunter's pressure that chills nerves and slows enemy reactions."
+      },
+      {
+        "name": "Blessed-Stake Rifle Pierce",
+        "type": "Piercing Physical",
+        "element": "Light",
+        "level_req": 18,
+        "damage": 670,
+        "mana_cost": 325,
+        "cooldown": 4,
+        "description": "Fires a rune-etched silver stake at supersonic velocity straight through shields and breastplates."
+      },
+      {
+        "name": "Silver-Thorn Binding Snare",
+        "type": "Crowd Control",
+        "element": "Light",
+        "level_req": 24,
+        "damage": 600,
+        "mana_cost": 405,
+        "cooldown": 4,
+        "effect": "Coils glowing silver chain-links around a target's limbs that sear dark energy, preventing movement for 1 turn.",
+        "description": "Flicks its wrist to lock an enemy motionless in consecrated metal."
+      },
+      {
+        "name": "Crimson-Buckshot Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Fire",
+        "level_req": 30,
+        "damage": 730,
+        "mana_cost": 480,
+        "cooldown": 4,
+        "description": "Sweeps its heavy stake-rifle horizontally to unleash a wide blast of incendiary silver shrapnel across all foes."
+      },
+      {
+        "name": "Dawn-Elixir Vial Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 36,
+        "damage": 0,
+        "heal": 2020,
+        "mana_cost": 575,
+        "cooldown": 4,
+        "description": "Crushes a glowing amber vial at its chest to bathe its wounds in restorative dawn starlight."
+      },
+      {
+        "name": "Solar-Crucifix Prism Cannon",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 42,
+        "damage": 935,
+        "mana_cost": 675,
+        "cooldown": 4,
+        "description": "Raises a gleaming silver cross-relic to fire a blinding, continuous beam of golden sunlight."
+      },
+      {
+        "name": "Gun-Kata Silver-Whip Blitz",
+        "type": "Multi-Hit",
+        "element": "Fire",
+        "level_req": 48,
+        "damage": 1105,
+        "mana_cost": 790,
+        "cooldown": 5,
+        "description": "Dances through gunfire and chain-lashes, striking a target from every angle in a blur of sparks."
+      },
+      {
+        "name": "Dhampir-Fang Essence Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 55,
+        "damage": 1225,
+        "lifesteal": 612,
+        "mana_cost": 900,
+        "cooldown": 5,
+        "description": "Draws glowing streams of warm vitality from a weakened foe into its cursed dhampir heart."
+      },
+      {
+        "name": "Hallowed-Cinder Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Fire",
+        "level_req": 62,
+        "damage": 1380,
+        "mana_cost": 1035,
+        "cooldown": 6,
+        "description": "Slams a blazing silver stake into the ground, detonating a ring of purifying fire across all foes."
+      },
+      {
+        "name": "Hunter's Dawnfire-Ash Torrent",
+        "type": "Magic",
+        "element": "Fire",
+        "level_req": 69,
+        "damage": 1555,
+        "mana_cost": 1175,
+        "cooldown": 6,
+        "description": "Projects a roaring river of white-gold dawn fire, silver sparks, and scorching ash."
+      },
+      {
+        "name": "Aura of the Crimson-Moon Slayer",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 76,
+        "damage": 1485,
+        "mana_cost": 1325,
+        "cooldown": 6,
+        "effect": "Manifests a towering, eclipsed blood-moon behind its coat, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating nocturnal hunter dread that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Unleashed-Dhampir Noble Awakening",
+        "type": "Transformation",
+        "element": "Darkness",
+        "level_req": 84,
+        "damage": 0,
+        "heal": 2950,
+        "mana_cost": 1505,
+        "cooldown": 9,
+        "effect": "Restores 2950 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Sheds its hat to reveal blazing crimson eyes and six wings of midnight-and-gold shadow-fire."
+      },
+      {
+        "name": "Silver-Bell Clarion Toll",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 92,
+        "damage": 1965,
+        "mana_cost": 1715,
+        "cooldown": 8,
+        "description": "Rings a consecrated silver chime to unleash a supersonic shockwave that shatters armor and clouds."
+      },
+      {
+        "name": "Sky-Drop Stake Guillotine",
+        "type": "Ultimate Physical",
+        "element": "Light",
+        "level_req": 99,
+        "damage": 2335,
+        "mana_cost": 1945,
+        "cooldown": 9,
+        "description": "Leaps into the night sky and drives a colossal, blazing silver lance straight down onto one target."
+      },
+      {
+        "name": "Crimson-Chalice Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 106,
+        "damage": 2585,
+        "lifesteal": 1292,
+        "mana_cost": 2195,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of crimson-black shadow fire that siphons massive vitality."
+      },
+      {
+        "name": "First-Dawn Singularity Star",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 112,
+        "damage": 2880,
+        "mana_cost": 2470,
+        "cooldown": 11,
+        "description": "Compresses pure sunrise starlight into a blinding golden sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Night-Watch Hunters",
+        "type": "Ultimate Area of Effect",
+        "element": "Fire",
+        "level_req": 117,
+        "damage": 3215,
+        "mana_cost": 2770,
+        "cooldown": 11,
+        "description": "Summons spectral whip-wielders, cross-bowmen, and silver-sword inquisitors that blitz all enemies."
+      },
+      {
+        "name": "Apocalypse: Purifying-Dawn World-Judgement",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 120,
+        "damage": 3690,
+        "mana_cost": 3100,
+        "cooldown": 12,
+        "description": "Calls down an apocalyptic sunrise across the heavens, raining down golden pillars, meteors, and fire across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 15800,
+      "gold": 8400
     }
-
+  },
+  "Calamity-Hammer Sky-Splitter Giant-Berserker": {
+    "description": "A towering, horn-helmed astral warlord draped in storm-wolf pelts and rune-etched iron plates, wielding a colossal double-headed thunder-maul whose tectonic blows shatter mountains and summon rolling tempests.",
+    "tier": "Mythic",
+    "level": 135,
+    "stats": {
+      "health": 11200,
+      "mana": 3550,
+      "strength": 510,
+      "defense": 450,
+      "speed": 460
+    },
+    "moveset": [
+      {
+        "name": "Thunder-Maul Crushing Cleave",
+        "type": "Physical",
+        "element": "Earth",
+        "level_req": 1,
+        "damage": 625,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Swings its colossal rune-etched maul in a wide arc, sending shockwaves and shattered stone across a foe's guard."
+      },
+      {
+        "name": "Runic-Pelt Bastion Guard",
+        "type": "Defense",
+        "element": "Earth",
+        "level_req": 7,
+        "damage": 0,
+        "mana_cost": 220,
+        "cooldown": 3,
+        "effect": "plants its iron-shod boots and hardens glowing earth-runes across its armor plates, reducing incoming damage by 60% for 2 turns.",
+        "description": "Braces behind its massive hammer-head as a wall of jagged stone rises before it."
+      },
+      {
+        "name": "Jotun-Warlord Battle-Roar Dread",
+        "type": "Debuff",
+        "element": "Wind",
+        "level_req": 14,
+        "damage": 475,
+        "mana_cost": 295,
+        "cooldown": 3,
+        "effect": "Flares its amber eyes with ancient giant-clan fury that shakes the earth, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates suffocating warlord pressure that rattles armor and slows enemy reactions."
+      },
+      {
+        "name": "Storm-Horn Goring Pierce",
+        "type": "Piercing Physical",
+        "element": "Lightning",
+        "level_req": 20,
+        "damage": 770,
+        "mana_cost": 370,
+        "cooldown": 4,
+        "description": "Charges forward wreathed in crackling storm-static, driving the spiked pommel of its maul straight through shields."
+      },
+      {
+        "name": "Tectonic-Fissure Boulder Snare",
+        "type": "Crowd Control",
+        "element": "Earth",
+        "level_req": 27,
+        "damage": 690,
+        "mana_cost": 460,
+        "cooldown": 4,
+        "effect": "Slams the arena floor to erupt heavy stone pillars that clamp around a target's legs, preventing movement for 1 turn.",
+        "description": "Cracks the earth beneath an enemy to lock them motionless in jagged bedrock."
+      },
+      {
+        "name": "Avalanche-Swing Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 34,
+        "damage": 840,
+        "mana_cost": 545,
+        "cooldown": 4,
+        "description": "Sweeps its maul horizontally at ground level, launching a wave of boulders and shockwaves across all foes."
+      },
+      {
+        "name": "Earthen-Marrow Stone Mending",
+        "type": "Heal",
+        "element": "Earth",
+        "level_req": 41,
+        "damage": 0,
+        "heal": 2320,
+        "mana_cost": 655,
+        "cooldown": 4,
+        "description": "Draws deep telluric energy from the bedrock through its boots to seal wounds and restore towering strength."
+      },
+      {
+        "name": "Sky-Breaker Lightning Railbeam",
+        "type": "Magic",
+        "element": "Lightning",
+        "level_req": 48,
+        "damage": 1075,
+        "mana_cost": 770,
+        "cooldown": 4,
+        "description": "Raises its maul skyward to draw down a bolt of white-blue thunder, firing a blinding beam across the arena."
+      },
+      {
+        "name": "Mountain-Splitter Combo Blitz",
+        "type": "Multi-Hit",
+        "element": "Earth",
+        "level_req": 55,
+        "damage": 1270,
+        "mana_cost": 900,
+        "cooldown": 5,
+        "description": "Pummels a target with alternating overhead smashes, knee-strikes, and thunderous backhands."
+      },
+      {
+        "name": "Berserker-Heart Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Fire",
+        "level_req": 62,
+        "damage": 1405,
+        "lifesteal": 702,
+        "mana_cost": 1030,
+        "cooldown": 5,
+        "description": "Absorbs blazing combat spirit and warm life force from a battered foe into its roaring core."
+      },
+      {
+        "name": "Seismic-Quake Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 70,
+        "damage": 1580,
+        "mana_cost": 1185,
+        "cooldown": 6,
+        "description": "Drives its warhammer into the earth with both hands, detonating a tectonic ring across all enemies."
+      },
+      {
+        "name": "Warlord's Tempest-Stone Torrent",
+        "type": "Magic",
+        "element": "Lightning",
+        "level_req": 78,
+        "damage": 1785,
+        "mana_cost": 1345,
+        "cooldown": 6,
+        "description": "Projects a roaring river of forked storm-lightning, flying boulders, and howling winds."
+      },
+      {
+        "name": "Aura of the Jotun-Throne",
+        "type": "Debuff Magic",
+        "element": "Earth",
+        "level_req": 86,
+        "damage": 1700,
+        "mana_cost": 1515,
+        "cooldown": 6,
+        "effect": "Manifests a towering, horned mountain-titan silhouette behind its pelts, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating giant-king gravity that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Thunder-Jotun Avatar Awakening",
+        "type": "Transformation",
+        "element": "Lightning",
+        "level_req": 94,
+        "damage": 0,
+        "heal": 3380,
+        "mana_cost": 1720,
+        "cooldown": 9,
+        "effect": "Restores 3380 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Ignites glowing blue runic tattoos across its armor as a crown of storm-clouds and lightning encircles its helm."
+      },
+      {
+        "name": "War-Horn Clarion Bellow",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 103,
+        "damage": 2255,
+        "mana_cost": 1960,
+        "cooldown": 8,
+        "description": "Blows a massive iron-bound war-horn to unleash a supersonic shockwave that shatters armor and clouds."
+      },
+      {
+        "name": "Meteor-Maul Guillotine Crash",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 111,
+        "damage": 2680,
+        "mana_cost": 2225,
+        "cooldown": 9,
+        "description": "Leaps into the storm clouds and brings its colossal maul crashing straight down onto one target."
+      },
+      {
+        "name": "Valhalla-Core Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Fire",
+        "level_req": 119,
+        "damage": 2965,
+        "lifesteal": 1482,
+        "mana_cost": 2515,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning vortex of golden war-fire that siphons massive vitality."
+      },
+      {
+        "name": "World-Serpent Singularity Slam",
+        "type": "Ultimate Magic",
+        "element": "Lightning",
+        "level_req": 126,
+        "damage": 3305,
+        "mana_cost": 2825,
+        "cooldown": 11,
+        "description": "Compresses pure storm-titan energy into a blinding white-blue sphere detonated on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Frost-Giant Raiders",
+        "type": "Ultimate Area of Effect",
+        "element": "Ice",
+        "level_req": 131,
+        "damage": 3690,
+        "mana_cost": 3170,
+        "cooldown": 11,
+        "description": "Summons spectral greataxe-berserkers, shield-maidens, and dire-wolves that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Ragnarok-Hammer World-Shatter",
+        "type": "Ultimate Area of Effect",
+        "element": "Lightning",
+        "level_req": 135,
+        "damage": 4235,
+        "mana_cost": 3550,
+        "cooldown": 12,
+        "description": "Shatters the heavens with a colossal thunder-strike, raining down lightning pillars, boulders, and meteors across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 18200,
+      "gold": 9600
+    }
+  },
+  "Calamity-Scythe Emerald-Venom Plague-Alchemist": {
+    "description": "A towering, beak-masked astral apothecary draped in a tattered emerald-and-obsidian scholar's coat, wielding a glass-reservoir war-scythe brimming with luminescent jade toxins and corrosive alchemical mist.",
+    "tier": "Mythic",
+    "level": 150,
+    "stats": {
+      "health": 12600,
+      "mana": 4050,
+      "strength": 580,
+      "defense": 510,
+      "speed": 530
+    },
+    "moveset": [
+      {
+        "name": "Venom-Reservoir Crescent Cleave",
+        "type": "Physical",
+        "element": "Poison",
+        "level_req": 1,
+        "damage": 710,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps its glass-vial scythe in a wide arc, flinging droplets of glowing jade venom across a foe's guard."
+      },
+      {
+        "name": "Miasma-Distillation Veil Guard",
+        "type": "Defense",
+        "element": "Poison",
+        "level_req": 8,
+        "damage": 0,
+        "mana_cost": 255,
+        "cooldown": 3,
+        "effect": "Vents thick, swirling clouds of emerald alchemical vapor around its coat to corrode incoming strikes, reducing damage by 60% for 2 turns.",
+        "description": "Crosses its gloved forearms behind a spinning dome of luminescent green mist."
+      },
+      {
+        "name": "Plague-Doctor Noxious Glare",
+        "type": "Debuff",
+        "element": "Poison",
+        "level_req": 15,
+        "damage": 540,
+        "mana_cost": 335,
+        "cooldown": 3,
+        "effect": "Flares glowing emerald lenses behind its silver beak-mask as heavy paralytic fumes blanket the field, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates suffocating alchemical pressure that dulls senses and slows enemy reactions."
+      },
+      {
+        "name": "Syringe-Lance Acid Pierce",
+        "type": "Piercing Physical",
+        "element": "Poison",
+        "level_req": 22,
+        "damage": 875,
+        "mana_cost": 425,
+        "cooldown": 4,
+        "description": "Thrusts the hollow, needle-sharp tip of its scythe straight through shields to inject searing venom."
+      },
+      {
+        "name": "Crystallized-Resin Amber Snare",
+        "type": "Crowd Control",
+        "element": "Earth",
+        "level_req": 30,
+        "damage": 785,
+        "mana_cost": 525,
+        "cooldown": 4,
+        "effect": "Hurls a volatile flask that bursts into rapidly hardening emerald resin around a target's limbs, preventing movement for 1 turn.",
+        "description": "Shatters a glass orb beneath an enemy's boots to lock them motionless in translucent amber."
+      },
+      {
+        "name": "Blight-Mist Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Poison",
+        "level_req": 38,
+        "damage": 955,
+        "mana_cost": 625,
+        "cooldown": 4,
+        "description": "Slashes horizontally to send a rolling wave of corrosive emerald gas across every enemy on the field."
+      },
+      {
+        "name": "Philosopher-Elixir Cellular Mending",
+        "type": "Heal",
+        "element": "Nature",
+        "level_req": 46,
+        "damage": 0,
+        "heal": 2620,
+        "mana_cost": 745,
+        "cooldown": 4,
+        "description": "Injects a vial of luminous gold-green panacea into its chest-core to knit wounds and restore peak vigor."
+      },
+      {
+        "name": "Vitriol-Laser Alchemical Railbeam",
+        "type": "Magic",
+        "element": "Poison",
+        "level_req": 54,
+        "damage": 1220,
+        "mana_cost": 880,
+        "cooldown": 4,
+        "description": "Pressurizes its scythe reservoir to fire a blinding, continuous beam of hyper-concentrated emerald plasma."
+      },
+      {
+        "name": "Flask-Barrage Catalytic Blitz",
+        "type": "Multi-Hit",
+        "element": "Poison",
+        "level_req": 62,
+        "damage": 1440,
+        "mana_cost": 1030,
+        "cooldown": 5,
+        "description": "Flashes across the arena, hurling a rapid volley of exploding toxin vials while slashing from every blind spot."
+      },
+      {
+        "name": "Leech-Vial Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 70,
+        "damage": 1595,
+        "lifesteal": 797,
+        "mana_cost": 1175,
+        "cooldown": 5,
+        "description": "Draws glowing streams of life essence through capillary tubes on its scythe into its pulsing flask-core."
+      },
+      {
+        "name": "Caustic-Geyser Eruption Shockwave",
+        "type": "Area of Effect",
+        "element": "Poison",
+        "level_req": 78,
+        "damage": 1795,
+        "mana_cost": 1350,
+        "cooldown": 6,
+        "description": "Drives its scythe into the ground, erupting bubbling geysers of emerald acid beneath all enemies."
+      },
+      {
+        "name": "Alchemist's Jade-Miasma Torrent",
+        "type": "Magic",
+        "element": "Poison",
+        "level_req": 86,
+        "damage": 2025,
+        "mana_cost": 1535,
+        "cooldown": 6,
+        "description": "Projects a roaring river of luminescent green venom, violet smoke, and crackling alchemical sparks."
+      },
+      {
+        "name": "Aura of the Grand-Apothecary",
+        "type": "Debuff Magic",
+        "element": "Poison",
+        "level_req": 95,
+        "damage": 1930,
+        "mana_cost": 1730,
+        "cooldown": 6,
+        "effect": "Blankets the battlefield in a dense, glowing emerald fog, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating toxic pressure that corrodes armor and slows enemy reactions."
+      },
+      {
+        "name": "Elixir-Overdrive Chimera Awakening",
+        "type": "Transformation",
+        "element": "Poison",
+        "level_req": 104,
+        "damage": 0,
+        "heal": 3820,
+        "mana_cost": 1965,
+        "cooldown": 9,
+        "effect": "Restores 3820 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Drinks a glowing crimson-emerald mutagen as six wings of solidified jade crystal unfurl behind its coat."
+      },
+      {
+        "name": "Glass-Chime Clarion Resonance",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 114,
+        "damage": 2570,
+        "mana_cost": 2235,
+        "cooldown": 8,
+        "description": "Strikes its crystal reservoir to unleash a piercing sonic wave that shatters armor and clouds."
+      },
+      {
+        "name": "Cauldron-Drop Guillotine Cleave",
+        "type": "Ultimate Physical",
+        "element": "Poison",
+        "level_req": 124,
+        "damage": 3055,
+        "mana_cost": 2535,
+        "cooldown": 9,
+        "description": "Soars into the toxic clouds and brings a colossal, acid-dripping scythe blade straight down onto one target."
+      },
+      {
+        "name": "Panacea-Core Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 133,
+        "damage": 3380,
+        "lifesteal": 1690,
+        "mana_cost": 2865,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of midnight-green miasma that siphons massive vitality."
+      },
+      {
+        "name": "Philosopher-Stone Singularity Flask",
+        "type": "Ultimate Magic",
+        "element": "Arcane",
+        "level_req": 140,
+        "damage": 3765,
+        "mana_cost": 3220,
+        "cooldown": 11,
+        "description": "Transmutes raw life energy into a blinding crimson-emerald sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Plague-Order Alchemists",
+        "type": "Ultimate Area of Effect",
+        "element": "Poison",
+        "level_req": 146,
+        "damage": 4205,
+        "mana_cost": 3615,
+        "cooldown": 11,
+        "description": "Summons spectral censer-monks, homunculus-knights, and venom-gunners that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Emerald-Miasma World-Transmutation",
+        "type": "Ultimate Area of Effect",
+        "element": "Poison",
+        "level_req": 150,
+        "damage": 4825,
+        "mana_cost": 4050,
+        "cooldown": 12,
+        "description": "Shatters a sky-sized alchemical crucible overhead, raining down emerald acid-meteors and beams across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 20800,
+      "gold": 11000
+    }
+  },
+  "Calamity-Lance Golden-Sun Valkyrie-Archon": {
+    "description": "A towering, golden-maned astral battle-maiden clad in radiant ivory-and-gold celestial plate with six blazing plasma wings, wielding a sun-forged halberd whose dawn-light thrusts pierce shadows and summon orbital star-lances.",
+    "tier": "Mythic",
+    "level": 165,
+    "stats": {
+      "health": 14100,
+      "mana": 4550,
+      "strength": 655,
+      "defense": 575,
+      "speed": 605
+    },
+    "moveset": [
+      {
+        "name": "Sun-Halberd Dawn Cleave",
+        "type": "Physical",
+        "element": "Light",
+        "level_req": 1,
+        "damage": 800,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps its gilded celestial halberd in a wide arc, launching a crescent wave of golden starlight."
+      },
+      {
+        "name": "Six-Winged Aegis Sanctuary",
+        "type": "Defense",
+        "element": "Light",
+        "level_req": 8,
+        "damage": 0,
+        "mana_cost": 285,
+        "cooldown": 3,
+        "effect": "Folds six wings of hardened solar plasma before its armor to deflect incoming blows, reducing damage by 60% for 2 turns.",
+        "description": "Braces behind a shimmering geometric lattice of golden hexagons."
+      },
+      {
+        "name": "Seraphic-Choir Radiance Glare",
+        "type": "Debuff",
+        "element": "Light",
+        "level_req": 16,
+        "damage": 610,
+        "mana_cost": 380,
+        "cooldown": 3,
+        "effect": "Flares its sapphire eyes with blinding celestial authority that overwhelms senses, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Sounds an angelic bell-chime that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Dawn-Spear Solar Pierce",
+        "type": "Piercing Physical",
+        "element": "Light",
+        "level_req": 25,
+        "damage": 985,
+        "mana_cost": 475,
+        "cooldown": 4,
+        "description": "Dashes forward in a streak of white-gold radiance, driving the tip of its halberd straight through shields."
+      },
+      {
+        "name": "Sacred-Halo Light Snare",
+        "type": "Crowd Control",
+        "element": "Arcane",
+        "level_req": 34,
+        "damage": 880,
+        "mana_cost": 590,
+        "cooldown": 4,
+        "effect": "Drops glowing rings of celestial script around a target's limbs that lock them in stasis, preventing movement for 1 turn.",
+        "description": "Points two fingers downward to pin an enemy motionless in golden light-rings."
+      },
+      {
+        "name": "Starlight-Arc Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Light",
+        "level_req": 42,
+        "damage": 1075,
+        "mana_cost": 700,
+        "cooldown": 4,
+        "description": "Slashes horizontally to send a sweeping wave of blinding dawn fire across every enemy on the field."
+      },
+      {
+        "name": "Empyrean-Grace Solar Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 51,
+        "damage": 0,
+        "heal": 2920,
+        "mana_cost": 840,
+        "cooldown": 4,
+        "description": "Calls down a warm pillar of golden sunlight to close wounds and polish shattered celestial plate."
+      },
+      {
+        "name": "Sol-Invictus Prism Railbeam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 60,
+        "damage": 1370,
+        "mana_cost": 990,
+        "cooldown": 4,
+        "description": "Focuses pure sunrise starlight at the tip of its halberd to fire a blinding, continuous plasma beam."
+      },
+      {
+        "name": "Valkyrie-Wing Supersonic Blitz",
+        "type": "Multi-Hit",
+        "element": "Light",
+        "level_req": 69,
+        "damage": 1615,
+        "mana_cost": 1155,
+        "cooldown": 5,
+        "description": "Flashes across the arena in bursts of golden feathers, striking a target from every angle."
+      },
+      {
+        "name": "Solar-Heart Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Light",
+        "level_req": 78,
+        "damage": 1790,
+        "lifesteal": 895,
+        "mana_cost": 1320,
+        "cooldown": 5,
+        "description": "Draws glowing threads of warm life energy from a target into its radiant chest-crest."
+      },
+      {
+        "name": "Sanctuary-Nova Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Light",
+        "level_req": 88,
+        "damage": 2015,
+        "mana_cost": 1515,
+        "cooldown": 6,
+        "description": "Drives its halberd into the earth, detonating a blinding ring of golden shockwaves across all foes."
+      },
+      {
+        "name": "Archon's Celestial-Flame Torrent",
+        "type": "Magic",
+        "element": "Fire",
+        "level_req": 98,
+        "damage": 2270,
+        "mana_cost": 1725,
+        "cooldown": 6,
+        "description": "Projects a roaring river of white-gold solar fire, sacred lightning, and radiant sparks."
+      },
+      {
+        "name": "Aura of the Heavenly Vanguard",
+        "type": "Debuff Magic",
+        "element": "Light",
+        "level_req": 108,
+        "damage": 2165,
+        "mana_cost": 1945,
+        "cooldown": 6,
+        "effect": "Manifests a towering astral cathedral behind its wings, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating divine majesty that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Seraph-Sovereign Twelve-Wing Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 118,
+        "damage": 0,
+        "heal": 4250,
+        "mana_cost": 2205,
+        "cooldown": 9,
+        "effect": "Restores 4250 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Unfurls twelve wings of pure white-gold starfire as a blazing halo of solar runes crowns its helm."
+      },
+      {
+        "name": "Celestial Clarion Trumpet",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 128,
+        "damage": 2885,
+        "mana_cost": 2510,
+        "cooldown": 8,
+        "description": "Sounds a golden war-horn that unleashes a supersonic shockwave, shattering armor and clouds."
+      },
+      {
+        "name": "Heaven-Fall Guillotine Descent",
+        "type": "Ultimate Physical",
+        "element": "Light",
+        "level_req": 138,
+        "damage": 3430,
+        "mana_cost": 2850,
+        "cooldown": 9,
+        "description": "Soars into the stratosphere and plummets like a falling star straight down onto one target."
+      },
+      {
+        "name": "Empyrean-Core Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Arcane",
+        "level_req": 148,
+        "damage": 3795,
+        "lifesteal": 1897,
+        "mana_cost": 3220,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning prism of golden starlight that siphons massive vitality."
+      },
+      {
+        "name": "Genesis-Sun Singularity Lance",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 156,
+        "damage": 4230,
+        "mana_cost": 3620,
+        "cooldown": 11,
+        "description": "Compresses pure dawn starlight into a blinding golden sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Valkyrie-Order Knights",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 161,
+        "damage": 4725,
+        "mana_cost": 4060,
+        "cooldown": 11,
+        "description": "Summons spectral sun-spear paladins, pegasus-riders, and shield-maidens that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Final-Dawn Judgement Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 165,
+        "damage": 5420,
+        "mana_cost": 4550,
+        "cooldown": 12,
+        "description": "Calls down an apocalyptic storm of orbital light-pillars, falling meteors, and solar fire across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 23600,
+      "gold": 12500
+    }
+  },
+  "Calamity-Blade Frost-Flower Glacier-Samurai": {
+    "description": "A towering, silver-haired astral sword-master draped in a cobalt-and-snow-white layered kimono, wielding a crystalline ice-forged nodachi whose sweeping slashes summon howling blizzards and jagged permafrost spires.",
+    "tier": "Mythic",
+    "level": 180,
+    "stats": {
+      "health": 15700,
+      "mana": 5100,
+      "strength": 735,
+      "defense": 645,
+      "speed": 685
+    },
+    "moveset": [
+      {
+        "name": "Permafrost-Edge Crescent Slash",
+        "type": "Physical",
+        "element": "Ice",
+        "level_req": 1,
+        "damage": 900,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Draws its crystalline nodachi in a swift arc, launching a crescent wave of razor-sharp glacier frost."
+      },
+      {
+        "name": "Glacier-Mirror Bastion Guard",
+        "type": "Defense",
+        "element": "Ice",
+        "level_req": 9,
+        "damage": 0,
+        "mana_cost": 320,
+        "cooldown": 3,
+        "effect": "Erects interlocking walls of unmelting sapphire ice before its kimono to deflect incoming blows, reducing damage by 60% for 2 turns.",
+        "description": "Rests one hand calmly on its scabbard behind a shimmering dome of hexagonal frost-crystals."
+      },
+      {
+        "name": "Winter-Shogun Sub-Zero Glare",
+        "type": "Debuff",
+        "element": "Ice",
+        "level_req": 18,
+        "damage": 685,
+        "mana_cost": 425,
+        "cooldown": 3,
+        "effect": "Flares its icy blue eyes with bone-chilling sword-saint pressure that freezes the air, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates suffocating polar majesty that coats armor in rime and slows enemy reactions."
+      },
+      {
+        "name": "Icicle-Lance Glacier Pierce",
+        "type": "Piercing Physical",
+        "element": "Ice",
+        "level_req": 27,
+        "damage": 1105,
+        "mana_cost": 535,
+        "cooldown": 4,
+        "description": "Lunges forward in a streak of silver frost, driving its crystal blade straight through shields and plate."
+      },
+      {
+        "name": "Crystalline-Lotus Frost Snare",
+        "type": "Crowd Control",
+        "element": "Ice",
+        "level_req": 36,
+        "damage": 990,
+        "mana_cost": 665,
+        "cooldown": 4,
+        "effect": "Encases a target's limbs in blooming pillars of solid sapphire ice, preventing movement for 1 turn.",
+        "description": "Sheathes its nodachi with a sharp click to lock an enemy motionless in a frozen prism."
+      },
+      {
+        "name": "Blizzard-Gale Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Ice",
+        "level_req": 46,
+        "damage": 1205,
+        "mana_cost": 785,
+        "cooldown": 4,
+        "description": "Slashes horizontally to unleash a sweeping gale of jagged ice-shards and snow across every foe."
+      },
+      {
+        "name": "Snow-Lotus Spirit Mending",
+        "type": "Heal",
+        "element": "Ice",
+        "level_req": 56,
+        "damage": 0,
+        "heal": 3280,
+        "mana_cost": 940,
+        "cooldown": 4,
+        "description": "Draws swirling moonlit snow into its chest-crest to instantly crystallize wounds shut and restore vigor."
+      },
+      {
+        "name": "Absolute-Zero Aurora Railbeam",
+        "type": "Magic",
+        "element": "Ice",
+        "level_req": 66,
+        "damage": 1535,
+        "mana_cost": 1110,
+        "cooldown": 4,
+        "description": "Focuses freezing astral light along its crystal blade to fire a blinding, continuous beam of cyan frost."
+      },
+      {
+        "name": "Frost-Petal Iai-Slash Blitz",
+        "type": "Multi-Hit",
+        "element": "Ice",
+        "level_req": 76,
+        "damage": 1810,
+        "mana_cost": 1300,
+        "cooldown": 5,
+        "description": "Blurs across the arena in swirling snow-petals, delivering rapid, pinpoint slashes from every blind spot."
+      },
+      {
+        "name": "Glacial-Core Thermal Siphon",
+        "type": "Lifesteal",
+        "element": "Water",
+        "level_req": 86,
+        "damage": 2005,
+        "lifesteal": 1002,
+        "mana_cost": 1480,
+        "cooldown": 5,
+        "description": "Drains ambient warmth and life energy from frozen foes into its glowing sapphire core."
+      },
+      {
+        "name": "Permafrost-Spire Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Ice",
+        "level_req": 96,
+        "damage": 2260,
+        "mana_cost": 1700,
+        "cooldown": 6,
+        "description": "Drives its nodachi into the earth, erupting towering spires of razor-sharp ice beneath all foes."
+      },
+      {
+        "name": "Samurai's Polar-Tempest Torrent",
+        "type": "Magic",
+        "element": "Ice",
+        "level_req": 106,
+        "damage": 2545,
+        "mana_cost": 1935,
+        "cooldown": 6,
+        "description": "Projects a roaring river of liquid frost, howling polar winds, and diamond-dust shards."
+      },
+      {
+        "name": "Aura of the Eternal Winter-Shogun",
+        "type": "Debuff Magic",
+        "element": "Ice",
+        "level_req": 118,
+        "damage": 2430,
+        "mana_cost": 2180,
+        "cooldown": 6,
+        "effect": "Plunges the entire battlefield into a blinding polar whiteout, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating sub-zero majesty that stiffens armor and slows enemy reactions."
+      },
+      {
+        "name": "Frost-Seraph Shogun Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 130,
+        "damage": 0,
+        "heal": 4760,
+        "mana_cost": 2475,
+        "cooldown": 9,
+        "effect": "Restores 4760 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Clads itself in gleaming crystalline-white samurai plate as six wings of pure glacier starlight unfurl."
+      },
+      {
+        "name": "Glacier Clarion Chime",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 140,
+        "damage": 3215,
+        "mana_cost": 2815,
+        "cooldown": 8,
+        "description": "Rings its crystal scabbard to unleash a supersonic sonic wave that shatters armor and clouds."
+      },
+      {
+        "name": "Iceberg-Colossus Guillotine Cleave",
+        "type": "Ultimate Physical",
+        "element": "Ice",
+        "level_req": 150,
+        "damage": 3825,
+        "mana_cost": 3195,
+        "cooldown": 9,
+        "description": "Soars into the blizzard clouds and brings a colossal, frost-forged greatsword straight down onto one target."
+      },
+      {
+        "name": "Permafrost-Heart Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 160,
+        "damage": 4230,
+        "lifesteal": 2115,
+        "mana_cost": 3610,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning prism of dark permafrost that siphons massive vitality."
+      },
+      {
+        "name": "Absolute-Zero Singularity Lotus",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 168,
+        "damage": 4715,
+        "mana_cost": 4055,
+        "cooldown": 11,
+        "description": "Compresses pure polar starlight into a blinding cyan-white crystal sphere detonated on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Winter-Clan Samurai",
+        "type": "Ultimate Area of Effect",
+        "element": "Ice",
+        "level_req": 175,
+        "damage": 5265,
+        "mana_cost": 4550,
+        "cooldown": 11,
+        "description": "Summons spectral snow-lancers, blizzard-archers, and frost-wolves that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Celestial-Blizzard World-Freeze",
+        "type": "Ultimate Area of Effect",
+        "element": "Ice",
+        "level_req": 180,
+        "damage": 6040,
+        "mana_cost": 5100,
+        "cooldown": 12,
+        "description": "Unleashes a continental polar storm of falling glacier-meteors, orbital frost-beams, and blizzards across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 26600,
+      "gold": 14100
+    }
+  },
+  "Calamity-Scythe Midnight-Coven Blood-Witch": {
+    "description": "A towering, silver-haired astral sorceress draped in a crimson-and-obsidian gothic gown with a wide-brimmed witch hat, wielding a thorn-wrapped crescent moon-staff that weaves blood-sigils and summons crimson eclipse-storms.",
+    "tier": "Mythic",
+    "level": 195,
+    "stats": {
+      "health": 17300,
+      "mana": 5650,
+      "strength": 820,
+      "defense": 720,
+      "speed": 765
+    },
+    "moveset": [
+      {
+        "name": "Thorn-Crescent Crimson Slash",
+        "type": "Physical",
+        "element": "Darkness",
+        "level_req": 1,
+        "damage": 1005,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps its thorn-wrapped moon-staff in a swift arc, launching a razor-sharp crescent of scarlet shadow-fire."
+      },
+      {
+        "name": "Sanguine-Sigil Circle Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 10,
+        "damage": 0,
+        "mana_cost": 355,
+        "cooldown": 3,
+        "effect": "Projects a spinning, multi-ringed crimson magic circle before its gown to absorb incoming spells, reducing damage by 60% for 2 turns.",
+        "description": "Traces glowing ruby runes in midair behind a shimmering dome of dark arcane script."
+      },
+      {
+        "name": "Coven-Matriarch Hex Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 20,
+        "damage": 765,
+        "mana_cost": 470,
+        "cooldown": 3,
+        "effect": "Flares its crimson eyes beneath its wide hat brim with suffocating hex-pressure, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates heavy nocturnal witch-aura that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Blood-Thorn Lance Pierce",
+        "type": "Piercing Physical",
+        "element": "Darkness",
+        "level_req": 30,
+        "damage": 1235,
+        "mana_cost": 595,
+        "cooldown": 4,
+        "description": "Fires a hyper-dense, spiraling spear of crystallized crimson thorns straight through shields."
+      },
+      {
+        "name": "Bramble-Sigil Binding Snare",
+        "type": "Crowd Control",
+        "element": "Darkness",
+        "level_req": 40,
+        "damage": 1105,
+        "mana_cost": 735,
+        "cooldown": 4,
+        "effect": "Erupts thorny obsidian-and-ruby vines from a glowing floor-sigil to wrap a target's limbs, preventing movement for 1 turn.",
+        "description": "Taps its staff butt onto the earth to lock an enemy motionless in cursed brambles."
+      },
+      {
+        "name": "Crimson-Petal Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Fire",
+        "level_req": 50,
+        "damage": 1350,
+        "mana_cost": 870,
+        "cooldown": 4,
+        "description": "Sweeps its staff horizontally to unleash a swirling tempest of burning crimson rose-petals across all foes."
+      },
+      {
+        "name": "Moon-Dew Chalice Mending",
+        "type": "Heal",
+        "element": "Darkness",
+        "level_req": 60,
+        "damage": 0,
+        "heal": 3620,
+        "mana_cost": 1040,
+        "cooldown": 4,
+        "description": "Draws luminous ruby mist from a floating astral chalice to rapidly close wounds and restore arcane vigor."
+      },
+      {
+        "name": "Blood-Moon Astral Railbeam",
+        "type": "Magic",
+        "element": "Fire",
+        "level_req": 72,
+        "damage": 1715,
+        "mana_cost": 1230,
+        "cooldown": 4,
+        "description": "Aligns three spinning crimson magic circles to fire a blinding, continuous beam of ruby-violet plasma."
+      },
+      {
+        "name": "Bat-Swarm Shadow Blitz",
+        "type": "Multi-Hit",
+        "element": "Darkness",
+        "level_req": 84,
+        "damage": 2025,
+        "mana_cost": 1440,
+        "cooldown": 5,
+        "description": "Dissolves into a shrieking flock of crimson-eyed shadow bats that strike a target from every blind spot."
+      },
+      {
+        "name": "Sanguine-Core Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 96,
+        "damage": 2240,
+        "lifesteal": 1120,
+        "mana_cost": 1640,
+        "cooldown": 5,
+        "description": "Draws glowing streams of warm life energy from a target into the ruby orb atop its moon-staff."
+      },
+      {
+        "name": "Hex-Circle Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Arcane",
+        "level_req": 108,
+        "damage": 2525,
+        "mana_cost": 1885,
+        "cooldown": 6,
+        "description": "Detonates a massive crimson rune-array across the arena floor, blasting every enemy with arcane shockwaves."
+      },
+      {
+        "name": "Witch's Scarlet-Eclipse Torrent",
+        "type": "Magic",
+        "element": "Darkness",
+        "level_req": 120,
+        "damage": 2845,
+        "mana_cost": 2140,
+        "cooldown": 6,
+        "description": "Projects a roaring river of pitch-black shadow fire, crimson lightning, and razor-sharp thorn shards."
+      },
+      {
+        "name": "Aura of the Midnight-Coven Queen",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 132,
+        "damage": 2715,
+        "mana_cost": 2415,
+        "cooldown": 6,
+        "effect": "Manifests a colossal, eclipsed crimson moon behind its witch hat, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating nocturnal sorcery that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Arch-Witch Seraph-Eclipse Awakening",
+        "type": "Transformation",
+        "element": "Darkness",
+        "level_req": 145,
+        "damage": 0,
+        "heal": 5250,
+        "mana_cost": 2740,
+        "cooldown": 9,
+        "effect": "Restores 5250 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Clads itself in gleaming ruby-and-obsidian celestial vestments as six wings of crimson starfire unfurl."
+      },
+      {
+        "name": "Coven Clarion Incantation",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 156,
+        "damage": 3590,
+        "mana_cost": 3120,
+        "cooldown": 8,
+        "description": "Chants a resonant dark verse that unleashes a supersonic shockwave, shattering armor and clouds."
+      },
+      {
+        "name": "Crimson-Spire Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Darkness",
+        "level_req": 166,
+        "damage": 4270,
+        "mana_cost": 3540,
+        "cooldown": 9,
+        "description": "Soars into the night sky and crashes a colossal, thorn-forged crescent scythe straight down onto one target."
+      },
+      {
+        "name": "Blood-Chalice Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 176,
+        "damage": 4725,
+        "lifesteal": 2362,
+        "mana_cost": 4000,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of ruby-black shadow fire that siphons massive vitality."
+      },
+      {
+        "name": "Scarlet-Eclipse Singularity Star",
+        "type": "Ultimate Magic",
+        "element": "Fire",
+        "level_req": 184,
+        "damage": 5265,
+        "mana_cost": 4495,
+        "cooldown": 11,
+        "description": "Compresses pure nocturnal starlight into a blinding crimson sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Midnight-Coven Witches",
+        "type": "Ultimate Area of Effect",
+        "element": "Darkness",
+        "level_req": 190,
+        "damage": 5880,
+        "mana_cost": 5045,
+        "cooldown": 11,
+        "description": "Summons spectral broom-riding hexers, shadow-familiars, and blood-knights that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Grand-Sabbath World-Eclipse",
+        "type": "Ultimate Area of Effect",
+        "element": "Darkness",
+        "level_req": 195,
+        "damage": 6745,
+        "mana_cost": 5650,
+        "cooldown": 12,
+        "description": "Opens a sky-filling crimson magic circle overhead, raining down ruby meteors, dark beams, and shockwaves across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 29800,
+      "gold": 15800
+    }
+  },
+  "Calamity-Blade Scarlet-Moon Shadow-Shinobi": {
+    "description": "A towering, silver-masked astral rogue draped in a billowing midnight-and-crimson shinobi cloak, wielding twin hooked kusarigama sickles wreathed in violet shadow-flames and supersonic wind-chains.",
+    "tier": "Mythic",
+    "level": 225,
+    "stats": {
+      "health": 20900,
+      "mana": 6900,
+      "strength": 1005,
+      "defense": 885,
+      "speed": 965
+    },
+    "moveset": [
+      {
+        "name": "Kusarigama Crescent Reap",
+        "type": "Physical",
+        "element": "Darkness",
+        "level_req": 1,
+        "damage": 1230,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Whirls its chained obsidian sickle in a tight arc, carving a violet-black crescent across a target's guard."
+      },
+      {
+        "name": "Smoke-Veil Mirage Guard",
+        "type": "Defense",
+        "element": "Darkness",
+        "level_req": 11,
+        "damage": 0,
+        "mana_cost": 430,
+        "cooldown": 3,
+        "effect": "Dissolves its frame into swirling midnight shadow-smoke that disperses incoming blows, reducing damage by 60% for 2 turns.",
+        "description": "Crosses its hooked sickles behind a spinning curtain of obsidian mist."
+      },
+      {
+        "name": "Crimson-Mask Killing-Intent Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 22,
+        "damage": 935,
+        "mana_cost": 575,
+        "cooldown": 3,
+        "effect": "Flares twin ruby eyes behind its silver mask with chilling assassin dread, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects a suffocating wave of nocturnal bloodlust that rattles armor and slows enemy reactions."
+      },
+      {
+        "name": "Weighted-Chain Heart Pierce",
+        "type": "Piercing Physical",
+        "element": "Darkness",
+        "level_req": 34,
+        "damage": 1515,
+        "mana_cost": 725,
+        "cooldown": 4,
+        "description": "Launches the iron weight of its chain like a supersonic bullet straight through shields and plate."
+      },
+      {
+        "name": "Shadow-Chain Ankle Snare",
+        "type": "Crowd Control",
+        "element": "Darkness",
+        "level_req": 46,
+        "damage": 1355,
+        "mana_cost": 900,
+        "cooldown": 4,
+        "effect": "Whips glowing violet-black chains around a target's limbs that snap taut to stone, preventing movement for 1 turn.",
+        "description": "Flicks its wrist to lock an enemy motionless in a coil of shadow-forged links."
+      },
+      {
+        "name": "Vortex-Sickle Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Wind",
+        "level_req": 58,
+        "damage": 1655,
+        "mana_cost": 1065,
+        "cooldown": 4,
+        "description": "Spins both chained sickles at hypersonic speed, launching a circular gale of dark wind-blades across all foes."
+      },
+      {
+        "name": "Moonlit-Herbal Secret Mending",
+        "type": "Heal",
+        "element": "Nature",
+        "level_req": 70,
+        "damage": 0,
+        "heal": 4380,
+        "mana_cost": 1275,
+        "cooldown": 4,
+        "description": "Crushes a glowing spirit-leaf talisman at its chest to close deep wounds and restore peak agility."
+      },
+      {
+        "name": "Amaterasu-Flame Violet Railbeam",
+        "type": "Magic",
+        "element": "Fire",
+        "level_req": 84,
+        "damage": 2100,
+        "mana_cost": 1505,
+        "cooldown": 4,
+        "description": "Focuses inextinguishable violet-black fire along its sickle edge to fire a blinding, continuous beam."
+      },
+      {
+        "name": "Nine-Clone Phantom-Step Blitz",
+        "type": "Multi-Hit",
+        "element": "Darkness",
+        "level_req": 98,
+        "damage": 2480,
+        "mana_cost": 1760,
+        "cooldown": 5,
+        "description": "Splits into nine shadow clones that dash inward from every angle with simultaneous sickle slashes."
+      },
+      {
+        "name": "Soul-Reaper Chain Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 112,
+        "damage": 2745,
+        "lifesteal": 1372,
+        "mana_cost": 2005,
+        "cooldown": 5,
+        "description": "Draws glowing streams of warm vitality along its hooked chain back into its shadowy core."
+      },
+      {
+        "name": "Paper-Bomb Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Fire",
+        "level_req": 126,
+        "damage": 3090,
+        "mana_cost": 2305,
+        "cooldown": 6,
+        "description": "Scatters hundreds of glowing explosive talismans across the ground, detonating a shockwave beneath all foes."
+      },
+      {
+        "name": "Shinobi's Crimson-Shadow Torrent",
+        "type": "Magic",
+        "element": "Darkness",
+        "level_req": 140,
+        "damage": 3485,
+        "mana_cost": 2620,
+        "cooldown": 6,
+        "description": "Projects a roaring river of pitch-black shadow flames, crimson lightning, and razor wind-blades."
+      },
+      {
+        "name": "Aura of the Silent Night-Clan",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 154,
+        "damage": 3325,
+        "mana_cost": 2955,
+        "cooldown": 6,
+        "effect": "Plunges the arena into a moonlit eclipse of swirling dark leaves, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating nocturnal assassin dread that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Shadow-Kage Demon-Cloak Awakening",
+        "type": "Transformation",
+        "element": "Darkness",
+        "level_req": 168,
+        "damage": 0,
+        "heal": 6420,
+        "mana_cost": 3355,
+        "cooldown": 9,
+        "effect": "Restores 6420 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Clads itself in sleek obsidian-and-crimson shinobi armor as six wings of violet shadow-flame unfurl."
+      },
+      {
+        "name": "Shinobi Clarion Flute-Blast",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 182,
+        "damage": 4395,
+        "mana_cost": 3815,
+        "cooldown": 8,
+        "description": "Sounds a piercing bamboo-flute note that unleashes a supersonic shockwave, shattering armor and clouds."
+      },
+      {
+        "name": "Crescent-Moon Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Darkness",
+        "level_req": 194,
+        "damage": 5230,
+        "mana_cost": 4330,
+        "cooldown": 9,
+        "description": "Soars before the crimson moon and crashes a colossal, shadow-forged scythe straight down onto one target."
+      },
+      {
+        "name": "Abyssal-Scroll Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 204,
+        "damage": 5785,
+        "lifesteal": 2892,
+        "mana_cost": 4890,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning vortex of midnight shadow-fire that siphons massive vitality."
+      },
+      {
+        "name": "Eclipse-Seal Singularity Sphere",
+        "type": "Ultimate Magic",
+        "element": "Arcane",
+        "level_req": 212,
+        "damage": 6445,
+        "mana_cost": 5495,
+        "cooldown": 11,
+        "description": "Compresses pure shadow-art chakra into a blinding violet-black sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Hidden-Clan Shinobi",
+        "type": "Ultimate Area of Effect",
+        "element": "Darkness",
+        "level_req": 220,
+        "damage": 7200,
+        "mana_cost": 6165,
+        "cooldown": 11,
+        "description": "Summons spectral lightning-blade captains, puppet-masters, and sand-guardians that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Night-of-a-Thousand-Shadows Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Darkness",
+        "level_req": 225,
+        "damage": 8260,
+        "mana_cost": 6900,
+        "cooldown": 12,
+        "description": "Tears open dozens of shadow portals across the sky, raining down dark kunai-meteors and beams across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 37400,
+      "gold": 19600
+    }
+  },
+  "Calamity-Blade Violet-Mist Soul-Swordsman": {
+    "description": "A towering, silver-haired astral demon-slayer draped in a loose turquoise-and-black haori, wielding a snow-white katana wreathed in swirling, disorienting banks of lunar mist that obscure all sight.",
+    "tier": "Mythic",
+    "level": 285,
+    "stats": {
+      "health": 30400,
+      "mana": 9950,
+      "strength": 1495,
+      "defense": 1310,
+      "speed": 1520
+    },
+    "moveset": [
+      {
+        "name": "Low-Clouds Distant-Haze Thrust",
+        "type": "Physical",
+        "element": "Wind",
+        "level_req": 1,
+        "damage": 1835,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Steps forward out of swirling mist to drive a blinding, pinpoint katana thrust straight into a target's guard."
+      },
+      {
+        "name": "Eight-Layered Mist Guard",
+        "type": "Defense",
+        "element": "Water",
+        "level_req": 15,
+        "damage": 0,
+        "mana_cost": 625,
+        "cooldown": 3,
+        "effect": "Weaves eight overlapping veils of dense, freezing mist around its haori to deflect incoming blows, reducing damage by 60% for 2 turns.",
+        "description": "Spins its white blade behind a shimmering wall of silver-blue vapor."
+      },
+      {
+        "name": "Mist-Hashira Serene Glare",
+        "type": "Debuff",
+        "element": "Wind",
+        "level_req": 30,
+        "damage": 1395,
+        "mana_cost": 830,
+        "cooldown": 3,
+        "effect": "Flares its mint-green eyes with calm, detached sword-prodigy pressure, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects a chilling fog that dulls enemy senses and slows reactions."
+      },
+      {
+        "name": "Advection-Mist Gale Pierce",
+        "type": "Piercing Physical",
+        "element": "Wind",
+        "level_req": 45,
+        "damage": 2260,
+        "mana_cost": 1045,
+        "cooldown": 4,
+        "description": "Dashes forward in a compressed spiral of razor-edged mist-winds that pierces straight through shields."
+      },
+      {
+        "name": "Sea-of-Clouds Stasis Trap",
+        "type": "Crowd Control",
+        "element": "Water",
+        "level_req": 60,
+        "damage": 2025,
+        "mana_cost": 1295,
+        "cooldown": 4,
+        "effect": "Blankets a target in heavy, disorienting vapor that freezes their footing in damp frost, preventing movement for 1 turn.",
+        "description": "Sweeps its blade low to lock an enemy motionless inside a dense ring of silver fog."
+      },
+      {
+        "name": "Scattering-Mist Splash Sweep",
+        "type": "Area of Effect",
+        "element": "Water",
+        "level_req": 75,
+        "damage": 2465,
+        "mana_cost": 1535,
+        "cooldown": 4,
+        "description": "Slashes horizontally to unleash a sweeping wave of pressurized mist and wind-blades across all foes."
+      },
+      {
+        "name": "Total-Concentration Mist Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 92,
+        "damage": 0,
+        "heal": 6420,
+        "mana_cost": 1840,
+        "cooldown": 4,
+        "description": "Regulates its breathing in serene silence, circulating pure astral vapor to close wounds and restore vigor."
+      },
+      {
+        "name": "Lunar-Dispersion Starlight Beam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 108,
+        "damage": 3130,
+        "mana_cost": 2165,
+        "cooldown": 4,
+        "description": "Focuses pale moonlight through swirling mist crystals to fire a blinding, continuous beam across the arena."
+      },
+      {
+        "name": "Seventh-Form Obscuring-Clouds Blitz",
+        "type": "Multi-Hit",
+        "element": "Wind",
+        "level_req": 124,
+        "damage": 3695,
+        "mana_cost": 2535,
+        "cooldown": 5,
+        "description": "Drifts lazily when visible before blinking instantaneously to strike from every blind spot in a storm of slashes."
+      },
+      {
+        "name": "Mist-Core Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Water",
+        "level_req": 140,
+        "damage": 4095,
+        "lifesteal": 2047,
+        "mana_cost": 2895,
+        "cooldown": 5,
+        "description": "Draws warm life energy from disoriented foes through swirling ribbons of silver mist."
+      },
+      {
+        "name": "Cloud-Sea Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Wind",
+        "level_req": 158,
+        "damage": 4610,
+        "mana_cost": 3325,
+        "cooldown": 6,
+        "description": "Drives its katana into the earth, detonating a shockwave of compressed wind and mist across all foes."
+      },
+      {
+        "name": "Swordsman's Silver-Vapor Torrent",
+        "type": "Magic",
+        "element": "Water",
+        "level_req": 176,
+        "damage": 5195,
+        "mana_cost": 3780,
+        "cooldown": 6,
+        "description": "Projects a roaring river of luminescent silver mist, razor wind-shears, and freezing droplets."
+      },
+      {
+        "name": "Aura of the Mist-Breathing Prodigy",
+        "type": "Debuff Magic",
+        "element": "Wind",
+        "level_req": 194,
+        "damage": 4955,
+        "mana_cost": 4255,
+        "cooldown": 6,
+        "effect": "Envelops the entire sky in an impenetrable sea of moonlit mist, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating, untraceable sword-saint pressure that obscures vision and slows reactions."
+      },
+      {
+        "name": "Crimson-Blade Demon-Slayer-Mark Awakening",
+        "type": "Transformation",
+        "element": "Fire",
+        "level_req": 212,
+        "damage": 0,
+        "heal": 9350,
+        "mana_cost": 4835,
+        "cooldown": 9,
+        "effect": "Restores 9350 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Ignites mist-shaped marks across its cheeks as its katana turns bright, blazing crimson-red."
+      },
+      {
+        "name": "Mist-Wind Clarion Chime",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 230,
+        "damage": 6560,
+        "mana_cost": 5500,
+        "cooldown": 8,
+        "description": "Sweeps its crimson blade to unleash a supersonic wind-whistle that shatters armor and clouds."
+      },
+      {
+        "name": "Cloud-Drop Guillotine Cleave",
+        "type": "Ultimate Physical",
+        "element": "Wind",
+        "level_req": 246,
+        "damage": 7805,
+        "mana_cost": 6240,
+        "cooldown": 9,
+        "description": "Emerges silently from high storm-clouds to bring its blazing crimson katana straight down onto one target."
+      },
+      {
+        "name": "Lunar-Haze Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 260,
+        "damage": 8635,
+        "lifesteal": 4317,
+        "mana_cost": 7050,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of dark lunar vapor that siphons massive vitality."
+      },
+      {
+        "name": "Crimson-Mist Singularity Thrust",
+        "type": "Ultimate Magic",
+        "element": "Fire",
+        "level_req": 272,
+        "damage": 9620,
+        "mana_cost": 7925,
+        "cooldown": 11,
+        "description": "Compresses superheated crimson mist into a blinding star-sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Marked-Hashira Legends",
+        "type": "Ultimate Area of Effect",
+        "element": "Wind",
+        "level_req": 280,
+        "damage": 10745,
+        "mana_cost": 8890,
+        "cooldown": 11,
+        "description": "Summons spectral stone-flail giants, serpent-swordsmen, and wind-scarred pillars that blitz all enemies."
+      },
+      {
+        "name": "Apocalypse: Infinite-Obscuring-Clouds Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 285,
+        "damage": 12325,
+        "mana_cost": 9950,
+        "cooldown": 12,
+        "description": "Fills the heavens with blinding silver-crimson mist beams, wind-slashes, and falling meteors across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 58600,
+      "gold": 31200
+    }
+  },
+  "Calamity-Bell Astral-Clockwork Chronarch": {
+    "description": "A towering, porcelain-masked astral automaton draped in tattered velvet astronomer's robes, housing an exposed golden cathedral-clockwork torso whose swinging pendulum-halberd rewinds wounds and fractures time.",
+    "tier": "Mythic",
+    "level": 295,
+    "stats": {
+      "health": 32400,
+      "mana": 10700,
+      "strength": 1610,
+      "defense": 1410,
+      "speed": 1650
+    },
+    "moveset": [
+      {
+        "name": "Pendulum-Halberd Second-Hand Cleave",
+        "type": "Physical",
+        "element": "Arcane",
+        "level_req": 1,
+        "damage": 1975,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Swings its colossal brass pendulum-axe in a rhythmic arc, trailing golden clock-hands that slice through armor."
+      },
+      {
+        "name": "Mainspring-Escapement Aegis Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 15,
+        "damage": 0,
+        "mana_cost": 670,
+        "cooldown": 3,
+        "effect": "Locks interlocking rings of spinning brass gears before its porcelain chest, reducing incoming damage by 60% for 2 turns.",
+        "description": "Braces behind a roaring wall of golden clockwork cogs and temporal static."
+      },
+      {
+        "name": "Thirteenth-Hour Toll Dread",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 30,
+        "damage": 1505,
+        "mana_cost": 895,
+        "cooldown": 3,
+        "effect": "Chimes a hollow, resonant cathedral bell inside its chest that dilates local time, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects heavy temporal drag that makes enemy limbs move as if submerged in amber."
+      },
+      {
+        "name": "Minute-Hand Chronos Pierce",
+        "type": "Piercing Physical",
+        "element": "Light",
+        "level_req": 45,
+        "damage": 2435,
+        "mana_cost": 1125,
+        "cooldown": 4,
+        "description": "Blinks forward between ticks of a clock, driving a needle-sharp golden hand straight through shields."
+      },
+      {
+        "name": "Temporal-Stasis Pendulum Lock",
+        "type": "Crowd Control",
+        "element": "Arcane",
+        "level_req": 60,
+        "damage": 2180,
+        "mana_cost": 1395,
+        "cooldown": 4,
+        "effect": "Suspends a glowing Roman-numeral dial beneath a target that freezes their personal timeline, preventing movement for 1 turn.",
+        "description": "Snaps its brass fingers to lock an enemy motionless in a pocket of halted time."
+      },
+      {
+        "name": "Cogwheel-Shrapnel Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 75,
+        "damage": 2655,
+        "mana_cost": 1650,
+        "cooldown": 4,
+        "description": "Launches a sweeping fan of spinning, razor-edged brass gears across every enemy on the field."
+      },
+      {
+        "name": "Reverse-Tick Temporal Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 92,
+        "damage": 0,
+        "heal": 6920,
+        "mana_cost": 1975,
+        "cooldown": 4,
+        "description": "Spins its chest-gears backward to rewind recent damage, snapping cracked porcelain and robes back to pristine condition."
+      },
+      {
+        "name": "Meridian-Sundial Solar Railbeam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 110,
+        "damage": 3370,
+        "mana_cost": 2330,
+        "cooldown": 4,
+        "description": "Aligns three golden astrolabe rings to fire a blinding, continuous beam of focused noon starlight."
+      },
+      {
+        "name": "Sixty-Second Afterimage Blitz",
+        "type": "Multi-Hit",
+        "element": "Arcane",
+        "level_req": 128,
+        "damage": 3980,
+        "mana_cost": 2725,
+        "cooldown": 5,
+        "description": "Splits into temporal echoes from past and future seconds, striking a target simultaneously from every angle."
+      },
+      {
+        "name": "Lifespan-Hourglass Essence Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 146,
+        "damage": 4410,
+        "lifesteal": 2205,
+        "mana_cost": 3110,
+        "cooldown": 5,
+        "description": "Drains golden sands of stolen time and vitality from a target into its pulsing hourglass core."
+      },
+      {
+        "name": "Belfry-Shockwave Chime Crater",
+        "type": "Area of Effect",
+        "element": "Wind",
+        "level_req": 164,
+        "damage": 4965,
+        "mana_cost": 3575,
+        "cooldown": 6,
+        "description": "Strikes its giant pendulum against the earth, unleashing a deafening sonic ring across all enemies."
+      },
+      {
+        "name": "Chronarch's Astral-Sand Torrent",
+        "type": "Magic",
+        "element": "Arcane",
+        "level_req": 182,
+        "damage": 5595,
+        "mana_cost": 4060,
+        "cooldown": 6,
+        "description": "Projects a roaring river of luminescent time-sands, golden lightning, and razor clockwork shards."
+      },
+      {
+        "name": "Aura of the Grand-Cathedral Horologe",
+        "type": "Debuff Magic",
+        "element": "Arcane",
+        "level_req": 200,
+        "damage": 5335,
+        "mana_cost": 4575,
+        "cooldown": 6,
+        "effect": "Manifests a colossal, spinning golden clock-face across the sky, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating temporal inevitability that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Deus-Ex-Machina Seraph Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 218,
+        "damage": 0,
+        "heal": 10050,
+        "mana_cost": 5195,
+        "cooldown": 9,
+        "effect": "Restores 10050 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Shatters its porcelain mask to reveal a blazing star-core as six wings of golden clockwork hands unfurl."
+      },
+      {
+        "name": "Midnight Clarion Bell-Toll",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 236,
+        "damage": 7065,
+        "mana_cost": 5910,
+        "cooldown": 8,
+        "description": "Rings all twelve chimes at once to unleash a supersonic wave that shatters armor and splits storm clouds."
+      },
+      {
+        "name": "Pendulum-Drop Guillotine Execution",
+        "type": "Ultimate Physical",
+        "element": "Arcane",
+        "level_req": 254,
+        "damage": 8405,
+        "mana_cost": 6705,
+        "cooldown": 9,
+        "description": "Swings from the zenith of a sky-sized clockface and crashes its colossal brass blade onto one target."
+      },
+      {
+        "name": "Eternity-Vault Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 268,
+        "damage": 9300,
+        "lifesteal": 4650,
+        "mana_cost": 7575,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of fractured timelines that siphons massive vitality."
+      },
+      {
+        "name": "Zero-Hour Singularity Paradox",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 280,
+        "damage": 10360,
+        "mana_cost": 8515,
+        "cooldown": 11,
+        "description": "Collapses past, present, and future into a blinding golden sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Clockwork Sentinels",
+        "type": "Ultimate Area of Effect",
+        "element": "Earth",
+        "level_req": 290,
+        "damage": 11570,
+        "mana_cost": 9555,
+        "cooldown": 11,
+        "description": "Summons spectral brass-golems, rapier-automatons, and bell-tower knights that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Doomsday-Clock Temporal Collapse",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 295,
+        "damage": 13275,
+        "mana_cost": 10700,
+        "cooldown": 12,
+        "description": "Shatters the celestial clockwork overhead, raining down golden gears, light-pillars, and meteors across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 63500,
+      "gold": 33800
+    }
+  },
+  "Calamity-Chime Fungal-Spore Mycelium-Titan": {
+    "description": "A towering, antler-crowned astral forest-behemoth draped in bioluminescent moss and towering violet shelf-fungi, wielding a gnarled spore-lantern staff that releases hypnotic, hallucinogenic clouds and consumes decay to bloom anew.",
+    "tier": "Mythic",
+    "level": 310,
+    "stats": {
+      "health": 35200,
+      "mana": 11500,
+      "strength": 1730,
+      "defense": 1525,
+      "speed": 1785
+    },
+    "moveset": [
+      {
+        "name": "Mycelium-Club Spore Slam",
+        "type": "Physical",
+        "element": "Nature",
+        "level_req": 1,
+        "damage": 2125,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Swings its massive, fungus-encrusted lantern staff in a heavy arc, bursting clouds of glowing violet spores on impact."
+      },
+      {
+        "name": "Chitin-Cap Carapace Guard",
+        "type": "Defense",
+        "element": "Nature",
+        "level_req": 16,
+        "damage": 0,
+        "mana_cost": 720,
+        "cooldown": 3,
+        "effect": "Sprouts overlapping plates of hardened, rubbery shelf-fungi across its shoulders to cushion blows, reducing damage by 60% for 2 turns.",
+        "description": "Braces behind a dense, luminescent wall of spongy chitin caps and mossy roots."
+      },
+      {
+        "name": "Hallucinogenic-Miasma Spores",
+        "type": "Debuff",
+        "element": "Poison",
+        "level_req": 31,
+        "damage": 1615,
+        "mana_cost": 960,
+        "cooldown": 3,
+        "effect": "Vents shimmering clouds of psychedelic indigo pollen from its gill-vents, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Releases sweet, disorienting spore-haze that blurs vision and slows enemy reactions."
+      },
+      {
+        "name": "Calcified-Hyphae Spike Pierce",
+        "type": "Piercing Physical",
+        "element": "Nature",
+        "level_req": 46,
+        "damage": 2615,
+        "mana_cost": 1205,
+        "cooldown": 4,
+        "description": "Fires a hardened, needle-tipped lance of petrified root-fiber straight through shields and breastplates."
+      },
+      {
+        "name": "Cordyceps-Tendril Parasite Snare",
+        "type": "Crowd Control",
+        "element": "Nature",
+        "level_req": 62,
+        "damage": 2340,
+        "mana_cost": 1495,
+        "cooldown": 4,
+        "effect": "Erupts glowing, thread-like fungal filaments from the soil to wrap a target's joints, preventing movement for 1 turn.",
+        "description": "Taps its spore-lantern onto the earth to lock an enemy motionless in a web of living mycelium."
+      },
+      {
+        "name": "Puffball-Detonation Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Poison",
+        "level_req": 78,
+        "damage": 2850,
+        "mana_cost": 1775,
+        "cooldown": 4,
+        "description": "Sweeps its staff to burst a row of giant puffball pods, sending a wave of toxic spores across all foes."
+      },
+      {
+        "name": "Saprophyte-Bloom Decay Mending",
+        "type": "Heal",
+        "element": "Nature",
+        "level_req": 95,
+        "damage": 0,
+        "heal": 7520,
+        "mana_cost": 2125,
+        "cooldown": 4,
+        "description": "Draws rich nutrients from the underground root-network to rapidly sprout fresh tissue and seal deep wounds."
+      },
+      {
+        "name": "Bioluminescent-Lantern Plasma Beam",
+        "type": "Magic",
+        "element": "Nature",
+        "level_req": 112,
+        "damage": 3620,
+        "mana_cost": 2505,
+        "cooldown": 4,
+        "description": "Focuses eerie cyan-violet foxfire inside its hanging spore-lantern to fire a blinding, continuous beam."
+      },
+      {
+        "name": "Fairy-Ring Mushroom-Burst Blitz",
+        "type": "Multi-Hit",
+        "element": "Nature",
+        "level_req": 130,
+        "damage": 4275,
+        "mana_cost": 2930,
+        "cooldown": 5,
+        "description": "Sprouts rapid rings of exploding toadstools beneath a target, battering them from every angle."
+      },
+      {
+        "name": "Mycorrhizal-Root Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 148,
+        "damage": 4735,
+        "lifesteal": 2367,
+        "mana_cost": 3340,
+        "cooldown": 5,
+        "description": "Taps microscopic root-threads into a target's shadow to drain warm life energy into its glowing cap."
+      },
+      {
+        "name": "Toadstool-Geyser Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 166,
+        "damage": 5330,
+        "mana_cost": 3840,
+        "cooldown": 6,
+        "description": "Slams its staff into the bedrock, erupting giant, glowing mushroom caps beneath every enemy on the field."
+      },
+      {
+        "name": "Titan's Bioluminescent-Spore Torrent",
+        "type": "Magic",
+        "element": "Poison",
+        "level_req": 185,
+        "damage": 6010,
+        "mana_cost": 4365,
+        "cooldown": 6,
+        "description": "Projects a roaring river of iridescent indigo spores, corrosive nectar, and crackling foxfire."
+      },
+      {
+        "name": "Aura of the Deep-Rot Canopy",
+        "type": "Debuff Magic",
+        "element": "Poison",
+        "level_req": 204,
+        "damage": 5730,
+        "mana_cost": 4915,
+        "cooldown": 6,
+        "effect": "Blankets the entire sky in a dense, glowing canopy of drifting spores, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating primordial forest-decay pressure that weighs down weapons and slows reactions."
+      },
+      {
+        "name": "Overmind-Mycelium Archon Awakening",
+        "type": "Transformation",
+        "element": "Nature",
+        "level_req": 224,
+        "damage": 0,
+        "heal": 10900,
+        "mana_cost": 5585,
+        "cooldown": 9,
+        "effect": "Restores 10900 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Blooms into a towering, crowned fungal sovereign wreathed in blazing cyan-and-violet bioluminescent wings."
+      },
+      {
+        "name": "Spore-Horn Clarion Bellow",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 244,
+        "damage": 7585,
+        "mana_cost": 6350,
+        "cooldown": 8,
+        "description": "Vents pressurized gas through its antler-pipes to unleash a booming sonic wave that shatters armor."
+      },
+      {
+        "name": "Colossal-Cap Guillotine Slam",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 262,
+        "damage": 9025,
+        "mana_cost": 7205,
+        "cooldown": 9,
+        "description": "Leaps into the spore-clouds and crashes a mountain-sized calcified mushroom cap straight onto one target."
+      },
+      {
+        "name": "Saprophyte-Heart Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 278,
+        "damage": 9985,
+        "lifesteal": 4992,
+        "mana_cost": 8140,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a pulsing cocoon of luminescent violet mycelium that siphons massive vitality."
+      },
+      {
+        "name": "Foxfire-Bloom Singularity Orb",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 292,
+        "damage": 11125,
+        "mana_cost": 9150,
+        "cooldown": 11,
+        "description": "Compresses pure bioluminescent starlight into a blinding cyan-violet sphere detonated on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Spore-Strider Beasts",
+        "type": "Ultimate Area of Effect",
+        "element": "Nature",
+        "level_req": 304,
+        "damage": 12425,
+        "mana_cost": 10265,
+        "cooldown": 11,
+        "description": "Summons spectral fungus-stags, moss-golems, and puffball-drakes that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: World-Root Spore-Bloom Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Poison",
+        "level_req": 310,
+        "damage": 14255,
+        "mana_cost": 11500,
+        "cooldown": 12,
+        "description": "Detonates a sky-filling bloom of bioluminescent spores overhead, raining down toxic meteors and beams across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 69800,
+      "gold": 37000
+    }
+  },
+  "Calamity-Chime Painted-Canvas Mirage-Maestro": {
+    "description": "A towering, masked astral painter draped in a paint-splattered velvet beret and billowing silk smock, wielding a colossal calligraphy brush whose vibrant oil-pigment strokes bring living geometric beasts and burning landscapes into reality.",
+    "tier": "Mythic",
+    "level": 325,
+    "stats": {
+      "health": 38400,
+      "mana": 12400,
+      "strength": 1865,
+      "defense": 1640,
+      "speed": 1935
+    },
+    "moveset": [
+      {
+        "name": "Vermilion-Brush Pigment Slash",
+        "type": "Physical",
+        "element": "Fire",
+        "level_req": 1,
+        "damage": 2290,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps its giant calligraphy brush in a bold, fluid stroke, flinging scorching ribbons of living crimson paint."
+      },
+      {
+        "name": "Gilded-Frame Canvas Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 16,
+        "damage": 0,
+        "mana_cost": 775,
+        "cooldown": 3,
+        "effect": "Sketches an ornate, gilded picture-frame in midair that absorbs incoming blows onto stretched astral canvas, reducing damage by 60% for 2 turns.",
+        "description": "Plants its brush-staff behind a shimmering barrier of iridescent oil-paint."
+      },
+      {
+        "name": "Chiaroscuro-Shadow Contrast Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 32,
+        "damage": 1745,
+        "mana_cost": 1035,
+        "cooldown": 3,
+        "effect": "Drains vibrant color from the arena into stark, disorienting black-and-white monochrome, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates suffocating artistic perfectionism that flattens depth perception and slows enemy reactions."
+      },
+      {
+        "name": "Palette-Knife Cobalt Pierce",
+        "type": "Piercing Physical",
+        "element": "Ice",
+        "level_req": 48,
+        "damage": 2820,
+        "mana_cost": 1300,
+        "cooldown": 4,
+        "description": "Dashes forward with a razor-edged steel palette knife coated in freezing cerulean pigment straight through shields."
+      },
+      {
+        "name": "Wet-Lacquer Resin Snare",
+        "type": "Crowd Control",
+        "element": "Water",
+        "level_req": 65,
+        "damage": 2525,
+        "mana_cost": 1615,
+        "cooldown": 4,
+        "effect": "Splashes thick, glossy indigo lacquer beneath a target's boots that instantly dries like glass, preventing movement for 1 turn.",
+        "description": "Flicks its brush-tip downward to paint an enemy motionless onto the arena floor."
+      },
+      {
+        "name": "Prismatic-Arc Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Light",
+        "level_req": 82,
+        "damage": 3075,
+        "mana_cost": 1915,
+        "cooldown": 4,
+        "description": "Sweeps its brush in a wide rainbow arc, launching a blinding wave of multi-colored starlight across all foes."
+      },
+      {
+        "name": "Gold-Leaf Kintsugi Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 100,
+        "damage": 0,
+        "heal": 8150,
+        "mana_cost": 2290,
+        "cooldown": 4,
+        "description": "Paints glowing seams of liquid gold across its cracked mask and smock to seal wounds and restore vigor."
+      },
+      {
+        "name": "Ultramarine-Starry-Night Railbeam",
+        "type": "Magic",
+        "element": "Arcane",
+        "level_req": 118,
+        "damage": 3905,
+        "mana_cost": 2700,
+        "cooldown": 4,
+        "description": "Paints a swirling cobalt-and-gold celestial vortex in midair that fires a continuous, blinding beam."
+      },
+      {
+        "name": "Ink-Wash Beast-Sketch Blitz",
+        "type": "Multi-Hit",
+        "element": "Darkness",
+        "level_req": 136,
+        "damage": 4610,
+        "mana_cost": 3160,
+        "cooldown": 5,
+        "description": "Flicks droplets of sumi-ink that leap off the canvas as roaring tigers and cranes striking from every angle."
+      },
+      {
+        "name": "Pigment-Drain Monochrome Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 155,
+        "damage": 5110,
+        "lifesteal": 2555,
+        "mana_cost": 3605,
+        "cooldown": 5,
+        "description": "Absorbs vivid color and warm life force from a target onto its floating wooden palette."
+      },
+      {
+        "name": "Impasto-Relief Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 174,
+        "damage": 5750,
+        "mana_cost": 4140,
+        "cooldown": 6,
+        "description": "Slams its giant brush into the ground, erupting sculpted mountains of hardened oil-paint beneath all foes."
+      },
+      {
+        "name": "Maestro's Kaleidoscope-Plasma Torrent",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 194,
+        "damage": 6480,
+        "mana_cost": 4705,
+        "cooldown": 6,
+        "description": "Projects a roaring river of liquid gold leaf, crimson lacquer, and crackling prismatic lightning."
+      },
+      {
+        "name": "Aura of the Living Masterpiece",
+        "type": "Debuff Magic",
+        "element": "Arcane",
+        "level_req": 214,
+        "damage": 6180,
+        "mana_cost": 5300,
+        "cooldown": 6,
+        "effect": "Replaces the sky with a swirling, surrealist oil-painting of melting clocks and stars, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating artistic majesty that warps perspective and slows enemy reactions."
+      },
+      {
+        "name": "Magnum-Opus Muse Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 234,
+        "damage": 0,
+        "heal": 11850,
+        "mana_cost": 6020,
+        "cooldown": 9,
+        "effect": "Restores 11850 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Shatters its porcelain mask into a radiant stained-glass visage as six wings of painted starlight unfurl."
+      },
+      {
+        "name": "Chromatic Clarion Brush-Stroke",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 254,
+        "damage": 8185,
+        "mana_cost": 6850,
+        "cooldown": 8,
+        "description": "Snaps its silk smock with a booming crack that unleashes a supersonic shockwave, shattering armor."
+      },
+      {
+        "name": "Gilded-Monolith Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 274,
+        "damage": 9735,
+        "mana_cost": 7770,
+        "cooldown": 9,
+        "description": "Paints a colossal marble statue high in the clouds and drops it straight down onto one target."
+      },
+      {
+        "name": "Canvas-Prison Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Arcane",
+        "level_req": 292,
+        "damage": 10770,
+        "lifesteal": 5385,
+        "mana_cost": 8780,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning, gilded portrait-frame that siphons massive vitality."
+      },
+      {
+        "name": "Starry-Night Singularity Vortex",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 306,
+        "damage": 12000,
+        "mana_cost": 9865,
+        "cooldown": 11,
+        "description": "Compresses swirling celestial brushstrokes into a blinding golden-cobalt sphere detonated on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Painted Colossi",
+        "type": "Ultimate Area of Effect",
+        "element": "Arcane",
+        "level_req": 318,
+        "damage": 13400,
+        "mana_cost": 11070,
+        "cooldown": 11,
+        "description": "Summons spectral ink-dragons, stained-glass knights, and gilded sphinxes that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Grand-Gallery World-Repainting",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 325,
+        "damage": 15375,
+        "mana_cost": 12400,
+        "cooldown": 12,
+        "description": "Sweeps its giant brush across the entire horizon, raining down prismatic meteors, beams, and shockwaves across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 76800,
+      "gold": 40500
+    }
+  },
+  "Calamity-Chord Velvet-Opera Phantom-Conductor": {
+    "description": "A towering, half-masked astral maestro draped in a billowing crimson-lined obsidian opera cape, wielding a crystal-tipped ivory baton whose sweeping gestures command floating pipe-organs and shatter reality with resonant symphonies.",
+    "tier": "Mythic",
+    "level": 340,
+    "stats": {
+      "health": 41800,
+      "mana": 13400,
+      "strength": 2010,
+      "defense": 1765,
+      "speed": 2100
+    },
+    "moveset": [
+      {
+        "name": "Staccato-Baton Sonic Slash",
+        "type": "Physical",
+        "element": "Wind",
+        "level_req": 1,
+        "damage": 2470,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Flicks its crystal-tipped baton in a sharp, rhythmic arc, launching a razor-thin crescent of compressed soundwaves."
+      },
+      {
+        "name": "Acoustic-Resonance Velvet Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 17,
+        "damage": 0,
+        "mana_cost": 840,
+        "cooldown": 3,
+        "effect": "Projects a vibrating dome of golden treble-clefs and standing soundwaves before its cape, reducing damage by 60% for 2 turns.",
+        "description": "Sweeps its white-gloved hand behind a humming barrier of harmonic silver light."
+      },
+      {
+        "name": "Dissonant-Overture Requiem Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 34,
+        "damage": 1880,
+        "mana_cost": 1120,
+        "cooldown": 3,
+        "effect": "Flares its lone golden eye behind its porcelain half-mask as an eerie minor-key organ chord shakes the arena, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Radiates haunting theatrical dread that rattles armor and slows enemy reactions."
+      },
+      {
+        "name": "Crescendo-Needle Pitch Pierce",
+        "type": "Piercing Physical",
+        "element": "Wind",
+        "level_req": 51,
+        "damage": 3040,
+        "mana_cost": 1405,
+        "cooldown": 4,
+        "description": "Points its baton straight forward to fire a hyper-focused sonic lance that pierces cleanly through shields."
+      },
+      {
+        "name": "Fermata-Pause Rest Stasis",
+        "type": "Crowd Control",
+        "element": "Arcane",
+        "level_req": 68,
+        "damage": 2720,
+        "mana_cost": 1745,
+        "cooldown": 4,
+        "effect": "Traps a target inside a hovering ring of glowing musical rests that silence all motion, preventing movement for 1 turn.",
+        "description": "Raises both gloved palms to freeze an enemy motionless in mid-measure."
+      },
+      {
+        "name": "Fortissimo-Chord Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Wind",
+        "level_req": 86,
+        "damage": 3315,
+        "mana_cost": 2070,
+        "cooldown": 4,
+        "description": "Sweeps both arms wide to unleash a booming wall of orchestral shockwaves across every enemy on the field."
+      },
+      {
+        "name": "Aria-of-Grace Harmonic Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 104,
+        "damage": 0,
+        "heal": 8850,
+        "mana_cost": 2475,
+        "cooldown": 4,
+        "description": "Conducts a serene, soaring celestial melody that knits wounds with threads of golden starlight."
+      },
+      {
+        "name": "Pipe-Organ Cathedral Railbeam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 122,
+        "damage": 4210,
+        "mana_cost": 2915,
+        "cooldown": 4,
+        "description": "Summons towering gilded organ-pipes behind its cape that fire a blinding, continuous beam of golden resonance."
+      },
+      {
+        "name": "Allegro-Vivace Tempo Blitz",
+        "type": "Multi-Hit",
+        "element": "Wind",
+        "level_req": 142,
+        "damage": 4970,
+        "mana_cost": 3410,
+        "cooldown": 5,
+        "description": "Conducts at blinding tempo, striking a target from every angle with invisible baton-whips and sonic bursts."
+      },
+      {
+        "name": "Siren-Aria Soul Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 162,
+        "damage": 5505,
+        "lifesteal": 2752,
+        "mana_cost": 3890,
+        "cooldown": 5,
+        "description": "Draws glowing ribbons of vocal essence and warm vitality from a target into its crystal baton."
+      },
+      {
+        "name": "Timpani-Thunder Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 182,
+        "damage": 6195,
+        "mana_cost": 4475,
+        "cooldown": 6,
+        "description": "Drops its baton downward to detonate a deafening percussion shockwave that cracks bedrock beneath all foes."
+      },
+      {
+        "name": "Maestro's Crimson-Symphony Torrent",
+        "type": "Magic",
+        "element": "Arcane",
+        "level_req": 202,
+        "damage": 6985,
+        "mana_cost": 5085,
+        "cooldown": 6,
+        "description": "Projects a roaring river of luminescent musical runes, violet lightning, and shattering glass shards."
+      },
+      {
+        "name": "Aura of the Grand-Opera Phantom",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 222,
+        "damage": 6660,
+        "mana_cost": 5730,
+        "cooldown": 6,
+        "effect": "Manifests a colossal, candle-lit phantom opera balcony overhead, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating theatrical grandeur that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Arch-Maestro Seraph-Requiem Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 244,
+        "damage": 0,
+        "heal": 12800,
+        "mana_cost": 6505,
+        "cooldown": 9,
+        "effect": "Restores 12800 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Shatters its porcelain half-mask to reveal a radiant star-visage as six wings of gilded organ-pipes unfurl."
+      },
+      {
+        "name": "Opera-House Clarion High-Note",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 265,
+        "damage": 8820,
+        "mana_cost": 7400,
+        "cooldown": 8,
+        "description": "Unleashes an ear-splitting soprano resonance that shatters armor and splits storm clouds overhead."
+      },
+      {
+        "name": "Chandelier-Fall Guillotine Crash",
+        "type": "Ultimate Physical",
+        "element": "Light",
+        "level_req": 286,
+        "damage": 10495,
+        "mana_cost": 8400,
+        "cooldown": 9,
+        "description": "Severs the chains of a colossal, blazing crystal chandelier overhead, crashing it straight onto one target."
+      },
+      {
+        "name": "Phantom-Box Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 304,
+        "damage": 11610,
+        "lifesteal": 5805,
+        "mana_cost": 9485,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning mirror-prism of velvet shadow that siphons massive vitality."
+      },
+      {
+        "name": "Dies-Irae Singularity Chord",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 320,
+        "damage": 12935,
+        "mana_cost": 10660,
+        "cooldown": 11,
+        "description": "Compresses a full celestial orchestra into a blinding golden sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Phantom-Opera Virtuosos",
+        "type": "Ultimate Area of Effect",
+        "element": "Arcane",
+        "level_req": 332,
+        "damage": 14445,
+        "mana_cost": 11960,
+        "cooldown": 11,
+        "description": "Summons spectral cello-swordsmen, horn-knights, and masked prima-donnas that blitz across all enemies."
+      },
+      {
+        "name": "Apocalypse: Final-Curtain Requiem Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 340,
+        "damage": 16575,
+        "mana_cost": 13400,
+        "cooldown": 12,
+        "description": "Brings down its baton for the final crashing note, raining down crystal chandeliers, beams, and meteors across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 84500,
+      "gold": 44500
+    }
+  },
+  "Calamity-Gaze Gilded-Scarab Pharaoh-Lich": {
+    "description": "A towering, jackal-crowned astral mummy-king draped in lapis-lazuli burial gold and tattered linen wrappings, wielding a sun-disc crook and flail whose golden scarab swarms and sandstorms strip flesh and soul.",
+    "tier": "Mythic",
+    "level": 355,
+    "stats": {
+      "health": 45600,
+      "mana": 14500,
+      "strength": 2175,
+      "defense": 1910,
+      "speed": 2285
+    },
+    "moveset": [
+      {
+        "name": "Sun-Crook Desert Lash",
+        "type": "Physical",
+        "element": "Earth",
+        "level_req": 1,
+        "damage": 2675,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps its gilded pharaoh's flail in a heavy arc, whipping razor-sharp grains of superheated desert sand across a foe's guard."
+      },
+      {
+        "name": "Sarcophagus-Gold Bastion Guard",
+        "type": "Defense",
+        "element": "Earth",
+        "level_req": 18,
+        "damage": 0,
+        "mana_cost": 910,
+        "cooldown": 3,
+        "effect": "Crosses its crook and flail to raise a towering slab of rune-carved limestone and gold, reducing incoming damage by 60% for 2 turns.",
+        "description": "Plants its linen-wrapped boots behind a shimmering wall of hieroglyphic starlight."
+      },
+      {
+        "name": "Curse-of-the-Tomb Pharaoh Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 36,
+        "damage": 2035,
+        "mana_cost": 1210,
+        "cooldown": 3,
+        "effect": "Flares twin emerald soul-flames inside its gilded death-mask as ancient tomb-dread blankets the field, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects suffocating dynastic authority that withers strength and slows enemy reactions."
+      },
+      {
+        "name": "Obelisk-Spire Sun Pierce",
+        "type": "Piercing Physical",
+        "element": "Light",
+        "level_req": 54,
+        "damage": 3295,
+        "mana_cost": 1520,
+        "cooldown": 4,
+        "description": "Launches a spinning, needle-pointed obelisk of gilded sandstone straight through shields and plate."
+      },
+      {
+        "name": "Mummy-Bandage Hieroglyph Snare",
+        "type": "Crowd Control",
+        "element": "Darkness",
+        "level_req": 72,
+        "damage": 2950,
+        "mana_cost": 1885,
+        "cooldown": 4,
+        "effect": "Unspools enchanted linen wrappings etched with binding glyphs around a target's limbs, preventing movement for 1 turn.",
+        "description": "Flicks its wrist to wrap an enemy motionless in ancient burial bandages."
+      },
+      {
+        "name": "Haboob-Dune Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 90,
+        "damage": 3590,
+        "mana_cost": 2240,
+        "cooldown": 4,
+        "description": "Sweeps its flail horizontally to unleash a blinding, abrasive wall of golden desert sand across all foes."
+      },
+      {
+        "name": "Canopic-Elixir Embalming Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 108,
+        "damage": 0,
+        "heal": 9580,
+        "mana_cost": 2680,
+        "cooldown": 4,
+        "description": "Draws luminous lotus-nectar from floating alabaster jars to reweave its linen wrappings and seal wounds."
+      },
+      {
+        "name": "Eye-of-Ra Solar Railbeam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 128,
+        "damage": 4555,
+        "mana_cost": 3155,
+        "cooldown": 4,
+        "description": "Focuses scorching noon sunlight through the golden sun-disc on its crown to fire a blinding, continuous beam."
+      },
+      {
+        "name": "Gilded-Scarab Swarm Blitz",
+        "type": "Multi-Hit",
+        "element": "Earth",
+        "level_req": 148,
+        "damage": 5375,
+        "mana_cost": 3690,
+        "cooldown": 5,
+        "description": "Releases thousands of razor-winged golden scarabs that chew and batter a target from every blind spot."
+      },
+      {
+        "name": "Anubis-Scale Heart Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 168,
+        "damage": 5955,
+        "lifesteal": 2977,
+        "mana_cost": 4210,
+        "cooldown": 5,
+        "description": "Weighs a target's spirit against a glowing feather, drawing warm vitality into its lapis chest-scarab."
+      },
+      {
+        "name": "Pyramid-Collapse Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 188,
+        "damage": 6705,
+        "mana_cost": 4840,
+        "cooldown": 6,
+        "description": "Slams its crook into the earth, erupting jagged limestone pyramids beneath every enemy on the field."
+      },
+      {
+        "name": "Pharaoh's Golden-Sandstorm Torrent",
+        "type": "Magic",
+        "element": "Fire",
+        "level_req": 210,
+        "damage": 7555,
+        "mana_cost": 5500,
+        "cooldown": 6,
+        "description": "Projects a roaring river of superheated desert sand, golden lightning, and blinding solar fire."
+      },
+      {
+        "name": "Aura of the Eternal Dynasty",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 232,
+        "damage": 7205,
+        "mana_cost": 6195,
+        "cooldown": 6,
+        "effect": "Manifests a colossal, golden-eyed sphinx silhouette behind its robes, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating millennial tomb-majesty that weighs down weapons and slows enemy reactions."
+      },
+      {
+        "name": "Sun-God Ra-Horakhty Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 254,
+        "damage": 0,
+        "heal": 13850,
+        "mana_cost": 7035,
+        "cooldown": 9,
+        "effect": "Restores 13850 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Clads itself in blinding celestial gold-and-lapis falcon armor as six wings of pure solar fire unfurl."
+      },
+      {
+        "name": "Sistrum Clarion Chime",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 276,
+        "damage": 9540,
+        "mana_cost": 8005,
+        "cooldown": 8,
+        "description": "Shakes a sacred golden rattle to unleash a resonant sonic wave that shatters armor and storm clouds."
+      },
+      {
+        "name": "Great-Pyramid Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 298,
+        "damage": 11350,
+        "mana_cost": 9085,
+        "cooldown": 9,
+        "description": "Summons an inverted golden capstone high in the clouds and drops it straight onto one target."
+      },
+      {
+        "name": "Duat-Underworld Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 318,
+        "damage": 12555,
+        "lifesteal": 6277,
+        "mana_cost": 10265,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sarcophagus of midnight shadow that siphons massive vitality."
+      },
+      {
+        "name": "Solar-Barge Singularity Disc",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 334,
+        "damage": 13990,
+        "mana_cost": 11535,
+        "cooldown": 11,
+        "description": "Compresses noon desert starlight into a blinding golden sun-orb detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Anubis-Guard Jackals",
+        "type": "Ultimate Area of Effect",
+        "element": "Darkness",
+        "level_req": 346,
+        "damage": 15625,
+        "mana_cost": 12945,
+        "cooldown": 11,
+        "description": "Summons spectral khopesh-wielding jackal warriors, mummy-priests, and stone sphinxes that blitz all enemies."
+      },
+      {
+        "name": "Apocalypse: Ten-Plagues Desert-Eclipse Cataclysm",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 355,
+        "damage": 17930,
+        "mana_cost": 14500,
+        "cooldown": 12,
+        "description": "Eclipses the desert sun overhead, raining down golden scarab-meteors, solar beams, and sandstorms across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 93200,
+      "gold": 49000
+    }
+  },
+  "Calamity-Pulse Neon-Cybernetic Railgun-Sniper": {
+    "description": "A towering, visor-helmed astral cyber-enforcer clad in sleek carbon-titanium exoskeleton plates and glowing magenta-cyan holographic cloaks, wielding a folding magnetic rail-cannon whose hypersonic slugs pierce orbital armor.",
+    "tier": "Mythic",
+    "level": 370,
+    "stats": {
+      "health": 49600,
+      "mana": 15700,
+      "strength": 2350,
+      "defense": 2060,
+      "speed": 2480
+    },
+    "moveset": [
+      {
+        "name": "Ion-Bayonet Plasma Slash",
+        "type": "Physical",
+        "element": "Lightning",
+        "level_req": 1,
+        "damage": 2895,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps the superheated cyan plasma bayonet mounted beneath its rail-cannon in a clean, searing arc."
+      },
+      {
+        "name": "Hardlight-Hexagon Aegis Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 18,
+        "damage": 0,
+        "mana_cost": 985,
+        "cooldown": 3,
+        "effect": "Projects an interlocking dome of glowing cyan-magenta hardlight panels before its exoskeleton, reducing damage by 60% for 2 turns.",
+        "description": "Deploys shoulder-mounted emitter drones behind a humming geometric energy shield."
+      },
+      {
+        "name": "Target-Lock Laser-Sight Dread",
+        "type": "Debuff",
+        "element": "Lightning",
+        "level_req": 37,
+        "damage": 2205,
+        "mana_cost": 1310,
+        "cooldown": 3,
+        "effect": "Paints a web of blinding crimson targeting lasers across the arena that predicts movement, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Flares its optic visor with tactical telemetry static that rattles armor and slows enemy reactions."
+      },
+      {
+        "name": "Hypervelocity Tungsten-Slug Pierce",
+        "type": "Piercing Physical",
+        "element": "Lightning",
+        "level_req": 56,
+        "damage": 3565,
+        "mana_cost": 1645,
+        "cooldown": 4,
+        "description": "Accelerates a solid tungsten dart down magnetic rails at Mach 10, punching straight through shields and plate."
+      },
+      {
+        "name": "EMP-Net Stasis Tether",
+        "type": "Crowd Control",
+        "element": "Lightning",
+        "level_req": 74,
+        "damage": 3190,
+        "mana_cost": 2040,
+        "cooldown": 4,
+        "effect": "Fires an electromagnetic arc-net that locks a target's joints in high-voltage static, preventing movement for 1 turn.",
+        "description": "Launches a magnetized grapple-web that pins an enemy motionless to the arena floor."
+      },
+      {
+        "name": "Scatter-Laser Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Light",
+        "level_req": 94,
+        "damage": 3885,
+        "mana_cost": 2425,
+        "cooldown": 4,
+        "description": "Sweeps a wide fan of scorching magenta-cyan laser beams horizontally across every enemy on the field."
+      },
+      {
+        "name": "Nanite-Swarm Chassis Mending",
+        "type": "Heal",
+        "element": "Arcane",
+        "level_req": 114,
+        "damage": 0,
+        "heal": 10400,
+        "mana_cost": 2900,
+        "cooldown": 4,
+        "description": "Releases millions of silver repair-nanites across its carbon-titanium plates to seal breaches and restore power."
+      },
+      {
+        "name": "Orbital-Uplink Ion Railbeam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 134,
+        "damage": 4930,
+        "mana_cost": 3415,
+        "cooldown": 4,
+        "description": "Locks its railgun onto a high-altitude satellite relay to fire a blinding, continuous beam of cyan plasma."
+      },
+      {
+        "name": "Micro-Missile Thruster Blitz",
+        "type": "Multi-Hit",
+        "element": "Fire",
+        "level_req": 154,
+        "damage": 5820,
+        "mana_cost": 3995,
+        "cooldown": 5,
+        "description": "Skates across the arena on ionized boot-jets while launching a rapid-fire volley of homing micro-missiles."
+      },
+      {
+        "name": "Capacitor-Drain Energy Siphon",
+        "type": "Lifesteal",
+        "element": "Lightning",
+        "level_req": 175,
+        "damage": 6445,
+        "lifesteal": 3222,
+        "mana_cost": 4560,
+        "cooldown": 5,
+        "description": "Tethers an induction beam to a target to drain bio-electric vitality directly into its fusion backpack."
+      },
+      {
+        "name": "Kinetic-Strike Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 196,
+        "damage": 7255,
+        "mana_cost": 5240,
+        "cooldown": 6,
+        "description": "Fires an explosive bunker-buster shell into the arena floor, detonating a seismic shockwave across all foes."
+      },
+      {
+        "name": "Sniper's Neon-Plasma Torrent",
+        "type": "Magic",
+        "element": "Lightning",
+        "level_req": 218,
+        "damage": 8180,
+        "mana_cost": 5955,
+        "cooldown": 6,
+        "description": "Overcharges its magnetic coils to unleash a roaring river of cyan-magenta plasma, ozone, and electric arcs."
+      },
+      {
+        "name": "Aura of the Cyberpunk Over-Watch",
+        "type": "Debuff Magic",
+        "element": "Arcane",
+        "level_req": 240,
+        "damage": 7800,
+        "mana_cost": 6705,
+        "cooldown": 6,
+        "effect": "Projects a sky-spanning grid of glowing neon targeting telemetry overhead, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating digital lock-on pressure that anticipates every move and slows enemy reactions."
+      },
+      {
+        "name": "Overclocked Valkyrie-Mech Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 264,
+        "damage": 0,
+        "heal": 15000,
+        "mana_cost": 7615,
+        "cooldown": 9,
+        "effect": "Restores 15000 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Vents white-hot coolant steam as six articulated hardlight thruster-wings unfold from its fusion core."
+      },
+      {
+        "name": "Sonic-Boom Rail-Crack",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 288,
+        "damage": 10330,
+        "mana_cost": 8665,
+        "cooldown": 8,
+        "description": "Fires a blank hyper-sonic round into the air that unleashes a deafening shockwave, shattering armor."
+      },
+      {
+        "name": "Rods-from-God Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 310,
+        "damage": 12285,
+        "mana_cost": 9835,
+        "cooldown": 9,
+        "description": "Calls down a telephone-pole-sized tungsten kinetic rod from orbit straight onto one target."
+      },
+      {
+        "name": "Zero-Point-Reactor Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 330,
+        "damage": 13595,
+        "lifesteal": 6797,
+        "mana_cost": 11115,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning magnetic containment sphere that siphons massive vitality."
+      },
+      {
+        "name": "Antimatter-Core Singularity Shot",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 348,
+        "damage": 15145,
+        "mana_cost": 12490,
+        "cooldown": 11,
+        "description": "Fires a stabilized pellet of pure antimatter that detonates into a blinding white-cyan star on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Cyber-Exosuit Strikers",
+        "type": "Ultimate Area of Effect",
+        "element": "Lightning",
+        "level_req": 360,
+        "damage": 16915,
+        "mana_cost": 14015,
+        "cooldown": 11,
+        "description": "Deploys holographic squadrons of plasma-blade runners, heavy mech-walkers, and drone-swarms across all enemies."
+      },
+      {
+        "name": "Apocalypse: Orbital-Laser Satellite Barrage",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 370,
+        "damage": 19410,
+        "mana_cost": 15700,
+        "cooldown": 12,
+        "description": "Paints the entire realm with targeting beacons, calling down orbital ion beams, kinetic meteors, and shockwaves."
+      }
+    ],
+    "rewards": {
+      "experience": 102500,
+      "gold": 54000
+    }
+  },
+  "Calamity-Chime Porcelain-Jester Puppet-Sovereign": {
+    "description": "A towering, harlequin-masked astral marionette-monarch draped in checkered crimson-and-ivory motley silk with jingling silver bells, wielding giant gilded shears and luminescent soul-strings that turn gravity and sanity upside down.",
+    "tier": "Mythic",
+    "level": 385,
+    "stats": {
+      "health": 54200,
+      "mana": 17050,
+      "strength": 2540,
+      "defense": 2230,
+      "speed": 2690
+    },
+    "moveset": [
+      {
+        "name": "Gilded-Shears Scissor Slash",
+        "type": "Physical",
+        "element": "Arcane",
+        "level_req": 1,
+        "damage": 3130,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Snaps its oversized golden tailor's shears in a theatrical arc, trailing shimmering ribbons of astral thread."
+      },
+      {
+        "name": "Mirror-House Card Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 19,
+        "damage": 0,
+        "mana_cost": 1070,
+        "cooldown": 3,
+        "effect": "Fans out giant, spinning playing cards of enchanted ivory and gold before its motley coat, reducing damage by 60% for 2 turns.",
+        "description": "Bows mockingly behind a whirling wall of razor-edged royal trump cards."
+      },
+      {
+        "name": "Cackling-Masquerade Vertigo Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 38,
+        "damage": 2380,
+        "mana_cost": 1425,
+        "cooldown": 3,
+        "effect": "Tilts its painted porcelain mask with a manic, echoing laugh that tilts the horizon, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Projects dizzying carnival dread that scrambles balance and slows enemy reactions."
+      },
+      {
+        "name": "Thread-Needle Tapestry Pierce",
+        "type": "Piercing Physical",
+        "element": "Arcane",
+        "level_req": 58,
+        "damage": 3855,
+        "mana_cost": 1790,
+        "cooldown": 4,
+        "description": "Hurls a javelin-sized golden sewing needle trailing glowing silver thread straight through shields."
+      },
+      {
+        "name": "Marionette-Cross Puppet Snare",
+        "type": "Crowd Control",
+        "element": "Arcane",
+        "level_req": 77,
+        "damage": 3450,
+        "mana_cost": 2220,
+        "cooldown": 4,
+        "effect": "Drops shimmering control-strings from a floating wooden cross onto a target's joints, preventing movement for 1 turn.",
+        "description": "Twitches its gloved fingers like a puppeteer to lock an enemy motionless in mid-pose."
+      },
+      {
+        "name": "Jester-Bell Pinwheel Sweep",
+        "type": "Area of Effect",
+        "element": "Wind",
+        "level_req": 96,
+        "damage": 4200,
+        "mana_cost": 2635,
+        "cooldown": 4,
+        "description": "Cartwheels across the stage in a blur of motley silk, flinging razor-sharp trump cards across all foes."
+      },
+      {
+        "name": "Porcelain-Kintsugi Patchwork Mending",
+        "type": "Heal",
+        "element": "Light",
+        "level_req": 116,
+        "damage": 0,
+        "heal": 11350,
+        "mana_cost": 3150,
+        "cooldown": 4,
+        "description": "Stitches its torn silk and cracked porcelain together with glowing threads of golden starlight."
+      },
+      {
+        "name": "Kaleidoscope-Spotlight Prism Beam",
+        "type": "Magic",
+        "element": "Light",
+        "level_req": 136,
+        "damage": 5330,
+        "mana_cost": 3710,
+        "cooldown": 4,
+        "description": "Focuses blinding theatrical spotlights through a spinning prism to fire a continuous rainbow laser beam."
+      },
+      {
+        "name": "Jack-in-the-Box Chaos Blitz",
+        "type": "Multi-Hit",
+        "element": "Arcane",
+        "level_req": 158,
+        "damage": 6295,
+        "mana_cost": 4340,
+        "cooldown": 5,
+        "description": "Springs out of floating velvet boxes around a target, striking from every absurd angle in a flurry of shears."
+      },
+      {
+        "name": "Soul-Spool Vitality Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 180,
+        "damage": 6970,
+        "lifesteal": 3485,
+        "mana_cost": 4950,
+        "cooldown": 5,
+        "description": "Winds glowing threads of warm life energy from a target onto its floating golden bobbin."
+      },
+      {
+        "name": "Carousel-Drop Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 202,
+        "damage": 7845,
+        "mana_cost": 5690,
+        "cooldown": 6,
+        "description": "Slams a giant, gilded toy-box onto the arena floor, detonating a shockwave of confetti and splintered stone across all foes."
+      },
+      {
+        "name": "Sovereign's Carnival-Chaos Torrent",
+        "type": "Magic",
+        "element": "Arcane",
+        "level_req": 225,
+        "damage": 8845,
+        "mana_cost": 6470,
+        "cooldown": 6,
+        "description": "Projects a roaring river of iridescent confetti-flames, magenta lightning, and razor playing cards."
+      },
+      {
+        "name": "Aura of the Upside-Down Big-Top",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 248,
+        "damage": 8435,
+        "mana_cost": 7285,
+        "cooldown": 6,
+        "effect": "Replaces the sky with a vast, spinning striped circus tent of warped gravity, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating carnivalesque madness that scrambles footing and slows enemy reactions."
+      },
+      {
+        "name": "Grand-Harlequin Monarch Awakening",
+        "type": "Transformation",
+        "element": "Light",
+        "level_req": 272,
+        "damage": 0,
+        "heal": 16350,
+        "mana_cost": 8275,
+        "cooldown": 9,
+        "effect": "Restores 16350 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Shatters its porcelain mask into a radiant, multi-faced celestial jester crown as six wings of gilded ribbons unfurl."
+      },
+      {
+        "name": "Calliope Clarion Bell-Chime",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 296,
+        "damage": 11170,
+        "mana_cost": 9415,
+        "cooldown": 8,
+        "description": "Rings all its silver cap-bells at once to unleash a discordant sonic boom that shatters armor."
+      },
+      {
+        "name": "Guillotine-Stage Curtain Drop",
+        "type": "Ultimate Physical",
+        "element": "Darkness",
+        "level_req": 320,
+        "damage": 13285,
+        "mana_cost": 10685,
+        "cooldown": 9,
+        "description": "Drops a colossal, iron-weighted crimson velvet stage curtain from the clouds straight onto one target."
+      },
+      {
+        "name": "Puppet-Theater Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 342,
+        "damage": 14700,
+        "lifesteal": 7350,
+        "mana_cost": 12075,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning toy-box of midnight shadow that siphons massive vitality."
+      },
+      {
+        "name": "Grand-Finale Singularity Star",
+        "type": "Ultimate Magic",
+        "element": "Light",
+        "level_req": 360,
+        "damage": 16375,
+        "mana_cost": 13570,
+        "cooldown": 11,
+        "description": "Compresses dazzling carnival fireworks into a blinding prismatic sphere detonated at point-blank range."
+      },
+      {
+        "name": "Calamity: Stampede of Clockwork-Toy Automata",
+        "type": "Ultimate Area of Effect",
+        "element": "Arcane",
+        "level_req": 374,
+        "damage": 18290,
+        "mana_cost": 15225,
+        "cooldown": 11,
+        "description": "Summons spectral tin-soldier drummers, porcelain ballerinas, and wooden-horse cavalry across all enemies."
+      },
+      {
+        "name": "Apocalypse: Eternal-Masquerade World-Encore",
+        "type": "Ultimate Area of Effect",
+        "element": "Light",
+        "level_req": 385,
+        "damage": 20985,
+        "mana_cost": 17050,
+        "cooldown": 12,
+        "description": "Unleashes an apocalyptic barrage of falling carnival meteors, spotlight beams, and golden threads across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 112500,
+      "gold": 59500
+    }
+  },
+  "Calamity-Eye Eldritch-Star-Sunken Leviathan-Herald": {
+    "description": "A towering, barnacle-and-constellation-encrusted astral abyssal priest draped in tattered deep-sea vestments and writhing cosmic tentacles, wielding a warped brass sextant-staff whose star-spawned tides drown sanity in liquid starlight.",
+    "tier": "Mythic",
+    "level": 400,
+    "stats": {
+      "health": 59200,
+      "mana": 18500,
+      "strength": 2720,
+      "defense": 2390,
+      "speed": 2910
+    },
+    "moveset": [
+      {
+        "name": "Tentacle-Lash Abyssal Whip",
+        "type": "Physical",
+        "element": "Water",
+        "level_req": 1,
+        "damage": 3350,
+        "mana_cost": 0,
+        "cooldown": 1,
+        "description": "Sweeps a massive, star-speckled tentacle in a heavy arc, splashing boiling cosmic brine across a foe's guard."
+      },
+      {
+        "name": "Non-Euclidean Shell Guard",
+        "type": "Defense",
+        "element": "Arcane",
+        "level_req": 20,
+        "damage": 0,
+        "mana_cost": 1160,
+        "cooldown": 3,
+        "effect": "Folds impossible, shifting geometric planes of deep-sea coral and starlight before its vestments, reducing damage by 60% for 2 turns.",
+        "description": "Raises its brass sextant behind a shimmering dome of bioluminescent angles."
+      },
+      {
+        "name": "Sunken-City Madness Glare",
+        "type": "Debuff",
+        "element": "Darkness",
+        "level_req": 40,
+        "damage": 2550,
+        "mana_cost": 1545,
+        "cooldown": 3,
+        "effect": "Opens seven glowing amber eyes across its cowl to project ancient cosmic-horror dread, lowering enemy attack, defense, and speed for 2 turns.",
+        "description": "Whispers incomprehensible deep-ocean echoes that rattle minds and slow enemy reactions."
+      },
+      {
+        "name": "Narwhal-Spire Astral Pierce",
+        "type": "Piercing Physical",
+        "element": "Water",
+        "level_req": 60,
+        "damage": 4125,
+        "mana_cost": 1940,
+        "cooldown": 4,
+        "description": "Fires a spiraling, bone-white ivory horn wreathed in cosmic brine straight through shields and plate."
+      },
+      {
+        "name": "Abyssal-Kelp Tentacle Snare",
+        "type": "Crowd Control",
+        "element": "Water",
+        "level_req": 80,
+        "damage": 3690,
+        "mana_cost": 2410,
+        "cooldown": 4,
+        "effect": "Erupts writhing, bioluminescent tendrils from a dark pool beneath a target's boots, preventing movement for 1 turn.",
+        "description": "Taps its sextant-staff onto the ground to lock an enemy motionless in crushing deep-sea coils."
+      },
+      {
+        "name": "Rlyeh-Tide Horizon Sweep",
+        "type": "Area of Effect",
+        "element": "Water",
+        "level_req": 100,
+        "damage": 4495,
+        "mana_cost": 2860,
+        "cooldown": 4,
+        "description": "Sweeps its staff horizontally to unleash a towering tidal wave of star-filled black brine across all foes."
+      },
+      {
+        "name": "Deep-One Regenerating Brine Mending",
+        "type": "Heal",
+        "element": "Water",
+        "level_req": 120,
+        "damage": 0,
+        "heal": 12400,
+        "mana_cost": 3420,
+        "cooldown": 4,
+        "description": "Absorbs luminous deep-sea starlight into its barnacled frame to rapidly knit tissue and restore vigor."
+      },
+      {
+        "name": "Star-Spawn Bioluminescent Railbeam",
+        "type": "Magic",
+        "element": "Arcane",
+        "level_req": 142,
+        "damage": 5710,
+        "mana_cost": 4025,
+        "cooldown": 4,
+        "description": "Aligns its warped sextant lenses to fire a blinding, continuous beam of sea-green cosmic plasma."
+      },
+      {
+        "name": "Kraken-Swarm Tentacle Blitz",
+        "type": "Multi-Hit",
+        "element": "Water",
+        "level_req": 164,
+        "damage": 6740,
+        "mana_cost": 4710,
+        "cooldown": 5,
+        "description": "Summons dozens of spectral tentacles from pocket ocean-rifts that batter a target from every angle."
+      },
+      {
+        "name": "Sanity-Drain Void Siphon",
+        "type": "Lifesteal",
+        "element": "Darkness",
+        "level_req": 186,
+        "damage": 7465,
+        "lifesteal": 3732,
+        "mana_cost": 5370,
+        "cooldown": 5,
+        "description": "Draws glowing streams of psychic energy and warm life force from a target into its abyssal core."
+      },
+      {
+        "name": "Sunken-Monolith Crater Shockwave",
+        "type": "Area of Effect",
+        "element": "Earth",
+        "level_req": 210,
+        "damage": 8405,
+        "mana_cost": 6175,
+        "cooldown": 6,
+        "description": "Raises slimy, rune-carved cyclopean stone pillars from the earth that slam down across all enemies."
+      },
+      {
+        "name": "Herald's Eldritch-Brine Torrent",
+        "type": "Magic",
+        "element": "Water",
+        "level_req": 234,
+        "damage": 9475,
+        "mana_cost": 7020,
+        "cooldown": 6,
+        "description": "Projects a roaring river of pitch-black ocean water, sea-green starfire, and crackling abyssal lightning."
+      },
+      {
+        "name": "Aura of the Dreaming Star-Abyss",
+        "type": "Debuff Magic",
+        "element": "Darkness",
+        "level_req": 258,
+        "damage": 9035,
+        "mana_cost": 7905,
+        "cooldown": 6,
+        "effect": "Replaces the sky with a vast, sunken ocean of alien constellations, greatly lowering enemy attack, defense, and speed.",
+        "description": "Radiates suffocating cosmic-abyss pressure that weighs down limbs and slows enemy reactions."
+      },
+      {
+        "name": "Eldritch-Leviathan Winged-God Awakening",
+        "type": "Transformation",
+        "element": "Darkness",
+        "level_req": 282,
+        "damage": 0,
+        "heal": 17850,
+        "mana_cost": 8980,
+        "cooldown": 9,
+        "effect": "Restores 17850 HP and boosts strength, defense, and speed by 65% for 3 turns.",
+        "description": "Unfurls six tattered, star-spangled dragon wings as a crown of glowing amber eyes ignites above its hood."
+      },
+      {
+        "name": "Conch-Horn Clarion Call",
+        "type": "Magic",
+        "element": "Wind",
+        "level_req": 308,
+        "damage": 11960,
+        "mana_cost": 10215,
+        "cooldown": 8,
+        "description": "Blows a colossal, barnacle-crusted spiral shell to unleash a booming sonic wave that shatters armor."
+      },
+      {
+        "name": "Cyclopean-Spire Guillotine Drop",
+        "type": "Ultimate Physical",
+        "element": "Earth",
+        "level_req": 332,
+        "damage": 14225,
+        "mana_cost": 11595,
+        "cooldown": 9,
+        "description": "Teleports a towering, coral-covered obelisk into the upper atmosphere and drops it onto one target."
+      },
+      {
+        "name": "Rlyeh-Vault Soul Feast",
+        "type": "Ultimate Lifesteal",
+        "element": "Darkness",
+        "level_req": 355,
+        "damage": 15740,
+        "lifesteal": 7870,
+        "mana_cost": 13100,
+        "cooldown": 10,
+        "description": "Seals an enemy inside a spinning sphere of midnight cosmic brine that siphons massive vitality."
+      },
+      {
+        "name": "Black-Star Singularity Vortex",
+        "type": "Ultimate Magic",
+        "element": "Arcane",
+        "level_req": 374,
+        "damage": 17535,
+        "mana_cost": 14725,
+        "cooldown": 11,
+        "description": "Compresses deep-ocean gravity and alien starlight into a blinding sea-green sphere detonated on one foe."
+      },
+      {
+        "name": "Calamity: Stampede of Deep-One Horrors",
+        "type": "Ultimate Area of Effect",
+        "element": "Water",
+        "level_req": 390,
+        "damage": 19585,
+        "mana_cost": 16520,
+        "cooldown": 11,
+        "description": "Summons spectral star-spawned polyps, abyssal leviathans, and tentacled acolytes across all enemies."
+      },
+      {
+        "name": "Apocalypse: Stars-Are-Right Cosmic Deluge",
+        "type": "Ultimate Area of Effect",
+        "element": "Water",
+        "level_req": 400,
+        "damage": 22470,
+        "mana_cost": 18500,
+        "cooldown": 12,
+        "description": "Aligns the alien constellations overhead, raining down star-spawn meteors, cosmic brine, and beams across the realm."
+      }
+    ],
+    "rewards": {
+      "experience": 123000,
+      "gold": 65000
+    }
+  }
 
   }
 }
