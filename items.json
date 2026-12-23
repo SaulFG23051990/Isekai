@@ -3258,8 +3258,887 @@
       "sell_price": 34000,
       "obtainable_from": { "shop": false, "drop": true },
       "description": "A razor-sharp tail spine forged from solidified violet starfire and dripping cosmic venom."
+    },
+    "Mantle-Breaker Diamond Boring-Bit": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Iron Vulcan Hell-Driller",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy pig-iron drill head studded with white-hot diamonds that still hums with geothermal vibration."
+    },
+    "Gleipnir Frost-Rimed Silver Chain-Link": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rime-Veil Glacial Fenrir-Alpha",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shattered segment of enchanted silver chain encrusted in unmelting blue glacier ice."
+    },
+    "Khepri Cradled Miniature Sun-Orb": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Pyre-Crown Solar Scarab-Colossus",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense sphere of solidified golden plasma framed by mirror-polished scarab mandibles."
+    },
+    "Hadal-Lure Bioluminescent Esca-Bulb": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Trench-Maw Abyssal Angler-Leviathan",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent deep-sea organ filled with swirling black brine and hypnotic cyan starlight."
+    },
+    "Cremation-Halo White-Hot Funeral Coal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Crown Ash-Valkyrie Reaper",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An eternal ember forged from blackened iron-ash that burns with silent white-gold heat."
+    },
+    "Outer-Dark Light-Devouring Obsidian Spire": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Crown Shadow-Dread Dragon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged crown horn of pitch-black volcanic glass rimmed with cold violet void-fire."
+    },
+    "Twelfth-Hour Liquid-Starlight Pendulum": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Chrono-Weave Astral Clockwork-Phoenix",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An ornate celestial brass bob housing a swinging droplet of white-gold temporal fire."
+    },
+    "Witch-Fen Cauldron Bog-Essence Vial": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Mire-Crown Bog-Hag Leviathan",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A gnarled mangrove-root flask bubbling with luminescent green witchfire and necrotic marsh sap."
+    },
+    "Seven-Color Astral Refraction Octahedron": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Crystalline-Spire Prism Behemoth",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A flawless diamond-quartz polyhedron that splits ambient starlight into seven searing beams."
+    },
+    "Stratosphere Copper-Coil Lightning Rod": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tempest-Spine Sky-Whale Leviathan",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A storm-silver dorsal spine wrapped in glowing copper wire that arcs with trapped supercell static."
+    },
+    "Caldera-Dune White-Hot Plasma Stinger": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Vein Obsidian Scorpion-Emperor",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved obsidian tail-barb weeping incandescent magma-toxin that melts through stone."
+    },
+    "Spirit-Gourd Emerald Chi Prayer-Bead": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Whisper-Mist Bamboo-Grove Panda-Sage",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy sphere of carved mountain jade wreathed in swirling emerald mist and tranquil spirit-chi."
+    },
+    "Firmament-Vanguard Spiral Starlight Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Veil Astral Pegasus-King",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A twisted alicorn spire forged from burnished silver-gold and pulsing with pure dawnlight."
+    },
+    "Overgrown-Abyss Petrified Heartwood Fang": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Dread-Thorn Briar-Wyrm Hydra",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved ironwood dragon-tooth hollowly weeping glowing emerald bog-acid."
+    },
+    "Midnight-Observatory Sapphire Astrolabe-Lens": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Mirror Astral Owl-Archon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A silver-rimmed sapphire crystal engraved with star-charts that reflects hidden astral planes."
+    },
+    "Padishah-Crown Molten Brass Ruby": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Crown Hellfire Djinn-Sultan",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A colossal crimson gemstone suspended in a ring of unextinguishable desert embers."
+    },
+    "Ice-Age Carved Rune-Ice Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Spire Boreal Mammoth-Juggernaut",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive curved ivory-and-diamond-ice tusk etched with glowing northern wind runes."
+    },
+    "Twelve-Crown Dimensional Rift-Core": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Spire Astral Chimera-Hydra",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A swirling nexus of solar fire, starlight, and violet astral lightning bound in constellation scales."
+    },
+    "Sunken-Necropolis Emerald Phylactery-Coal": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Gloom-Forged Necro-Cairn Bone-Dragon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A fossilized titan rib-fragment cradling an unquenchable flame of pale green soulfire."
+    },
+    "Astral-Citadel Creation-Sun Halo": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Solar-Crown Empyrean Seraph-Dragon",
+      "sell_price": 35000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant wheel of molten star-gold housing three miniature suns of pure genesis fire."
+    },
+    "Fibonacci Mother-of-Pearl Spiral-Shell": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tide-Weaver Abyssal Nautilus-Archon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A chambered nacreous shell inlaid with astral brass glyphs that hums with pressurized ocean resonance."
+    },
+    "Vitrified Caldera-Viper Obsidian Fang": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Forge Magma-Gorgon Queen",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved volcanic-glass viper tooth weeping incandescent magma-venom that turns stone to ash."
+    },
+    "Permafrost Kabuto-Horn Glacier-Club": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rime-Crown Glacial Oni-Shogun",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy fragment of unmelting blue diamond-ice studded with frost-forged samurai iron."
+    },
+    "Supercell Storm-Copper Dragon-Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tempest-Coil Astral Thunder-Dragon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A levitating sphere of compressed violet lightning encased in conductive storm-copper filigree."
+    },
+    "Aether-Gyroscope Brass Oracle-Lens": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Vault Clockwork-Sphinx Warden",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A meteoric-iron astrolabe ring housing a spinning gyroscope of glowing blue arcane fire."
+    },
+    "Thirteen-Sun Incandescent Magma-Lotus": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Bloom Pyro-Lotus Hydra",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A petrified basalt blossom cradling an eternal droplet of liquid golden amber fire."
+    },
+    "Polar-Zenith Faceted Diamond-Ice Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Mirror Glacial-Crystal Griffin",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp wing feather sculpted from translucent sapphire crystal that refracts green-blue aurora light."
+    },
+    "Shattered-Rift Amethyst Diadem-Quill": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Void-Shatter Astral Harpy-Matriarch",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened silver primary feather etched with amethyst runes that crackles with violet void-static."
+    },
+    "Tectonic-Crucible Dorsal Magma-Spire": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Iron-Shell Magma-Core Tortoise-Titan",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy chunk of forged black iron shell venting wisps of white-hot geothermal vapor."
+    },
+    "Drifting-Cosmos Bioluminescent Medusa-Bell": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Whisper-Tide Astral Jellyfish-Archon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent dome of nebula glass pulsing with hypnotic cyan-gold starlight and zero-gravity tides."
+    },
+    "Ashen-Firmament Molten Basalt-Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Crest Volcanic Roc-Emperor",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A colossal charred raptor feather veined with glowing magma that radiates intense volcanic updrafts."
+    },
+    "Triad-Glacier Sapphire Cryo-Mace": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Rime-Vein Frost-Crystal Chimera-Serpent",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiked cluster of unmelting sapphire glacier crystals that radiates lethal zero-kelvin chill."
+    },
+    "Grand-Orrery Astral Chronometer-Gear": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Brass-Gilded Aether-Clockwork Scarab",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "An engraved celestial brass cogwheel inlaid with obsidian that ticks with perpetual temporal resonance."
+    },
+    "Astral-Wild-Hunt Amethyst Soul-Lantern": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Gloom-Veil Astral Phantom-Stag",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A cracked amethyst crystal cage housing a cold, drifting wisp of twilight silver-violet spirit fire."
+    },
+    "Vitrified-Abyss Twelve-Eye Quartz Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Crown Hellfire Basilisk-Hydra",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A superheated volcanic-glass horn veined with magma that refracts blinding desert sunlight."
+    },
+    "Orbital-Tempest Diamond-Fulgurite Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tempest-Horn Astral Thunder-Behemoth",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiraling horn of lightning-fused crystal wrapped in storm-forged bronze that hums with supercell static."
+    },
+    "Sunken-Star-Empire Tidal-Light Trident-Tine": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Sunken-Star Abyssal Sea-Serpent Empress",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp spear tip forged from solidified cyan starlight and encrusted with bioluminescent pearls."
+    },
+    "Obsidian-Cathedral Soulfire Belfry-Clapper": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Spire Dread Gargoyle-Sovereign",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tarnished bronze bell-tongue wreathed in cold violet soulfire that rings with reality-rattling resonance."
+    },
+    "First-Sun Liquid-Plasma Lion-Fang": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Solar-Veil Astral Sun-Lion Chimera",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A star-gold canine that burns with white-hot creation sunlight and never cools."
+    },
+    "Cosmic-Ouroboros Orbiting Singularity-Ring": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Void-Crown Astral World-Serpent",
+      "sell_price": 35000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A band of star-obsidian framing a miniature black hole that bends light and gravity around itself."
+    },
+    "Hadal-Caldera White-Hot Magma Pincer": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Heart Volcanic-Trench Crab-Colossus",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive, barnacle-crusted basalt claw lined with incandescent magma teeth that still vents geothermal steam."
+    },
+    "Starlit-Summit Sapphire Frost-Pelt": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Veil Astral Snow-Leopard Sovereign",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A shimmering swatch of glacier-silver fur woven with floating sapphire frost-runes and freezing star-mist."
+    },
+    "Volcanic-Crust Magma-Veined Elytra": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Cinder-Vein Obsidian Scarab-Juggernaut",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy wing-cover of cracked volcanic glass veined with uncooling magma and white-hot cinders."
+    },
+    "Immortal-Sky Vermilion Cloud-Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Whisper-Mist Astral Crane-Archon",
+      "sell_price": 32500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant crimson-gold orb wrapped in floating temple scrolls and solidified mountain wind."
+    },
+    "Lower-Caldera Cracked Basalt Horn": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Crest Basalt Drake",
+      "sell_price": 18500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged snout-horn of volcanic rock veined with cooling magma fissures."
+    },
+    "Tundra-Pass Sapphire Glacier-Fang": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Rime-Spine Glacier Stalker",
+      "sell_price": 20000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp canine of unmelting blue glacier ice that chills the surrounding air."
+    },
+    "Crag-Squall Conductive Wing-Talon": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Coil Storm-Wyvern",
+      "sell_price": 22000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A storm-tarnished bronze wing claw that crackles continuously with high-voltage mountain static."
+    },
+    "Sunken-Mire Amber-Weeping Bark Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Blight-Root Bog-Wyrm Warden",
+      "sell_price": 24000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy plate of petrified ironwood bark dripping luminescent, toxic marsh amber."
+    },
+    "Astral-Terrace Star-Silver Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Crown Astral Gryphon-Warden",
+      "sell_price": 27500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A metallic primary feather forged from celestial silver that gleams with warm dawnlight."
+    },
+    "Sunken-Reef Calcified Anemone-Claw": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Tide-Crag Abyssal Reef-Crab",
+      "sell_price": 12500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A barnacle-covered shell pincer encrusted with glowing, paralyzing sea-anemone polyps."
+    },
+    "Twilight-Hollow Obsidian Tuft-Plume": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Gloom-Hollow Shadow-Stalker Lynx",
+      "sell_price": 14000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A midnight-black ear tuft trailing wispy shadow-ribbons and faint violet static."
+    },
+    "Over-Pressure Brass Boiler-Gear": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Brass-Gear Clockwork Sentinel-Hound",
+      "sell_price": 15800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tempered steel and burnished brass cogwheel stained with blue arcane boiler soot."
+    },
+    "Mountain-Grove Jade-Capped Bamboo Splinter": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Whisper-Mist Bamboo-Spirit Panda",
+      "sell_price": 18500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense shard of iron-bamboo ringed with swirling emerald mist and tranquil mountain chi."
+    },
+    "Vitrified-Dune Magma-Veined Glass Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Pyre-Glass Dune-Basilisk",
+      "sell_price": 20000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent plate of desert fulgurite glass that refracts blinding golden sunlight."
+    },
+    "Trench-Ledge Bioluminescent Coral-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tide-Weaver Coral Leviathan",
+      "sell_price": 22000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A calcified sea-ivory ridge pulsing with rhythmic cyan deep-ocean bioluminescence."
+    },
+    "Starless-Hunt Sickle Void-Talon": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Obsidian-Crest Void-Stalker Raptor",
+      "sell_price": 24000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved obsidian foot-claw rimmed with cold violet rift-fire that cuts through shadows."
+    },
+    "Rising-Dawn Sun-Stone Crest Plume": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Solar-Crown Aurelia Sentinel-Phoenix",
+      "sell_price": 27500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A burnished star-gold feather radiating steady white-gold dawnfire and gentle warmth."
+    },
+    "Deep-Cavern Amethyst Geode-Wing Shard": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Iron-Vein Geode-Shell Gargoyle",
+      "sell_price": 20800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of raw iron ore lined with resonant violet quartz crystals."
+    },
+    "Halted-Meridian Silver Time-Sand Vial": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Brass-Gear Chrono-Hound Sentinel",
+      "sell_price": 23200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tarnished bronze hourglass bulb filled with luminous silver sands that fall upward."
+    },
+    "Ashen-Caldera White-Hot Cinder-Mace": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Crown Ash-Serpent Colossus",
+      "sell_price": 25500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiked tail-club of blackened iron-ash veined with glowing geothermal magma."
+    },
+    "Tundra-Drift Unmelting Ice-Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Frost-Pelt Tundra Dire-Boar",
+      "sell_price": 13200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved boar tusk sculpted from blue glacier ice that never melts even near open flame."
+    },
+    "Lava-Tube Porous Scoria Horn": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Ash Scoria Basilisk",
+      "sell_price": 15000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged snout horn of lightweight volcanic rock veined with glowing ember-cracks."
+    },
+    "High-Squall Conductive Storm-Plume": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Plume Storm-Roc",
+      "sell_price": 18200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A slate-gray raptor primary feather edged with storm-tarnished bronze that crackles with static."
+    },
+    "Sunken-Shrine Amber-Sap Heartwood": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Mire-Bark Swamp-Treant Warden",
+      "sell_price": 20800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense knot of petrified mangrove timber weeping luminescent, toxic marsh amber."
+    },
+    "Noon-Citadel Mirror-Gold Crest Plume": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Solar-Flare Aurelia Sun-Griffin",
+      "sell_price": 23200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant primary feather forged from star-gold that reflects blinding midday sunlight."
+    },
+    "Caldera-Coast Obsidian Basalt-Pincer": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Obsidian-Shell Magma Crab",
+      "sell_price": 18800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy volcanic-glass crustacean claw veined with uncooling geothermal magma."
+    },
+    "Alpine-Ridge Sapphire Frost-Claw": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Rime-Crown Glacial Lynx-Stalker",
+      "sell_price": 21500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp feline talon encased in translucent sapphire glacier ice."
+    },
+    "Orbital-Supercell Silver Lightning-Antler": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Horn Astral Thunder-Stag",
+      "sell_price": 24800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A branching celestial silver tine that hums with trapped violet thunderhead voltage."
+    },
+    "Star-Forge Constellation Ram-Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Forge Astral Chimera-Lion",
+      "sell_price": 28500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiraling horn of burnished star-bronze inlaid with glowing golden constellation lines."
+    },
+    "Misty-Grove Amethyst Spore-Lantern": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Gloom-Spore Dusk-Moth Weaver",
+      "sell_price": 13800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A delicate crystalline pod filled with swirling violet lunar powder and faint spirit-light."
+    },
+    "Smelter-Core Riveted Pig-Iron Plate": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Vein Forge-Golem Bastion",
+      "sell_price": 17600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of tempered foundry iron veined with glowing subterranean magma."
+    },
+    "Snowfield Carved Rune-Ice Tusk": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Frost-Vein Tundra Mammoth-Bull",
+      "sell_price": 19400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved mammoth tusk of unmelting blue ice engraved with ancient northern wind runes."
+    },
+    "Storm-Peak Copper Dragon-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Spine Cloud-Serpent",
+      "sell_price": 22400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A conductive storm-copper scale that arcs continuously with trapped blue cloud-static."
+    },
+    "Vault-Meridian Blue Aether-Gyroscope": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Vault Chrono-Sphinx",
+      "sell_price": 26500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A blackened meteoric-iron ring housing a perpetually spinning gyroscope of blue arcane fire."
+    },
+    "Deep-Woodland Sharpened Heartwood Fang": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Iron-Bark Timber-Wolf Alpha",
+      "sell_price": 9800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved canine carved from iron-hard forest timber and coated in sticky amber resin."
+    },
+    "Lava-Tube Serrated Obsidian Scythe": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Spore Ember-Mantis Stalker",
+      "sell_price": 11200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-edged insectoid forelimb blade of blackened volcanic glass that radiates steady heat."
+    },
+    "Coral-Trench Bioluminescent Fin-Spine": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Tide-Crag Abyssal Eel-Leviathan",
+      "sell_price": 14400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent deep-sea dorsal spine pulsing with cyan bio-electric static."
+    },
+    "Moonlit-Peak Faceted Glacier-Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Frost-Spire Glacier Owl-Stalker",
+      "sell_price": 19000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A silent owl primary feather sculpted from sapphire glacier crystal that refracts pale moonlight."
+    },
+    "Deep-Caldera White-Hot Slag Fang": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Forge Magma-Core Hydra",
+      "sell_price": 22800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive volcanic dragon-tooth weeping incandescent liquid magma that never cools."
+    },
+    "Astral-Gate Spiral Starlight Horn": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Star-Veil Astral Pegasus-Warden",
+      "sell_price": 29500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A twisted silver-gold alicorn spire pulsing with pure nebular dawnlight."
+    },
+    "Slag-Field Ember-Crusted Fang": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Pelt Ash-Hound Stalker",
+      "sell_price": 10200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soot-blackened canine tooth weeping white-hot sparks that never lose their furnace warmth."
+    },
+    "Bamboo-Pond Vermilion Mist-Pearl": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Whisper-Mist Bamboo-Grove Crane",
+      "sell_price": 11800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A small crimson pearl wrapped in silver-jade spirit feathers and cool mountain mist."
+    },
+    "Ruined-Belfry Cracked Bronze Chime": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Obsidian-Spire Belfry Gargoyle",
+      "sell_price": 15400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A weathered cathedral bell fragment etched with violet runes that hums with low sonic resonance."
+    },
+    "Crag-Top Ionized Cumulus Fleece": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Fleece Alpine Cloud-Ram",
+      "sell_price": 19600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A tuft of dense storm-cloud wool that crackles continuously with blue static electricity."
+    },
+    "Tundra-Colosseum Sapphire Branch-Horn": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Rime-Veil Glacial-Horn Behemoth",
+      "sell_price": 23600,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A massive, frost-rimed horn sculpted from unmelting blue glacier crystal."
+    },
+    "Twilight-Rift Barbed Void-Stinger": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Obsidian-Crown Shadow-Wyvern Archon",
+      "sell_price": 28500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A jagged obsidian tail-barb pulsing with cold violet plasma that cuts through light."
+    },
+    "Coastal-Trench Calcified Brain-Coral": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Tide-Shell Coral-Golem",
+      "sell_price": 10800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A dense chunk of barnacle-crusted sea-ivory housing a glowing cyan trench pearl."
+    },
+    "Ash-Ridge Hooked Obsidian Beak": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Crown Ember-Vulture",
+      "sell_price": 13500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A razor-sharp scavenger beak forged from heat-tempered volcanic glass and smoldering bronze."
+    },
+    "Timberline Unmelting Glacier-Claw": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Frost-Spire Boreal Dire-Bear",
+      "sell_price": 17200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy bear talon encased in translucent sapphire ice that radiates biting polar chill."
+    },
+    "Aether-Turbine Riveted Brass Pinion": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Brass-Gear Aether-Clockwork Gryphon",
+      "sell_price": 20400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A motorized celestial-brass wing blade stained with blue arcane turbine soot."
+    },
+    "Caldera-Pride White-Hot Cinder-Mane": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Crown Hellfire Chimera",
+      "sell_price": 24800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A lock of metallic volcanic fiber that burns with steady, unquenchable white-gold fire."
+    },
+    "Sanctuary-Core Sapphire Astrolabe-Ring": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Aether-Spire Astral Dragon-Archon",
+      "sell_price": 30500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A floating band of star-silver inlaid with three sapphire lenses that refract creation light."
+    },
+    "Stagnant-Fen Bioluminescent Spore-Sac": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Whisper-Mist Bog-Toad Stalker",
+      "sell_price": 11400,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A translucent marsh gland filled with swirling emerald bog-mist and potent venom."
+    },
+    "Molten-Cavern Slag-Dripping Tail-Tip": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Vein Magma-Salamander",
+      "sell_price": 12800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy segment of basalt reptile tail veined with glowing liquid magma."
+    },
+    "Frozen-Precipice Ridged Sapphire Horn": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Frost-Veil Glacial-Horn Ibex",
+      "sell_price": 14800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A swept-back mountain horn sculpted from blue glacier crystal that hums in cold winds."
+    },
+    "Squall-Peak Conductive Copper Wing-Claw": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Coil Copper-Scale Wyvern",
+      "sell_price": 18000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A storm-tarnished copper talon that arcs continuously with trapped blue cloud-static."
+    },
+    "Misty-Peak Carved Temple-Jade Shell": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Whisper-Mist Jade-Shell Tortoise",
+      "sell_price": 21200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of granite inlaid with glowing emerald chi-runes and mountain moss."
+    },
+    "Ashen-Crucible Molten Scorpion-Stinger": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Crown Hellfire Manticore",
+      "sell_price": 24000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A curved obsidian tail-stinger dripping incandescent magma-venom that melts stone."
+    },
+    "Polar-Zenith Diamond-Ice Tail-Mace": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Frost-Crown Boreal Wyvern-Archon",
+      "sell_price": 28500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A spiked cluster of unmelting sapphire glacier crystals radiating lethal zero-kelvin chill."
+    },
+    "Empyrean-Sanctuary Creation-Sun Halo": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Solar-Crown Empyrean Phoenix-Archon",
+      "sell_price": 31500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A radiant wheel of burnished star-gold housing three miniature suns of pure dawnfire."
+    },
+    "Scorched-Tunnel Obsidian Spade-Claw": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Burrow Magma-Badger",
+      "sell_price": 9800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A broad, heat-tempered digging claw forged from volcanic glass and soot-crusted basalt."
+    },
+    "Tundra-Moonlight Faceted Owl-Plume": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Frost-Mist Boreal Snow-Owl",
+      "sell_price": 12200,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A silent primary feather sculpted from translucent sapphire ice that refracts pale northern lights."
+    },
+    "Highland-Crag Arcing Plasma-Stinger": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Tempest-Tail Crag-Scorpion",
+      "sell_price": 14800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A storm-tarnished bronze tail barb tipping a crystal gland that hums with blue static."
+    },
+    "Twilight-Woodland Obsidian Antler-Tine": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Gloom-Veil Shadow-Stag Stalker",
+      "sell_price": 18800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A branching tine of dark volcanic glass wreathed in cold violet spirit-fire."
+    },
+    "Caldera-Updraft Molten Drake-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Cinder-Crown Volcanic Wyvern",
+      "sell_price": 22000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A charred basalt dragon scale veined with uncooling magma that radiates steady furnace heat."
+    },
+    "Sunken-Trench Nacreous Hydra-Crest": {
+      "type": "Crafting Material",
+      "rarity": "Mythic",
+      "dropped_by": "Tide-Weaver Abyssal Hydra-Archon",
+      "sell_price": 27500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A bioluminescent sea-ivory ridge inlaid with mother-of-pearl that pulses with deep-ocean resonance."
+    },
+    "Misty-Grove Jade-Viper Venom-Fang": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Whisper-Mist Bamboo-Grove Viper",
+      "sell_price": 10500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A hollow emerald-tinted fang weeping luminescent paralytic mountain dew."
+    },
+    "Sun-Baked Dune-Glass Jackal-Canine": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Cinder-Crest Ash-Jackal Stalker",
+      "sell_price": 12500,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A soot-blackened desert predator tooth that shimmers with trapped midday heat."
+    },
+    "Frozen-Plains Sapphire Brow-Shield": {
+      "type": "Crafting Material",
+      "rarity": "Epic",
+      "dropped_by": "Frost-Spire Tundra Musk-Ox",
+      "sell_price": 15800,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A heavy slab of unmelting blue glacier ice reinforced with frost-rimed permafrost bone."
+    },
+    "Thunderhead Storm-Copper Serpent-Scale": {
+      "type": "Crafting Material",
+      "rarity": "Legendary",
+      "dropped_by": "Tempest-Coil Storm-Serpent",
+      "sell_price": 20000,
+      "obtainable_from": { "shop": false, "drop": true },
+      "description": "A conductive burnished-copper scale that crackles continuously with high-voltage static."
     }
-
   },
   "consumables": {
     "Minor Health Potion": {

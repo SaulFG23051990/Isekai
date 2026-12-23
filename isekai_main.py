@@ -70,8 +70,8 @@ def gain_exp(player_data, amount):
     player_data["exp"] += amount
     print("Gained " + str(amount) + " EXP!")
 
-    while player_data["exp"] >= player_data["level"] * 100:
-        player_data["exp"] -= player_data["level"] * 100
+    while player_data["exp"] >= player_data["level"] * 25:
+        player_data["exp"] -= player_data["level"] * 25
         player_data["level"] += 1
 
         player_data["max_hp"] += 20
@@ -125,14 +125,41 @@ def open_shop(player_data):
                 elif player_data["gold"] < item["price"]:
                     print("Not enough gold!")
                 else:
-                    player_data["gold"] -= item["price"]
-                    player_data[slot] = name
-                    player_data["max_hp"] += item.get("health_bonus", 0)
-                    player_data["hp"] += item.get("health_bonus", 0)
-                    player_data["max_mp"] += item.get("mana_bonus", 0)
-                    player_data["mp"] += item.get("mana_bonus", 0)
-                    player_data["speed"] += item.get("speed_bonus", 0)
-                    print("Bought and equipped " + name + "!")
+                    print("================================")
+                    print("   DESCRIPTION   ")
+                    print("================================")
+                    print(item["description"])
+                    print("================================")
+                    print("   STATS   ")
+                    print("================================")
+
+                    for stat, value in item.items():
+                        if stat.endswith("_bonus") and value > 0:
+                            print(f"{stat.replace('_bonus', '').replace('_', ' ').capitalize()}: +{value}")
+
+                    print("================================")
+
+                    while True:
+                        final_decision = input("Would you like to buy it? (y/n): ").strip().lower()
+
+                        if final_decision == "y":
+                            player_data["gold"] -= item["price"]
+                            player_data[slot] = name
+                            player_data["max_hp"] += item.get("health_bonus", 0)
+                            player_data["hp"] += item.get("health_bonus", 0)
+                            player_data["max_mp"] += item.get("mana_bonus", 0)
+                            player_data["mp"] += item.get("mana_bonus", 0)
+                            player_data["speed"] += item.get("speed_bonus", 0)
+
+                            print("Bought and equipped " + name + "!")
+                            break
+
+                        elif final_decision == "n":
+                            print("Purchase canceled.")
+                            break
+
+                        else:
+                            print("Invalid response.")
 
         elif choice == "4":
             potion_list = []
@@ -231,33 +258,101 @@ def choose_attack(player_data):
           str(player_data["max_hp"]) + " | MP: " +
           str(player_data["mp"]) + "/" + str(player_data["max_mp"]) + ") ---")
 
-    for index, move in enumerate(available_moves, start=1):
-        hp_cost = move.get("hp_cost", 0)
-        line = ("[" + str(index) + "] " + move["name"] +
-                " | Dmg: " + str(move["damage"]) +
-                " | Mana: " + str(move["mana_cost"]))
+    # Organize Mage moves by element
+    if player_data["class"] == "Mage":
+        elements = {}
 
-        if hp_cost > 0:
-            line += " | HP Cost: " + str(hp_cost)
+        for move in available_moves:
+            element = move.get("element", "Other")
 
-        print(line)
+            if element not in elements:
+                elements[element] = []
+
+            elements[element].append(move)
+
+        print("\n--- Select an Element ---")
+
+        element_list = list(elements.keys())
+
+        for index, element in enumerate(element_list, start=1):
+            print("[" + str(index) + "] " + element)
+
+        print("[0] Back")
+
+        while True:
+            choice = input("Choose an element: ")
+
+            if choice == "0":
+                return None, 0
+
+            if choice.isdigit():
+                element_num = int(choice) - 1
+
+                if 0 <= element_num < len(element_list):
+                    selected_element = element_list[element_num]
+                    available_moves = elements[selected_element]
+                    break
+
+            print("Invalid element selection.")
+
+    # Organize moves by level requirement
+    grouped_moves = {}
+
+    for move in available_moves:
+        required_level = move.get("level_req", 1)
+
+        if required_level not in grouped_moves:
+            grouped_moves[required_level] = []
+
+        grouped_moves[required_level].append(move)
+
+    numbered_moves = []
+
+    print("\n--- Available Moves ---")
+
+    move_number = 1
+
+    for level in sorted(grouped_moves):
+        print("\n--- Level " + str(level) + " ---")
+
+        for move in grouped_moves[level]:
+            hp_cost = move.get("hp_cost", 0)
+
+            line = ("[" + str(move_number) + "] " + move["name"] +
+                    " | Dmg: " + str(move["damage"]) +
+                    " | Mana: " + str(move["mana_cost"]))
+
+            if hp_cost > 0:
+                line += " | HP Cost: " + str(hp_cost)
+
+            print(line)
+
+            numbered_moves.append(move)
+            move_number += 1
+
+    print("[0] Back")
 
     while True:
         choice = input("Pick a move number: ")
 
+        if choice == "0":
+            return None, 0
+
         if choice.isdigit():
             move_num = int(choice) - 1
 
-            if 0 <= move_num < len(available_moves):
-                selected_move = available_moves[move_num]
+            if 0 <= move_num < len(numbered_moves):
+                selected_move = numbered_moves[move_num]
                 hp_cost = selected_move.get("hp_cost", 0)
 
                 if player_data["mp"] < selected_move["mana_cost"]:
                     print("Not enough mana! You need " +
                           str(selected_move["mana_cost"]) + " MP.")
+
                 elif player_data["hp"] <= hp_cost:
                     print("Not enough health to sacrifice! You need more "
                           "than " + str(hp_cost) + " HP.")
+
                 else:
                     player_data["mp"] -= selected_move["mana_cost"]
                     player_data["hp"] -= hp_cost
@@ -266,20 +361,28 @@ def choose_attack(player_data):
                         print("Sacrificed " + str(hp_cost) + " HP!")
 
                     final_damage = selected_move["damage"]
+
                     if final_damage > 0:
                         final_damage += get_weapon_bonus(player_data)
-                        if selected_move.get("type") in ["Magic", "Area of Effect", "Ultimate Magic", "Lifesteal Magic"]:
+
+                        if selected_move.get("type") in [
+                            "Magic",
+                            "Area of Effect",
+                            "Ultimate Magic",
+                            "Lifesteal Magic"
+                        ]:
                             final_damage += player_data["intelligence"]
                         else:
                             final_damage += player_data["strength"]
 
-
+                    # Elemental affinity bonus
                     if (player_data["class"] == "Mage" and
-                            selected_move.get("element") ==
+                            selected_move.get("element") in
                             player_data["affinity"]):
                         final_damage = int(final_damage * 1.25)
                         print("Elemental Affinity bonus! (+25% damage)")
 
+                    # Healing and lifesteal
                     heal = (selected_move.get("lifesteal", 0) +
                             selected_move.get("heal", 0))
 
@@ -288,13 +391,16 @@ def choose_attack(player_data):
                             player_data["max_hp"],
                             player_data["hp"] + heal
                         )
+
                         print("Restored " + str(heal) + " HP!")
 
                     return selected_move, final_damage
+
             else:
                 print("Invalid move number.")
+
         else:
-            print("Please type a number.")
+            print("Invalid move number.")
 def spawn_enemy(player_data):
     valid_enemies = [name for name, info in enemies.items() if info["level"] <= player_data["level"]]
     if not valid_enemies:
@@ -553,7 +659,13 @@ def open_compendium(player_data):
                     if element_choice.isdigit() and 1 <= int(element_choice) <= len(elements):
                         selected_element = elements[int(element_choice) - 1]
                         print("\n=== " + selected_element.upper() + " SPELLS ===")
-                        for move in raw_moveset[selected_element]:
+                        
+                        sorted_spells = sorted(
+                            raw_moveset[selected_element], 
+                            key=lambda move: (move["level_req"], move["name"])
+                        )
+                        
+                        for move in sorted_spells:
                             status = "UNLOCKED" if player_data["level"] >= move["level_req"] else "LOCKED (Lv." + str(move["level_req"]) + ")"
                             print("\n* " + move["name"] + " - " + status)
                             print("  Type: " + move["type"] + " | Dmg: " + str(move["damage"]) + " | MP: " + str(move["mana_cost"]))
@@ -568,7 +680,12 @@ def open_compendium(player_data):
                     else:
                         print("Invalid choice.")
             else:
-                for move in raw_moveset:
+                sorted_moves = sorted(
+                    raw_moveset, 
+                    key=lambda move: (move["level_req"], move["name"])
+                )
+                
+                for move in sorted_moves:
                     status = "UNLOCKED" if player_data["level"] >= move["level_req"] else "LOCKED (Lv." + str(move["level_req"]) + ")"
                     print("\n* " + move["name"] + " - " + status)
                     print("  Type: " + move["type"] + " | Dmg: " + str(move["damage"]) + " | MP: " + str(move["mana_cost"]))
@@ -583,7 +700,7 @@ def open_compendium(player_data):
         # --- 2. MONSTER BESTIARY ---
         elif choice == "2":
             discovered = player_data.get("discovered_enemies", [])
-            all_enemy_names = list(enemies.keys())
+            all_enemy_names = sorted(enemies.keys(), key=lambda name: (enemies[name]["level"], name))
             
             print("\n=== MONSTER BESTIARY (" + str(len(discovered)) + "/" + str(len(all_enemy_names)) + " Discovered) ===")
             for idx, name in enumerate(all_enemy_names, start=1):
@@ -615,7 +732,7 @@ def open_compendium(player_data):
             break
 def town_hub(player_data):
     while True:
-        needed_xp = player_data["level"]*100
+        needed_xp = player_data["level"]*25
         print("\n================================")
         print("   STARTER TOWN: GUILD HUB      ")
         print("================================")
