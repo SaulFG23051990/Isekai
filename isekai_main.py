@@ -69,18 +69,48 @@ def get_total_defense(player_data):
 def gain_exp(player_data, amount):
     player_data["exp"] += amount
     print("Gained " + str(amount) + " EXP!")
-
-    while player_data["exp"] >= player_data["level"] * 25:
-        player_data["exp"] -= player_data["level"] * 25
+    player_class= player_data["class"]
+    levels_gained = 0
+    while player_data["exp"] >= player_data["level"] * 30:
+        player_data["exp"] -= player_data["level"] * 30
         player_data["level"] += 1
-
-        player_data["max_hp"] += 20
-        player_data["max_mp"] += 15
-        player_data["strength"] += 3
-        player_data["intelligence"] += 3
-        player_data["defense"] += 2
-        player_data["speed"] += 2
-
+        levels_gained +=1
+    if levels_gained>0:
+        if player_class == "Mage":
+            player_data["max_hp"] += 16 * levels_gained
+            player_data["max_mp"] += 20 * levels_gained
+            player_data["strength"] += 1 * levels_gained
+            player_data["intelligence"] += 5 * levels_gained
+            player_data["defense"] += 1 * levels_gained
+            player_data["speed"] += 2 * levels_gained
+        elif player_class == "Hero":
+            player_data["max_hp"] += 22 * levels_gained
+            player_data["max_mp"] += 14 * levels_gained
+            player_data["strength"] += 3 * levels_gained
+            player_data["intelligence"] += 3 * levels_gained
+            player_data["defense"] += 3 * levels_gained
+            player_data["speed"] += 2 * levels_gained
+        elif player_class == "Assassin":
+            player_data["max_hp"] += 18 * levels_gained
+            player_data["max_mp"] += 12 * levels_gained
+            player_data["strength"] += 4 * levels_gained
+            player_data["intelligence"] += 2 * levels_gained
+            player_data["defense"] += 1 * levels_gained
+            player_data["speed"] += 5 * levels_gained
+        elif player_class == "Cleric":
+            player_data["max_hp"] += 20 * levels_gained
+            player_data["max_mp"] += 18 * levels_gained
+            player_data["strength"] += 1 * levels_gained
+            player_data["intelligence"] += 4 * levels_gained
+            player_data["defense"] += 3 * levels_gained
+            player_data["speed"] += 2 * levels_gained
+        elif player_class == "Tamer":
+            player_data["max_hp"] += 24 * levels_gained
+            player_data["max_mp"] += 14 * levels_gained
+            player_data["strength"] += 3 * levels_gained
+            player_data["intelligence"] += 3 * levels_gained
+            player_data["defense"] += 2 * levels_gained
+            player_data["speed"] += 2 * levels_gained         
         player_data["hp"] = player_data["max_hp"]
         player_data["mp"] = player_data["max_mp"]
 
@@ -732,7 +762,7 @@ def open_compendium(player_data):
             break
 def town_hub(player_data):
     while True:
-        needed_xp = player_data["level"]*25
+        needed_xp = player_data["level"]*30
         print("\n================================")
         print("   STARTER TOWN: GUILD HUB      ")
         print("================================")
